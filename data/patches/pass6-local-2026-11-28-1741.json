@@ -1,0 +1,14 @@
+[
+  {
+    "id": "community-foster-care",
+    "areasServed": ["Lancaster"],
+    "sources": [
+      {
+        "url": "https://www.communityfostercare.co.uk/community-fostering-lancaster",
+        "retrievedOn": "2026-11-28",
+        "supports": ["areasServed"]
+      }
+    ],
+    "notes": "Own Lancaster page: recruits residents in Lancaster as foster carers, with a local office and team in the city since 2012. Morecambe is not named on this page, its Lancashire page or its Where we operate page, so Morecambe is not added."
+  }
+]
