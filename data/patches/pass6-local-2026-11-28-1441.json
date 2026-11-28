@@ -1,0 +1,20 @@
+[
+  {
+    "id": "foster-cares-ltd",
+    "areasServed": ["North East", "North West", "North Yorkshire", "Cumbria", "County Durham", "Stockton-on-Tees", "Middlesbrough", "Manchester", "Preston", "Cheshire"],
+    "sources": [{"url": "https://fostercares.co.uk/about-us/areas-we-cover/", "retrievedOn": "2026-11-28", "supports": ["areasServed"]}],
+    "notes": "Own 'Areas We Cover' page: works with every local authority across the whole of the North East region, North Yorkshire and Cumbria, and every local authority across the North West; names Stockton-on-Tees, Durham, Middlesbrough, Manchester, Preston and Cheshire among its local areas. Durham entered as County Durham (head office Peterlee, County Durham)."
+  },
+  {
+    "id": "fostering-matters-ltd",
+    "areasServed": ["Gloucestershire", "Gloucester", "Cheltenham", "Stroud"],
+    "sources": [{"url": "https://fosteringmatters.com/fostering-in-your-local-area-with-fosteringmatters-make-a-difference-where-it-matters-most/", "retrievedOn": "2026-11-28", "supports": ["areasServed"]}],
+    "notes": "Own page on fostering locally: recruits across Gloucestershire, naming Gloucester, Cheltenham and Stroud."
+  },
+  {
+    "id": "quality-fostering",
+    "areasServed": ["East Midlands", "West Midlands"],
+    "sources": [{"url": "http://www.qualityfostering.com/about-us/", "retrievedOn": "2026-11-28", "supports": ["areasServed"]}],
+    "notes": "Own About Us page: currently recruiting new and experienced foster carers across the East and West Midlands. No town named, so none added."
+  }
+]
