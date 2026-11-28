@@ -68,6 +68,11 @@
       "warning": "mobile number removed"
     },
     {
+      "file": "england-ifa-midlands.json",
+      "id": "quality-fostering",
+      "warning": "dropped an invalid source entry"
+    },
+    {
       "file": "pass2-la-south-scotland.json",
       "id": "swindon-borough-council-fostering",
       "warning": "mobile number removed"
