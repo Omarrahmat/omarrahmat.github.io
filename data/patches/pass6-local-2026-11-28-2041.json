@@ -1,0 +1,37 @@
+[
+  {
+    "id": "fostering-changes-life",
+    "areasServed": ["Greater Manchester", "Manchester", "Salford", "Stockport", "Bolton", "Bury", "Oldham", "Rochdale", "Burnley"],
+    "sources": [
+      {"url": "https://fosteringchangeslife.co.uk/fostering-in-manchester/", "retrievedOn": "2026-11-28", "supports": ["areasServed"]},
+      {"url": "https://fosteringchangeslife.co.uk/fostering-in-bury/", "retrievedOn": "2026-11-28", "supports": ["areasServed"]},
+      {"url": "https://fosteringchangeslife.co.uk/fostering-in-rochdale/", "retrievedOn": "2026-11-28", "supports": ["areasServed"]},
+      {"url": "https://fosteringchangeslife.co.uk/fostering-in-burnley/", "retrievedOn": "2026-11-28", "supports": ["areasServed"]}
+    ],
+    "notes": "Own pages: supports people across central Manchester, Salford, Stockport, Bolton, Bury, Oldham to become foster carers, works with carers across Greater Manchester; separate own pages for fostering in Bury, Rochdale and Burnley. Rossendale named only as its base, not added."
+  },
+  {
+    "id": "changing-futures-fostering",
+    "areasServed": ["North East", "North Yorkshire", "Hartlepool", "Middlesbrough", "Stockton-on-Tees", "Darlington", "County Durham", "Sunderland"],
+    "sources": [
+      {"url": "https://changingfuturesfostering.co.uk/why-foster-with-us/fostering-agency-near-me/", "retrievedOn": "2026-11-28", "supports": ["areasServed"]}
+    ],
+    "notes": "Own 'Where do we operate?' list: Yorkshire (incl. North Yorkshire); Teesside (Hartlepool, Middlesbrough, Stockton on Tees, Redcar, Darlington); County Durham; Sunderland district. 'Redcar' not added: our pages use 'Redcar and Cleveland' and the source names the town only."
+  },
+  {
+    "id": "amicus-foster-care",
+    "areasServed": ["Bristol", "South Gloucestershire", "Gloucestershire", "Somerset", "North Somerset", "Bath and North East Somerset", "Wiltshire"],
+    "sources": [
+      {"url": "https://amicusfostercare.com/", "retrievedOn": "2026-11-28", "supports": ["areasServed"]}
+    ],
+    "notes": "Own homepage: independent fostering agency based in Bristol, covering Bristol, South Gloucestershire, Gloucestershire, Somerset, North Somerset, Bath and North East Somerset and Wiltshire."
+  },
+  {
+    "id": "fostering-connections",
+    "areasServed": ["London"],
+    "sources": [
+      {"url": "https://www.fostering-connections.com/statement-of-purpose/", "retrievedOn": "2026-11-28", "supports": ["areasServed"]}
+    ],
+    "notes": "Own statement of purpose: operates across London and the southwest, southeast and eastern parts of the country. Only London added; regions not spelled out as our region names."
+  }
+]
