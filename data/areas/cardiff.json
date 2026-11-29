@@ -1,20 +1,41 @@
 {
   "slug": "cardiff",
-  "updatedOn": "2026-11-12",
+  "updatedOn": "2026-11-29",
   "paragraphs": [
-    "Five fostering services list Cardiff as an area they cover: the council's own service, Foster Wales Cardiff, and four independent organisations, all shown above. Foster Wales Cardiff is one of the 22 local authority fostering services in the national Foster Wales network, which runs on a not-for-profit basis. If you foster with the council you care for children it is legally responsible for, with a dedicated social worker of your own; an independent service assesses and supports you itself and looks after children placed with it by councils.",
-    "Fostering in Wales is changing. The Welsh Government has committed to removing private profit from the care of looked-after children, and Cardiff Council has said that by 2027 that care will be provided by public sector, charitable or not-for-profit organisations. When you compare services, it is worth asking each one how it is set up and how the change affects the carers it supports.",
-    "The need is large. In January 2024 the council said 400 children in Cardiff were living in foster care, while 105 foster carers were approved with Foster Wales Cardiff, and that across Wales more than 7,000 children were in care against only 3,800 foster families. Foster Wales set a goal of more than 800 new foster families by 2026. The council's own site speaks of a critical shortage of carers and says hundreds of new foster families are needed across the city each year, for babies and toddlers, teenagers, brothers and sisters, and young parents with their babies.",
-    "Parent and child fostering is one of the roles Foster Wales Cardiff recruits for: a parent and baby usually stay for around 12 weeks, sometimes longer, and the carer needs a spare bedroom and must be at home throughout. Council carers are offered round-the-clock support, peer support events, training and social events with other local fostering families, and Foster Wales lists extras such as a Blue Light Card, free Cadw membership and membership of The Fostering Network.",
-    "We do not yet hold a council allowance page for Cardiff, because the council does not publish its rates by age band and year, so ask each service for its current figures in writing. Talk to Foster Wales Cardiff and to the agencies above, and see the pages for Newport, Bridgend, Swansea and Wales as a whole if you live outside the city."
+    "Foster Wales Cardiff is Cardiff Council's own fostering service and part of Foster Wales, the national network of local authority fostering teams in Wales. The independent organisations shown above also list Cardiff as an area they cover. Foster Wales Cardiff says its team is part of the council and works alongside the child's social worker, so its carers look after children the council is responsible for, usually close to home. An independent service approves, trains and supports its own carers and takes children whom councils ask it to place.",
+    "How children's care is provided in Wales is changing. In August 2023 the council explained that, under a Welsh Government commitment to remove private profit from the care of looked-after children, that care will be provided by public sector, charitable or not-for-profit organisations by 2027. A council committee report in late 2023 added that new providers registering with Care Inspectorate Wales from 1 April 2026 must show they are not for profit, with existing providers expected to move over by 1 April 2027. When you compare services, ask each how it is set up and what the change means for its carers.",
+    "Carers are needed across Wales: in May 2024 the council noted that more than 7,000 children were in care in Wales but there were only 3,800 foster families, and that Foster Wales aimed to recruit over 800 new foster families by 2026. In July 2025 a recruitment drive was proposed to Cardiff's Cabinet, aimed particularly at carers for brothers and sisters, older children and children with complex needs, with help for carers to adapt or extend their homes.",
+    "Foster Wales Cardiff recruits for short-term care, which can last from a few hours to months or years, long-term care, short breaks, disabled children, parent and child, therapeutic care, a teen scheme paid at an enhanced rate, sibling groups, emergency beds for up to 15 days with a retainer between placements, children seeking sanctuary, and supported lodgings for young people aged 16 to 21. Carers have a dedicated support worker, support around the clock, peer events and training.",
+    "We do not yet hold a council allowance page for Cardiff. Foster Wales Cardiff sets out its allowance and fee on its own support page and says pay varies with many factors, so ask the council and the services above for current figures in writing. If you live outside the city, the Newport, Vale of Glamorgan, Caerphilly, Rhondda Cynon Taf and South Wales pages list more services nearby."
   ],
   "sources": [
-    { "title": "Fostering in Cardiff (Foster Wales Cardiff)", "url": "https://cardiff.fosterwales.gov.wales/" },
-    { "title": "Why foster with your local authority (Foster Wales Cardiff)", "url": "https://cardiff.fosterwales.gov.wales/why-foster-with-your-local-authority/" },
-    { "title": "Why choose us? (Foster Wales Cardiff)", "url": "https://cardiff.fosterwales.gov.wales/why-choose-us" },
-    { "title": "Support and fostering allowance in Cardiff (Foster Wales Cardiff)", "url": "https://cardiff.fosterwales.gov.wales/support-and-fostering-allowance-in-cardiff/" },
-    { "title": "Parent and child fostering (Foster Wales)", "url": "https://fosterwales.gov.wales/types-of-fostering-mother-and-baby/" },
-    { "title": "Cardiff foster carers' stories show everyone can bring something to the table (Cardiff Council newsroom, January 2024)", "url": "https://cardiffnewsroom.co.uk/releases/c25/32850.html" },
-    { "title": "Fostering allowances and support in Wales (Foster Wales)", "url": "https://fosterwales.gov.wales/fostering-allowances-and-support-in-wales/" }
+    {
+      "title": "Support and fostering allowance in Cardiff (Foster Wales Cardiff)",
+      "url": "https://cardiff.fosterwales.gov.wales/support-and-fostering-allowance-in-cardiff/"
+    },
+    {
+      "title": "Ways to foster in Cardiff (Foster Wales Cardiff)",
+      "url": "https://cardiff.fosterwales.gov.wales/types-of-fostering/"
+    },
+    {
+      "title": "Not-for-profit fostering in Wales: news release (Cardiff Council newsroom, August 2023)",
+      "url": "https://cardiffnewsroom.co.uk/releases/c25/31978.html"
+    },
+    {
+      "title": "Cardiff foster carer shares family recipe in new celeb-backed cookbook (Cardiff Council newsroom, 13 May 2024)",
+      "url": "https://cardiffnewsroom.co.uk/releases/c25/33527.html"
+    },
+    {
+      "title": "Children's residential homes update, Corporate Parenting Advisory Committee (Cardiff Council, 2023)",
+      "url": "https://cardiff.moderngov.co.uk/documents/s75346/Report.pdf?LLL=-1"
+    },
+    {
+      "title": "Cardiff Council launches 'major drive' to recruit foster carers amid growing demand (Hits Radio South Wales, 11 July 2025)",
+      "url": "https://www.hellorayo.co.uk/hits-radio/south-wales/news/cardiff-scheme-foster-parents-finance"
+    },
+    {
+      "title": "Fostering (Cardiff Council)",
+      "url": "https://cardiff.gov.uk/fostering"
+    }
   ]
 }
