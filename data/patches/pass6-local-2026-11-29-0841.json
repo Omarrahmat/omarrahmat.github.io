@@ -1,0 +1,10 @@
+[
+  {
+    "id": "barnardos-fostering-northern-ireland",
+    "areasServed": ["Belfast"],
+    "sources": [
+      {"url": "https://www.familysupportni.gov.uk/Service/2873", "retrievedOn": "2026-11-29", "supports": ["areasServed"]}
+    ],
+    "notes": "Family Support NI (Department of Health directory) listing for Barnardo's Professional Fostering (Belfast) gives 'Areas covered - Belfast'. Added beside the existing Northern Ireland entry."
+  }
+]
