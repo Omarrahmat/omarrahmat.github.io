@@ -1,0 +1,13 @@
+[
+  {
+    "id": "oak-fostering",
+    "areasServed": ["Oxford", "Bicester", "March", "Hertfordshire"],
+    "sources": [
+      {"url": "https://oakfostering.co.uk/fostering-in-oxford/", "retrievedOn": "2026-11-29", "supports": ["areasServed"]},
+      {"url": "https://oakfostering.co.uk/fostering-in-bicester/", "retrievedOn": "2026-11-29", "supports": ["areasServed"]},
+      {"url": "https://oakfostering.co.uk/fostering-agency-in-march/", "retrievedOn": "2026-11-29", "supports": ["areasServed"]},
+      {"url": "https://oakfostering.co.uk/", "retrievedOn": "2026-11-29", "supports": ["areasServed"]}
+    ],
+    "notes": "Oak Fostering's own pages say it recruits carers within a 1.5-hour radius of its Ampthill office and list the places it covers: its Oxford page lists Oxford and describes the agency as supporting households in Oxford; its Bicester and March pages do the same for Bicester and March (Cambridgeshire, listed beside Cambridgeshire); its homepage list includes Hertfordshire. Ampthill is the office only and is not added."
+  }
+]
