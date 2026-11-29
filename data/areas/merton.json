@@ -1,24 +1,19 @@
 {
   "slug": "merton",
-  "updatedOn": "2026-11-18",
+  "updatedOn": "2026-11-29",
   "paragraphs": [
-    "Merton Council's own fostering service is shown above, together with the independent agencies that list Merton as an area they cover. Fostering with the council means looking after children from the borough with its social workers behind you; an independent agency assesses, approves and supports its own carers. Merton says its own carers are the first port of call for its children, and only those it cannot place with them go to other agencies.",
-    "The council's sufficiency strategy, issued in February 2022, gives the clearest picture. Merton looked after 142 children on 31 March 2021, down from 154 a year earlier, and 85% of them lived in foster care, against 71% nationally. Just under half (46%) were with the council's own carers. It had 81 approved fostering households (71 mainstream and 10 family and friends carers) and had recruited 13 mainstream carers in the year, and only about a third of children were placed inside the borough. The strategy commits to more council foster homes, especially for unaccompanied young people aged 15 to 17, teenagers with complex needs, brothers and sisters, and parents with babies.",
-    "Merton says Ofsted rated its service Good with Outstanding features. Its carers get their own supervising social worker, a duty social worker out of hours and at weekends, training before approval and through the year, a buddy for newly approved carers, a Foster Carer Association that meets regularly, and a paid Fostering Network membership. The council describes its allowance as based on the child's age and needs but does not publish the figures there. It also uses the Mockingbird model, in which six to ten fostering homes form a group around a hub home with two spare beds for sleepovers and monthly get-togethers.",
-    "Talk to the council and two or three of the agencies before you decide, and ask each what it pays and how it supports carers. If you live near the borough's edges, the Croydon, Sutton, Wandsworth, Lambeth, South London and London pages list more services nearby."
+    "Merton Council's own fostering service is shown above, together with the independent agencies that list Merton as an area they cover. Fostering with the council means looking after children from the borough, with its social workers supporting you; an independent agency assesses, approves and supervises its own carers and looks after children that councils ask it to place. Merton says it offers its placements to its own carers before it approaches agencies, and that its service is not run for profit.",
+    "The council welcomes carers for children of every age, but it says it is short of carers for teenagers, brothers and sisters who need to stay together, and unaccompanied asylum-seeking children, whose numbers coming into its care are rising. It also looks for carers for parents with babies, for children with special needs and for long-term fostering. A placement can last a few days, a couple of months, or a year and more.",
+    "To foster a Merton child you need to live in Merton or a neighbouring borough and have a full-time spare bedroom. You can own your home or rent it, be single, married or living with a partner, and be in work or not, provided you can be flexible. The council says it considers applicants regardless of age, ethnicity, sexuality or faith. Preparation training normally runs over three weekdays, with a half-day Saturday workshop led by care leavers.",
+    "In August 2025 the council reported that Ofsted had again rated Merton's children's services as a whole Outstanding, the grade first given in February 2022. Its carers get a supervising social worker with supervision at least monthly, a duty social worker 24 hours a day, every day of the year, ongoing training, a buddy for newly approved carers, a Foster Carer Association and paid membership of The Fostering Network. The council does not publish its weekly allowances, which it says depend on the carer's skills and experience and on the child's age, so ask for the figures, and ask the agencies above the same. Carers already approved elsewhere can transfer, and Merton aims to complete that assessment within three months.",
+    "If you live near the borough's edges, the Croydon, Sutton, Kingston upon Thames, Wandsworth, Lambeth, South London and London pages list more services nearby."
   ],
   "sources": [
-    {
-      "title": "Securing Sufficient Accommodation for Children in Care and Care-Experienced Young People, February 2022 (Merton Council)",
-      "url": "https://www.merton.gov.uk/system/files/Sufficiency%20Strategy%20Final%202022%20%281%29.pdf"
-    },
-    {
-      "title": "Why choose us? Fostering with Merton (Merton Council)",
-      "url": "https://merton.gov.uk/social-care/children-young-people-and-families/fostering/why-choose-merton"
-    },
-    {
-      "title": "Mockingbird Family Model (Merton Council)",
-      "url": "https://merton.gov.uk/social-care/children-young-people-and-families/fostering/mockingbird-family-model"
-    }
+    { "title": "Who needs fostering (Merton Council)", "url": "https://www.merton.gov.uk/social-care/children-young-people-and-families/fostering/who-needs-fostering" },
+    { "title": "Could you foster? (Merton Council)", "url": "https://merton.gov.uk/social-care/children-young-people-and-families/fostering/could-you-foster" },
+    { "title": "Payments and support (Merton Council)", "url": "https://merton.gov.uk/social-care/children-young-people-and-families/fostering/payments-and-support" },
+    { "title": "Why choose us? (Merton Council)", "url": "https://merton.gov.uk/social-care/children-young-people-and-families/fostering/why-choose-merton" },
+    { "title": "Transferring from an agency (Merton Council)", "url": "https://merton.gov.uk/social-care/children-young-people-and-families/fostering/transferring-from-an-agency" },
+    { "title": "Merton Children's Services retain Outstanding Ofsted rating (Merton Council, August 2025)", "url": "https://news.merton.gov.uk/category/adoption-and-fostering/" }
   ]
 }

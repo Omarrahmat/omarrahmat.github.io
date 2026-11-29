@@ -1,20 +1,17 @@
 {
   "slug": "telford",
-  "updatedOn": "2026-11-17",
+  "updatedOn": "2026-11-29",
   "paragraphs": [
-    "The services shown above all name Telford as an area they cover. Telford & Wrekin Council runs its own fostering service, and our Telford and Wrekin page lists the services covering the wider borough, so if you live in the town it is worth reading both pages before deciding who to speak to.",
-    "The main difference between a council and an independent agency is who assesses, approves and supports you. Fostering with the council means caring for the borough's own children, with its social workers behind you. An agency carries out its own assessment and approval, gives you a supervising social worker of its own, and cares for children that councils, Telford & Wrekin among them, ask it to look after. Fees, training and out-of-hours help vary from one service to another, so ask each one what it pays and what support it gives.",
-    "Telford & Wrekin Council's placement sufficiency assessment, which informed its plans for 2024 to 2029, counted 438 children in its care in November 2023. On those figures, 144 were in the council's own foster placements, 107 in what the council calls private foster care, and 53 with relatives or friends in kinship care. The council recruited 85 and 75 foster carers in 2019/20 and 2020/21, and 50 over the following two years, and the assessment records that its use of independent agencies has stayed steady. It also points to a growing need for homes for older children, including young people aged 16 and over, which is worth raising with any service if you feel able to care for teenagers.",
-    "For more choice, the Shropshire page lists six services and the Wolverhampton page nine. Speak to two or three, ask how they match children with carers and how soon your assessment could start, and compare their answers before you apply."
+    "The services shown above all name Telford as an area they cover, among them Telford & Wrekin Council's own fostering service. Our Telford and Wrekin page covers the wider borough, including what the council asks of applicants, so it is worth reading both before you decide who to call.",
+    "The council's placement sufficiency analysis, written to inform its commissioning and sufficiency strategy for 2024 to 2029, counted 438 children in its care in November 2023. What stands out is age. For the first time, young people aged 16 and over were coming into care faster than they were leaving it, the number of 10 to 15-year-olds entering care had risen sharply since 2020, and the report says older children are especially hard to find the right homes for. It also notes a shift towards kinship care, where relatives or family friends step in, as an early and preferred option. If you feel able to care for a teenager, that is the clearest local need to raise with any service.",
+    "The council has been taking that message out into the town. In May 2024 it held a walk and talk in Telford Town Park and an information evening at Ketley Community Centre, and in early 2025 it ran drop-in evenings at Ketley with no booking needed, alongside online sessions. Its cabinet member for children has said that even someone who can foster for only a few days a month should get in touch, because part-time fostering is offered as well as full-time care.",
+    "Fostering with the council means caring for the borough's own children with its social workers behind you. An independent agency assesses and approves you itself, gives you its own supervising social worker and looks after children councils ask it to place. Each sets its own fees and support, so ask the council and two or three of the agencies the same questions about pay, training and help out of hours.",
+    "For more choice, the Telford and Wrekin, Shropshire and Wolverhampton pages list services across the surrounding area."
   ],
   "sources": [
-    {
-      "title": "Placement sufficiency: cared for children and care leavers 2024 to 2029 (Telford & Wrekin Council)",
-      "url": "https://www.telford.gov.uk/media/qkrdm2v5/placement-sufficiency-cared-for-children-care-leavers-2024-to-2029.pdf"
-    },
-    {
-      "title": "Fostering agencies in Telford and Wrekin (Fostering Today)",
-      "url": "https://fosteringtoday.com/fostering-agencies/telford-and-wrekin/"
-    }
+    { "title": "Placement sufficiency: cared for children and care leavers 2024 to 2029 (Telford & Wrekin Council)", "url": "https://www.telford.gov.uk/media/qkrdm2v5/placement-sufficiency-cared-for-children-care-leavers-2024-to-2029.pdf" },
+    { "title": "Fostering with Telford & Wrekin Council keeps children local (Telford & Wrekin Council, 14 May 2024)", "url": "https://newsroom.telford.gov.uk/news/fostering-with-telford-wrekin-council-keeps-children-local" },
+    { "title": "Foster with Telford and Wrekin Council (Telford & Wrekin Council, 14 February 2025)", "url": "https://newsroom.telford.gov.uk/news/foster-with-telford-and-wrekin-council" },
+    { "title": "Fostering (Telford & Wrekin Council)", "url": "https://telford.gov.uk/fostering" }
   ]
 }
