@@ -1,0 +1,14 @@
+[
+  {
+    "id": "caldecott-fostering",
+    "areasServed": ["Kent"],
+    "sources": [
+      {
+        "url": "https://files.ofsted.gov.uk/v1/file/50055672",
+        "retrievedOn": "2026-11-29",
+        "supports": ["areasServed"]
+      }
+    ],
+    "notes": "Ofsted inspection report for Caldecott Fostering (URN SC420507, inspected 21-24 Jan 2019): 'This independent fostering agency provides support to 13 children, mainly in the Kent area.' Ofsted provider page (opened 29 Nov 2026) still lists the service under Kent local authority. Only Kent added; no town or borough named."
+  }
+]
