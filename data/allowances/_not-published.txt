@@ -234,3 +234,5 @@ together-for-children-sunderland-fostering, 2026-11-28, re-check: search found n
 cornwall-council-fostering, 2026-11-28, re-check: search found only adult social care fees and charges, no fostering scale
 foster-wales-cardiff, 2026-11-29, re-check: Foster Wales Cardiff support page still gives only an allowance range (£208-260 a week by age, no bands) and a single £200 fee, no year
 foster-for-lancashire, 2026-11-29, re-check: council paper "Appendix A" (council.lancashire.gov.uk s213288) could not be opened; no dated 2026-27 scale read
+foster-wales-vale-of-glamorgan, 2026-11-29, re-check: support and allowance page gives only ranges (child allowance £208-260 a week by age, fee £176-£308 a week), no age bands, levels or year
+angus-council-fostering, 2026-11-29, re-check: Fostering allowances and pay page still would not open
