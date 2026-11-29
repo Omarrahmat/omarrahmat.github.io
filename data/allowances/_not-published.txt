@@ -232,3 +232,5 @@ foster-for-plymouth, 2026-11-28, re-check: newest council figures are the April 
 city-of-edinburgh-council-fostering, 2026-11-28, re-check: search shows only the May 2026 council news on fees; no council allowance table found
 together-for-children-sunderland-fostering, 2026-11-28, re-check: search found no Sunderland or Together for Children 2026-27 allowance or fee scale
 cornwall-council-fostering, 2026-11-28, re-check: search found only adult social care fees and charges, no fostering scale
+foster-wales-cardiff, 2026-11-29, re-check: Foster Wales Cardiff support page still gives only an allowance range (£208-260 a week by age, no bands) and a single £200 fee, no year
+foster-for-lancashire, 2026-11-29, re-check: council paper "Appendix A" (council.lancashire.gov.uk s213288) could not be opened; no dated 2026-27 scale read
