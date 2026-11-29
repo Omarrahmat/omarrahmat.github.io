@@ -1,0 +1,14 @@
+[
+  {
+    "id": "fostering-hampshire-children",
+    "areasServed": ["Aldershot"],
+    "sources": [
+      {
+        "url": "https://www.hants.gov.uk/socialcareandhealth/fostering/trainingandsupport/hampshirehive",
+        "retrievedOn": "2026-11-29",
+        "supports": ["areasServed"]
+      }
+    ],
+    "notes": "Hampshire County Council's own fostering page on Hampshire Hive (opened 29 Nov 2026): 'There are currently twenty three Hives across Hampshire each led by a Hive Carer Support Worker', including a Hive Carer Support Worker 'for Aldershot and Hampshire 3' and a section headed 'Aldershot & Farnborough 2'. Hampshire County Council is the fostering service for Aldershot, and the page shows it supports foster carers there. Only Aldershot added (a target place); Farnborough and other Hive towns not added this run."
+  }
+]
