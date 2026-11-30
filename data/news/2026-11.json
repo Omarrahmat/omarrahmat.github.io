@@ -693,5 +693,41 @@
         "date": "2026-11-19"
       }
     ]
+  },
+  {
+    "slug": "ofsted-ownership-children-social-care-providers-2026-fostering-agencies",
+    "title": "Ofsted ownership figures: councils hold 59% of fostering places and 84% of independent agencies are private",
+    "standfirst": "Ofsted's second annual look at who owns children's social care providers finds just over 480 fostering agencies in England, most of them independent, with a quarter of all fostering places linked to ten organisations.",
+    "publishedOn": "2026-11-30",
+    "eventDate": "2026-11-26",
+    "topics": [
+      "research",
+      "regulation",
+      "agencies",
+      "councils",
+      "england"
+    ],
+    "body": [
+      "Ofsted published its statistics on the ownership of children's social care providers in England on 26 November 2026. The release looks at fostering agencies, children's homes and supported accommodation as they stood on 31 March 2026, and traces each provider up its chain of companies to the organisation at the top. It is the second year of the series, which Ofsted still labels official statistics in development, and for the first time it includes council-run fostering services alongside independent ones.",
+      "Ofsted counted just over 480 fostering agencies in England. Most of them (71%) were independent fostering agencies, and 8 of those were run on behalf of a local authority under an alternative delivery model, such as a trust. Among the independent agencies, 84% were privately owned and 16% were in the voluntary sector.",
+      "Councils still provide most of the places. Services run by or on behalf of local authorities accounted for 59% of all fostering places, or 49,200, a figure that includes formal kinship care and fostering to adopt. Looking across the whole sector, 25% of fostering places were linked to the ten largest organisations at the top of an ownership chain: five of those own or control independent agencies and hold 17% of places between them, and five are councils, holding 8%. The two largest private owners each held about 6% of all fostering places, and their positions were unchanged from last year.",
+      "Most of the sector is made up of small, stand-alone organisations. Ofsted found that 93% of fostering ownership chains include just one fostering agency. During 2025-26, 13 new independent fostering agencies registered with Ofsted, each linked to a different parent organisation and all in the private sector.",
+      "For anyone thinking about fostering, the figures are a reminder that there is real choice. You can foster for your own council's fostering service, for a voluntary or charitable agency, or for a privately owned independent agency, and the support, training and allowances on offer differ between them. It is worth asking any service you speak to who runs it, how many carers it supports locally, and what it pays. Our directory lists fostering services across the UK, and our council pay pages show what each council publishes about its allowances and fees.",
+      "Ofsted says it publishes these statistics once a year and is assessing whether they can become full official statistics. The methodology links the work to the Children's Wellbeing and Schools Act 2026, and Ofsted says it will consult key stakeholders as the series develops."
+    ],
+    "sources": [
+      {
+        "title": "Main findings: ownership of children's social care providers in England 2026",
+        "url": "https://www.gov.uk/government/statistics/ownership-of-childrens-social-care-providers-in-england-2026/main-findings-ownership-of-childrens-social-care-providers-in-england-2026",
+        "publisher": "Ofsted",
+        "date": "2026-11-26"
+      },
+      {
+        "title": "Methodology: ownership of children's social care providers in England 2026",
+        "url": "https://www.gov.uk/government/statistics/ownership-of-childrens-social-care-providers-in-england-2026/methodology-ownership-of-childrens-social-care-providers-in-england-2026",
+        "publisher": "Ofsted",
+        "date": "2026-11-26"
+      }
+    ]
   }
 ]
