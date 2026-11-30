@@ -1,17 +1,32 @@
 {
   "slug": "wiltshire",
-  "updatedOn": "2026-11-06",
+  "updatedOn": "2026-11-30",
   "paragraphs": [
-    "Wiltshire Council looks after around 500 children and young people, according to its May 2026 fostering update. It has its own fostering service, recruiting through the Fostering South West partnership of council services, and children from the county may also live with independent agencies such as those on this page.",
-    "The council says carers are most needed for older children and teenagers, for brothers and sisters who need to stay together, for children who have arrived in the UK separated from their families, and for emergency placements at short notice.",
-    "You can be single, married, working or retired. You need to be 21 or over with a spare bedroom, although a baby up to 12 months can sleep in your room if there is space for a cot.",
-    "In its 2025 recruitment news the council says carers receive weekly payments of £410 to £760 per child, depending on skills and experience. Emergency carers, who are available for at least 14 nights a month, receive £900 a week when a child is placed and £500 a week when they are available but not caring for a child. The council also offers training and a dedicated support team.",
-    "The council runs information sessions and drop-ins across the county. Compare its offer with two or three of the agencies below before you decide."
+    "Children in care in Wiltshire, from Salisbury and Trowbridge to Chippenham, Devizes, Melksham and Marlborough, are looked after by Wiltshire Council's own fostering service and by independent agencies such as the services shown above. In May 2026 the council said about 350 foster carers were already working with it, and it was still asking more families to come forward.",
+    "Wiltshire Council also hosts Fostering South West, a hub launched in April 2024 with Department for Education funding that brings together 14 councils in the region to recruit carers from all kinds of backgrounds. The council supports its carers through the Mockingbird family model, in which groups of fostering households support one another, and it runs part-time overnight short breaks with families and supported lodgings for young people as well as fostering.",
+    "There is no typical carer, the council says: people of any background, single or in a couple, working or retired, can apply. In January 2026 it described weekly payments of £410 to £760 per child, alongside full training and support around the clock. Its emergency carers, who must be available at least 14 nights a month and have one adult fostering full-time, receive £900 a week per child when a child is with them and £500 a week when no child is placed. You need to be over 21 with a spare room.",
+    "The council holds drop-in sessions in towns across the county and online information evenings. Compare what it offers with two or three of the services above, asking about support, training and pay, before you decide."
   ],
   "sources": [
-    { "title": "This Is Fostering in Wiltshire: how local carers are changing lives (Wiltshire Council, May 2026)", "url": "https://www.wiltshire.gov.uk/news/this-is-fostering-in-wiltshire-how-local-carers-are-changing-lives" },
-    { "title": "Wiltshire Council calls for more foster carers to support teenagers in need", "url": "https://www.wiltshire.gov.uk/news/wiltshire-council-calls-for-more-foster-carers-to-support-teenagers-in-need" },
-    { "title": "Wiltshire Council urges people to foster and help keep brothers and sisters together", "url": "https://www.wiltshire.gov.uk/news/wiltshire-council-urges-people-to-foster-and-help-keep-brothers-and-sisters-together" },
-    { "title": "Can you provide an emergency home for a young person? (Wiltshire Council)", "url": "https://www.wiltshire.gov.uk/news/can-you-provide-an-emergency-home-for-a-young-person-when-they-need-it-the-most" }
+    {
+      "title": "Fostering (Wiltshire Council)",
+      "url": "https://wiltshire.gov.uk/fostering"
+    },
+    {
+      "title": "Call for heroes to open hearts and homes to children in need (Hits Radio, 7 May 2026)",
+      "url": "https://www.hellorayo.co.uk/hits-radio/swindon/news/foster-carers-needed-wiltshire-council"
+    },
+    {
+      "title": "Could fostering be your New Year's resolution in 2026? (The Bath and Wiltshire Parent, 7 January 2026)",
+      "url": "https://thebathandwiltshireparent.co.uk/2026/01/could-fostering-be-your-new-years-resolution-in-2026/"
+    },
+    {
+      "title": "What is emergency foster care? (Wiltshire Council)",
+      "url": "https://fostering.wiltshire.gov.uk/emergency-foster-care"
+    },
+    {
+      "title": "Local council fostering partnership launched in the South West of England (Dorset Council)",
+      "url": "https://www.dorsetcouncil.gov.uk/news/local-council-fostering-partnership-launched-in-the-south-west-of-england-1"
+    }
   ]
 }

@@ -1,27 +1,68 @@
 {
   "slug": "wales",
-  "updatedOn": "2026-11-05",
+  "updatedOn": "2026-11-30",
   "paragraphs": [
-    "Across Wales, children who cannot live at home are looked after by the 22 council fostering services, which work together under the national name Foster Wales, and by the charities and independent agencies listed on this page. In March 2025 Bridgend County Borough Council said Wales had more than 7,000 children in the care system but only about 3,800 foster families, and that Foster Wales aimed to recruit more than 800 new foster families by 2026.",
-    "Wales is changing who can provide foster care. Under the Health and Social Care (Wales) Act 2025, the Welsh Government says that from 1 April 2026 any new fostering provider registering in Wales must be not-for-profit, and existing profit-making providers cannot add new services. Care Inspectorate Wales checks that providers meet the rules, and the government says the changes are being phased in carefully so that no child's care is disrupted. Its stated aim is that, in future, care for looked after children will come only from councils, charities and other not-for-profit organisations.",
-    "For you as a prospective carer, the practical step is the same as anywhere: talk to your local Foster Wales service and to one or two of the other services below, and ask each about training, support at any hour, what they pay, and how the new rules affect them. Fostering services in Wales register with Care Inspectorate Wales."
+    "Wales has 22 councils, and each runs its own fostering team under the shared name Foster Wales: from Anglesey, Gwynedd, Conwy, Denbighshire, Flintshire and Wrexham in the north, through Ceredigion, Powys and Pembrokeshire, to Carmarthenshire, Swansea, Neath Port Talbot, Bridgend, the Valleys councils, Cardiff, the Vale of Glamorgan, Newport and Monmouthshire in the south. Foster Wales was launched in July 2021 to bring those council services together as one network, funded by the Welsh Government, and in June 2026 the government said all 22 were working to a shared plan for 2026 to 2028. Independent and charitable services such as those shown above also take carers across Wales.",
+    "Wales is changing who can provide foster care. Since 1 April 2026 any new fostering provider registering in Wales has had to be not for profit, and existing profit-making providers cannot add new services. The Welsh Government says that from 1 April 2027 profit-making providers will not be able to approve new foster carers unless they have re-established as not for profit. Care Inspectorate Wales oversees the change. If you are talking to an agency, ask how it is set up and what this means for its carers.",
+    "On pay, Foster Wales's 2026/27 guide puts the weekly allowance for a child in Wales at usually around £229 for under-fours, rising to £260 for young people over 16. Councils and agencies can pay more than this, and most add a fee for the carer, so ask each service for its full figures.",
+    "For local detail, see our pages for North Wales and South Wales and for places such as Cardiff, Swansea, Newport, Wrexham, Gwynedd, Powys and Carmarthenshire. Then contact your own council's Foster Wales team and two or three of the services above, and compare training, support at any hour and pay."
   ],
   "sources": [
+    {
+      "title": "Foster Wales: find the Foster Wales team in your local area",
+      "url": "https://fosterwales.gov.wales/your-local-authority/"
+    },
+    {
+      "title": "About Foster Wales",
+      "url": "https://fosterwales.gov.wales/about-us"
+    },
+    {
+      "title": "Foster Wales: guide to foster carer pay (2026/2027 allowances)",
+      "url": "https://fosterwales.gov.wales/?p=1021"
+    },
     {
       "title": "Wales leading the way: profit removed from children's homes, fostering and secure accommodation from 1 April (Welsh Government, 10 March 2026)",
       "url": "https://www.gov.wales/wales-leading-way-profit-removed-childrens-homes-fostering-and-secure-accommodation-1-april"
     },
     {
-      "title": "Removing profit from the care of children looked after newsletter: March 2026 (Welsh Government)",
-      "url": "https://www.gov.wales/removing-profit-care-children-looked-after-newsletter-march-2026-html"
+      "title": "Removing profit from the care of children looked after newsletter: June 2026 (Welsh Government)",
+      "url": "https://www.gov.wales/node/76959"
     },
     {
-      "title": "Foster carers in Bridgend County Borough welcome plan to phase profit out of children's care (Bridgend County Borough Council, 4 March 2025)",
-      "url": "https://bridgend.gov.uk/news/foster-carers-in-bridgend-county-borough-welcome-plan-to-phase-profit-out-of-children-s-care"
+      "title": "Fostering Today: fostering agencies in North Wales",
+      "url": "https://fosteringtoday.com/fostering-agencies/north-wales/"
     },
     {
-      "title": "Foster Wales Carmarthenshire (Carmarthenshire County Council)",
-      "url": "https://www.carmarthenshire.gov.wales/council-services/children-family-services/fostering/"
+      "title": "Fostering Today: fostering agencies in South Wales",
+      "url": "https://fosteringtoday.com/fostering-agencies/south-wales/"
+    },
+    {
+      "title": "Fostering Today: fostering agencies in Cardiff",
+      "url": "https://fosteringtoday.com/fostering-agencies/cardiff/"
+    },
+    {
+      "title": "Fostering Today: fostering agencies in Swansea",
+      "url": "https://fosteringtoday.com/fostering-agencies/swansea/"
+    },
+    {
+      "title": "Fostering Today: fostering agencies in Newport",
+      "url": "https://fosteringtoday.com/fostering-agencies/newport/"
+    },
+    {
+      "title": "Fostering Today: fostering agencies in Wrexham",
+      "url": "https://fosteringtoday.com/fostering-agencies/wrexham/"
+    },
+    {
+      "title": "Fostering Today: fostering agencies in Gwynedd",
+      "url": "https://fosteringtoday.com/fostering-agencies/gwynedd/"
+    },
+    {
+      "title": "Fostering Today: fostering agencies in Powys",
+      "url": "https://fosteringtoday.com/fostering-agencies/powys/"
+    },
+    {
+      "title": "Fostering Today: fostering agencies in Carmarthenshire",
+      "url": "https://fosteringtoday.com/fostering-agencies/carmarthenshire/"
     }
   ]
 }
