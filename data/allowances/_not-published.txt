@@ -237,3 +237,5 @@ foster-for-lancashire, 2026-11-29, re-check: council paper "Appendix A" (council
 foster-wales-vale-of-glamorgan, 2026-11-29, re-check: support and allowance page gives only ranges (child allowance £208-260 a week by age, fee £176-£308 a week), no age bands, levels or year
 angus-council-fostering, 2026-11-29, re-check: Fostering allowances and pay page still would not open
 hertfordshire-county-council-fostering-service, 2026-11-30, re-check: fostering-payments page now lists allowances (£203-£298 a week by age) and skills payments but states no year; payment-for-foster-carers PDF is undated and gives different, lower figures
+essex-fostering, 2026-11-30, re-check: finances page says 2026/27 rises 3.4% from 1 April but gives no 2026-27 figures; age-band allowances page dated 1 April 2024, earn page 1 April 2025
+bradford-children-and-families-trust-fostering, 2026-11-30, re-check: handbook money chapter (updated Feb 2026) gives no figures and points to a "Current Foster Carer Payments" document whose link could not be found
