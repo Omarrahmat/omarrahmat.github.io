@@ -1,14 +1,20 @@
 {
   "slug": "hampshire",
-  "updatedOn": "2026-11-04",
+  "updatedOn": "2026-11-30",
   "paragraphs": [
-    "Children in care in Hampshire are looked after by Hampshire County Council's own service, Fostering Hampshire Children, and by the independent fostering agencies listed on this page. In July 2025 the council said it needed to find 150 new fostering households by the end of 2026.",
-    "The council looks for carers for children of every age, from babies to teenagers, as well as brothers and sisters who need to stay together and children with additional needs or disabilities. It offers short-term and long-term fostering, emergency and out-of-hours care, respite breaks and parent and child placements. It has also appealed for carers who can offer a home to young people who have arrived in the UK alone seeking refuge.",
-    "To apply to the council you need to be over 21 and have a spare bedroom. You do not need to own your home or have worked with children before. Carers receive training, their own supervising social worker and access to the Hampshire Hive, a local network that aims to give fostering families the feel of an extended family. The council says its allowances are competitive but does not publish the figures in its news releases, so ask for the current rates when you enquire.",
-    "Agencies set their own fees and support, so it is worth speaking to the council and two or three of the agencies below, and asking each about training, out-of-hours help and what they pay, before you choose."
+    "This page covers Hampshire County Council's area, from Aldershot and Basingstoke to Winchester, Andover and the New Forest. Portsmouth and Southampton run their own fostering services and have their own pages. The services shown above take enquiries from people in the county: the council's own service, Fostering Hampshire Children, and independent agencies. With the council you care for Hampshire's own children and are supported by its social workers; an agency assesses, approves and supports its own carers and takes children that councils ask it to place.",
+    "The council says the gap between the number of children who need a home and the number of foster carers available keeps widening. One group it names is young people who have arrived in the UK alone seeking refuge: it says there is a shortage of carers for them, and that the children it currently looks after in this way are aged 11 to 17. Carers who take them have a specialist social worker who visits weekly at first, interpreters for meetings, and a course on caring for children seeking refuge.",
+    "To apply to the council you need to be over 21; there is no upper age limit. A spare bedroom is essential, but you do not need to own your home: renters need their landlord's agreement and no arrears. You can work if you have the flexibility to support a child during the week, and you do not need to drive. The council says the process usually takes four to six months. Service families are welcome to apply. The council says fostering is not possible from single living accommodation, but families in service family accommodation can be assessed, including where one partner is often away, provided both are met in person. It asks that you expect to stay in Hampshire for at least two years after approval.",
+    "Council carers belong to a Hive, a group of 10 to 15 fostering families with its own support worker, and the council says there are more than twenty across the county. They also get free FosterTalk membership. The council pays an allowance for each child that rises with age, and a skills fee set by level. Our Hampshire pay page does not yet show 2026-27 rates, because we could not find a current published scale, so ask the council and each agency what they pay now.",
+    "If you live near the county's edges, the Southampton, Portsmouth, Isle of Wight, Dorset, Wiltshire, Berkshire, Surrey and West Sussex pages list more services."
   ],
   "sources": [
-    { "title": "Could you help change a child's life, one unforgettable moment at a time? (Hampshire County Council news, July 2025)", "url": "https://www.hants.gov.uk/News/20250704fostering" },
-    { "title": "Loving homes needed in Hampshire for children seeking refuge (Fostering Hampshire Children)", "url": "https://www.hants.gov.uk/socialcareandhealth/fostering/storiesandevents/news/loving-homes-needed-190124" }
+    { "title": "Fostering: frequently asked questions (Hampshire County Council)", "url": "https://www.hants.gov.uk/socialcareandhealth/fostering/consideringfostering/faqs" },
+    { "title": "Reasons to foster with Hampshire County Council Fostering Service", "url": "https://www.hants.gov.uk/socialcareandhealth/fostering/consideringfostering/ninereasons" },
+    { "title": "Fostering a child seeking refuge (Hampshire County Council)", "url": "https://www.hants.gov.uk/uasc" },
+    { "title": "Fostering in the Armed Forces (Hampshire County Council)", "url": "https://www.hants.gov.uk/socialcareandhealth/fostering/typesoffostering/armedforces" },
+    { "title": "Allowances and the Hampshire Hive (Hampshire County Council)", "url": "https://www.hants.gov.uk/hampshirehive" },
+    { "title": "Fostering with Hampshire County Council", "url": "https://www.hants.gov.uk/socialcareandhealth/fostering" },
+    { "title": "Hampshire foster carer allowances (Fostering Today)", "url": "https://fosteringtoday.com/fostering-allowance/hampshire/" }
   ]
 }
