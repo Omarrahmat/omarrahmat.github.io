@@ -1,16 +1,16 @@
 {
   "slug": "london",
-  "updatedOn": "2026-11-19",
+  "updatedOn": "2026-11-30",
   "paragraphs": [
-    "Every London borough runs its own fostering service, and more and more of them recruit together. In May 2024 fourteen boroughs combined their recruitment: Waltham Forest, Barking and Dagenham, Havering, Newham, Redbridge and Tower Hamlets as Local Community Fostering in the north-east, and Brent, Ealing, Hammersmith and Fulham, Harrow, Hillingdon, Hounslow, Kensington and Chelsea and Westminster as Foster with West London. In the north, Barnet, Camden, Enfield, Hackney, Haringey and Islington have worked together since 2012 and now share the North London Fostering Hub, led by Camden. Alongside the councils, the independent agencies shown above approve and support carers across the capital.",
-    "The two routes work differently. A borough approves you itself and places its own children with you. An independent agency assesses, trains and supervises you, and councils ask it to find homes for the children they look after. Compare the training and support each offers as well as the pay.",
-    "The shortage is plain in the official figures. When the fourteen boroughs launched, Tower Hamlets said there were four children in the capital needing a foster place for every approved carer, and that approved fostering households had fallen from 3,685 in 2014 to 2,560 at the end of March 2023. Ofsted's figures for the year to March 2025, as reported by the Barnet Post, showed 2,425 council fostering households in London, down from 3,365 in 2020-21. London councils approved about 240 new households that year, up from 190, while about 270 stopped fostering.",
-    "Space is often the hurdle. Children aged two and over need a bedroom of their own, and one in three people asked in a 2024 Foster Care Fortnight survey said they did not have the room. The North London hub expects the government's Room Makers scheme, which funds changes to a home that create extra space, to be extended to every fostering hub. Some boroughs add their own help: from 2026-27 Tower Hamlets is refunding Council Tax in full to newly approved carers at the end of their first year.",
-    "If you have a spare room, talk to your own borough and to two or three of the agencies above before you choose. The pages for Croydon, Barnet, Newham and Tower Hamlets, among other boroughs, list the services covering each part of London."
+    "In London, fostering is organised borough by borough. Each council looks after its own children in care and approves its own carers, but twenty of them now recruit through shared front doors: one for six boroughs in the north-east and one for eight in the west, both opened in May 2024, and the North London Fostering Hub, led by Camden, for Barnet, Camden, Enfield, Hackney, Haringey and Islington. The independent agencies shown above also approve carers across the capital and take children that boroughs ask them to place.",
+    "The difference matters when you choose. A borough approves you and places its own children with you, often near their schools. An agency assesses, trains and supervises you, may place children from several boroughs, and sets its own fees and support, so ask both what they pay and who you would call at night.",
+    "The capital is short of carers. Ofsted's figures for the year to March 2025, reported by the Barnet Post, counted 2,425 council fostering households in London, against 3,365 in 2020-21; boroughs approved about 240 new households that year while about 270 stopped. When the east and west London partnerships launched, Tower Hamlets said there were four children needing a foster home for every approved carer.",
+    "Interest is not the problem so much as following it through. A YouGov poll of Londoners quoted by the boroughs in May 2024 found that one Londoner in five had thought about fostering, but Tower Hamlets said seven in ten people who enquire drop out before the end, and the Barnet Post reported 5,130 London households enquiring in a year against 355 applications. Space is often the barrier: children aged two and over need their own bedroom, and one in three people asked said they had no room. Camden says the government's Room Makers fund, which helps carers adapt their homes for an extra child, is to reach every fostering hub, and Tower Hamlets is refunding Council Tax in full to carers it approves from 2026-27, at the end of their first year.",
+    "What a borough pays its own carers varies: our Croydon pay page shows one borough's published rates. Start with your borough's page, such as Croydon, Ealing, Newham or Barnet, and speak to the council and two or three of the services above."
   ],
   "sources": [
     {
-      "title": "Fourteen local authorities pull together to launch new fostering service (Tower Hamlets Council, May 2024)",
+      "title": "Fourteen local authorities pull together to launch new fostering service (Tower Hamlets Council, 24 May 2024)",
       "url": "https://www.towerhamlets.gov.uk/News_events/2024/May/Fourteen-local-authorities-pull-together-to-launch-new-fostering-service.aspx"
     },
     {
@@ -18,16 +18,20 @@
       "url": "https://fostering.camden.gov.uk/fostering-news-events-stories/north-london-fostering-hub/"
     },
     {
-      "title": "Partners (Foster with West London)",
-      "url": "https://fosterwithwestlondon.lbhill1-prd.gosshosted.com/article/12544/Partners"
-    },
-    {
-      "title": "Hundreds of households cease fostering in London (Barnet Post, December 2025)",
+      "title": "Hundreds of households cease fostering in London (Barnet Post, 5 December 2025)",
       "url": "https://barnetpost.co.uk/2025/12/05/hundreds-of-households-cease-fostering-in-london/"
     },
     {
-      "title": "Foster carers to get free council tax (Tower Hamlets Council, May 2026)",
+      "title": "Thousands of prospective fostering households in London but only a fraction actually apply (Barnet Post, 4 December 2024)",
+      "url": "https://barnetpost.co.uk/2024/12/04/thousands-of-prospective-fostering-households-in-london-but-only-a-fraction-actually-apply/"
+    },
+    {
+      "title": "Foster carers to get free council tax (Tower Hamlets Council, 14 May 2026)",
       "url": "https://www.towerhamlets.gov.uk/News_events/2026/May/Foster-carers-to-get-free-council-tax.aspx"
+    },
+    {
+      "title": "Croydon foster carer allowances (Fostering Today)",
+      "url": "https://fosteringtoday.com/fostering-allowance/croydon/"
     }
   ]
 }

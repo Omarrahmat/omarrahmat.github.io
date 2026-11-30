@@ -1,20 +1,18 @@
 {
   "slug": "oxford",
-  "updatedOn": "2026-11-22",
+  "updatedOn": "2026-11-30",
   "paragraphs": [
-    "Children in care who live in Oxford are looked after by Oxfordshire County Council, which runs fostering for the city as well as the rest of the county, and by independent agencies such as those shown above. The council says it wants children to stay in Oxfordshire, close to their families, friends and schools, and describes its own service as fully local and not for profit.",
-    "Since July 2024 the county council has been part of Local Authority Fostering South East, a regional hub for 20 councils set up as part of a Department for Education pilot. When it launched, the council said there were over 11,000 children in care across the South East and fewer than 3,000 council-approved foster carers, and that its aim was more stability for children by placing them locally with its own carers. Enquiries to the council now go through the hub's form.",
-    "On pay, the council says carers on its therapeutic fostering programme can receive up to £30,576 a year for caring for an 11-year-old, that it also makes skills payments, and that for most carers the payments are tax-free on what they receive. Carers also get a support team, local training, support groups and the Mockingbird family model, along with leisure centre discounts, Oxford United match tickets and trips run by the Oxfordshire Foster Care Association.",
-    "If you live in Oxford, speak to the council and to two or three of the agencies above, and compare training, support and payments for the children you could care for. The Oxfordshire page covers the wider county."
+    "Oxford has no fostering service of its own at city level: children in care from the city are looked after by Oxfordshire County Council, which describes its service as fully local and not for profit, and by independent agencies such as those shown above. With the council you care for Oxfordshire's own children, often near their schools and families. An agency assesses, trains and supervises its own carers and takes children whom councils, Oxfordshire among them, ask it to place.",
+    "The council's own figures show why it is recruiting. A report to councillors in autumn 2025 said that at 31 March 2025 its fostering service supported 238 households: 91 kinship carers, 105 mainstream carers and 42 approved for relief, short break or emergency care. In 2024/25 it approved 19 new carers but 34 households stopped fostering, so its places fell for a second year. It reckons it needs 33 more carers to reach the national average, which could mean 52 more children living with council carers, and names teenagers, brothers and sisters, parents with babies, unaccompanied young people seeking asylum and disabled children as the groups it is shortest of homes for.",
+    "The same report describes a Fostering Community Hub launched in September 2025, in which experienced carers lead peer support, monthly groups and social events in three areas of the county, one of them the city, and a loan policy to help carers extend their homes. Oxfordshire has also been part of Local Authority Fostering South East since July 2024, a hub of 20 councils that takes first enquiries.",
+    "You need a spare room, unless you are offering a home to a child under two, who may share your room. The assessment usually takes four to six months and includes a two-day or four-evening preparation course before the fostering panel.",
+    "Our Oxfordshire pay page does not yet show 2026-27 rates, because we could not find a current scale, so ask the council and two or three of the services above what they pay and how they support carers. The Oxfordshire, Buckinghamshire, Thames Valley and Swindon pages list more services nearby."
   ],
   "sources": [
-    {
-      "title": "Fostering with Oxfordshire County Council",
-      "url": "https://www.oxfordshire.gov.uk/node/6972"
-    },
-    {
-      "title": "Oxfordshire County Council joins regional hub to recruit more foster carers (8 July 2024)",
-      "url": "https://news.oxfordshire.gov.uk/oxfordshire-county-council-joins-regional-hub-to-recruit-more-foster-carers/"
-    }
+    { "title": "Cover report: Fostering, Education and Young People Overview and Scrutiny Committee, 21 November 2025 (Oxfordshire County Council)", "url": "https://mycouncil.oxfordshire.gov.uk/documents/s78997/Cover%20Report%20for%20Education%20and%20Young%20People%20Overview%20and%20Scrutiny%20Committee%20-%20Fostering.pdf" },
+    { "title": "Fostering with Oxfordshire County Council", "url": "https://www.oxfordshire.gov.uk/node/6972" },
+    { "title": "Fostering: what happens next (Oxfordshire County Council)", "url": "https://oxfordshire.gov.uk/children-and-families/fostering/become-foster-carer/fostering-what-happens-next" },
+    { "title": "Oxfordshire County Council joins regional hub to recruit more foster carers (8 July 2024)", "url": "https://news.oxfordshire.gov.uk/oxfordshire-county-council-joins-regional-hub-to-recruit-more-foster-carers/" },
+    { "title": "Oxfordshire foster carer allowances (Fostering Today)", "url": "https://fosteringtoday.com/fostering-allowance/oxfordshire/" }
   ]
 }

@@ -1,16 +1,41 @@
 {
   "slug": "hertfordshire",
-  "updatedOn": "2026-11-03",
+  "updatedOn": "2026-11-30",
   "paragraphs": [
-    "Children in care in Hertfordshire are looked after by Hertfordshire County Council's fostering service and by the independent agencies listed on this page. The council's teenage fostering campaign says 975 children are in its care and that two in three of them (67%) are aged 11 to 17, so carers for teenagers are especially needed. Hertfordshire is part of Foster East, a network of 11 councils across the East of England, where more than 7,000 children are in care at any one time.",
-    "To foster with the council you need to be over 21, in good general health and have at least one spare room. You do not need parenting experience, you can have children of your own, and depending on the type of fostering and the child's needs you may be able to keep working.",
-    "Carers receive a weekly payment for their skills and a weekly allowance for each child, along with mileage, a set-up payment for furniture and equipment, holiday, birthday and festive allowances, an initial clothing and uniform allowance and local discounts. The council's recruitment pages quote slightly different top rates for the child allowance, so ask the fostering team for the current figures.",
-    "Support includes preparation training before you start, core courses such as first aid and safeguarding (mostly held in Stevenage or Apsley, near Hemel Hempstead), a social worker who supervises you monthly, an experienced foster carer as a buddy, local support groups, and an out-of-hours line seven days a week. Carers also get membership of The Fostering Network, and specialist training is offered for fostering teenagers.",
-    "If you live in Hertfordshire, speak to the council and two or three of the agencies below, and compare what each offers before you decide."
+    "Across Hertfordshire, children in care are looked after by the county council's own not-for-profit fostering service and by independent agencies such as those shown above. Fostering with the council means caring for Hertfordshire's own children, usually close to home; an agency approves and supervises its own carers and takes children whom councils ask it to place. The council takes first enquiries through Foster East, a partnership of 11 councils from Bedford Borough to Suffolk, which say more than 7,000 children are in care across the East of England at any one time.",
+    "The council's sufficiency statement for 2025 counts 996 children looked after at 31 March 2025, up from 971 a year earlier, including 119 young people who arrived in the UK without their families. Most are older: 58.2% were aged 13 to 17. About one in six has a disability, and 362 children were living outside the county. Its fostering strategy, published in 2023, counted 363 fostering households, set an aim of 60 new ones a year and noted that new council carers had fallen from 54 in 2020/21 to 28 in 2022/23.",
+    "So the council is looking hardest for people who can take teenagers, including short breaks for them, brothers and sisters, and children with complex needs. It also recruits emergency carers who take a child for about ten days, long-term carers, usually for children aged seven and over, weekend sleepover carers, and households for NEST, a small group of six foster homes that work closely together.",
+    "You need to be over 21 and in good general health with a spare room, and some types of fostering fit around work. Approved carers have a supervising social worker who visits monthly, a buddy who already fosters, training mostly in Stevenage or Apsley, and an out-of-hours line seven days a week.",
+    "Our Hertfordshire pay page does not yet show 2026-27 rates, because we could not find a current scale, so ask the council and two or three services above what they pay. The Watford, St Albans, Stevenage, Hertford and Hitchin pages cover the county's towns, and the Luton, Bedfordshire and Essex pages its neighbours."
   ],
   "sources": [
-    { "title": "Foster a teenager (Hertfordshire County Council)", "url": "https://www.hertfordshire.gov.uk/services/childrens-social-care/fostering/campaigns/foster-a-teenager.aspx" },
-    { "title": "Recruiting now (Hertfordshire County Council)", "url": "https://www.hertfordshire.gov.uk/services/childrens-social-care/fostering/campaigns/recruiting-now.aspx" },
-    { "title": "Why foster with us (Hertfordshire County Council)", "url": "https://www.hertfordshire.gov.uk/services/childrens-social-care/fostering/why-foster-with-us.aspx" }
+    {
+      "title": "Children looked after sufficiency statement: annual update 2025 (Hertfordshire County Council)",
+      "url": "https://www.hertfordshire.gov.uk/media-library/documents/about-the-council/data-and-information/cla-sufficiency-statement-2025.pdf"
+    },
+    {
+      "title": "Hertfordshire's fostering strategy 2023-2025 (Hertfordshire County Council)",
+      "url": "https://www.hertfordshire.gov.uk/media-library/documents/childrens-services/hertfordshires-fostering-strategy-2023-2025.pdf"
+    },
+    {
+      "title": "Types of fostering (Hertfordshire County Council)",
+      "url": "https://www.hertfordshire.gov.uk/services/childrens-social-care/fostering/types-of-fostering.aspx"
+    },
+    {
+      "title": "Foster a teenager (Hertfordshire County Council)",
+      "url": "https://www.hertfordshire.gov.uk/services/childrens-social-care/fostering/campaigns/foster-a-teenager.aspx"
+    },
+    {
+      "title": "Why foster with us (Hertfordshire County Council)",
+      "url": "https://www.hertfordshire.gov.uk/services/childrens-social-care/fostering/why-foster-with-us.aspx"
+    },
+    {
+      "title": "About Foster East (Norfolk County Council)",
+      "url": "https://www.norfolk.gov.uk/article/59110/About-Foster-East"
+    },
+    {
+      "title": "Hertfordshire foster carer allowances (Fostering Today)",
+      "url": "https://fosteringtoday.com/fostering-allowance/hertfordshire/"
+    }
   ]
 }
