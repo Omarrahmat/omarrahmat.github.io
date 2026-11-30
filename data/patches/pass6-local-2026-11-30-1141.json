@@ -1,0 +1,12 @@
+[
+  {
+    "id": "fitzgerald-fostering-and-consultancy",
+    "areasServed": ["Wokingham", "Windsor", "Maidenhead"],
+    "sources": [
+      {"url": "https://www.fitzgeraldfostering.co.uk/fostering-agencies-in-wokingham/", "retrievedOn": "2026-11-30", "supports": ["areasServed"]},
+      {"url": "https://www.fitzgeraldfostering.co.uk/fostering-agencies-in-windsor/", "retrievedOn": "2026-11-30", "supports": ["areasServed"]},
+      {"url": "https://www.fitzgeraldfostering.co.uk/fostering-agencies-in-maidenhead/", "retrievedOn": "2026-11-30", "supports": ["areasServed"]}
+    ],
+    "notes": "Agency's own town pages: 'We aim to develop and provide a wide range of foster placements for children in Wokingham' (and the same for Windsor and Maidenhead), and helping people become foster carers 'in Wokingham' / 'in the Windsor area' / 'in the Maidenhead area'. Based in Bracknell. Local coverage desk, 30 Nov 2026 11:41."
+  }
+]
