@@ -568,3 +568,18 @@ recheck chrysalis-consortium, 2026-11-30 pm, none found (search returned no chry
 recheck aim-high-fostering-services, 2026-11-30 pm, none found (search returned no aimhighfostering.com page; only directories)
 recheck coram-fostering-service, 2026-11-30 pm, none published (coram.org.uk/contact-us: phone, address and form only; no fostering address)
 recheck compass-fostering-central, 2026-11-30 pm, none found (search returned no compassfostering.com contact page; only directories, ICO and an email-format data broker, not used)
+recheck compass-fostering-south, 2026-12-01 am, none published (compassfostering.com/contact-us: phone and form only; privacy notice gives only the DPO address on compasscommunity.co.uk, not added; get-in-touch page would not load)
+recheck compass-fostering-wales, 2026-12-01 am, none published (as above)
+recheck fostering-uk, 2026-12-01 am, none published (home, about-us and Watford pages: phone and message link only)
+recheck solace-fostering, 2026-12-01 am, none usable (home, about-us, privacy: only named founders' addresses on solacepartnerships.com)
+recheck sparks-fostering, 2026-12-01 am, found apply@sparksfostering.org (sparksfostering.org/home/ "call ... or email" and contact-us footer; Cloudflare-protected link decoded); queued seq 335
+recheck the-fostering-foundation, 2026-12-01 am, none published (contact-us and about-us: phone and addresses only; complaints page could not be read)
+recheck time-out-fostering, 2026-12-01 am, none published (FAQs and Brighton & Hove pages: phone and form only; contact page returned no content)
+recheck xcel-2000-fostercare-services, 2026-12-01 am, none published (contact-us and FAQ: phone and Typeform links only; complaints page has only third-party advocacy addresses)
+recheck pathway-care-calon-cymru, 2026-12-01 am, none published (contact-us, enquire, press: phone and forms only)
+recheck kindercare-fostering-northern-ireland, 2026-12-01 am, none published (contact-us, FAQs, fostering pages: address, phone and form only)
+recheck integrated-services-programme-isp-chesham, 2026-12-01 am, found enquiries@ispfostering.org.uk (ispfostering.org.uk introduction-to-fostering guide PDF, Mar 2025, "Contact us"); queued seq 336
+recheck isp-enfield, 2026-12-01 am, found enquiries@ispfostering.org.uk (same national address; queued under integrated-services-programme-isp-chesham, not added again)
+recheck isp-midlands, 2026-12-01 am, found enquiries@ispfostering.org.uk (same national address; queued under integrated-services-programme-isp-chesham, not added again)
+recheck national-fostering-agency-north-west, 2026-12-01 am, found nfanwadmin@nfa.co.uk (nationalfosteringgroup.co.uk NFA North West page, "Contact us", Warrington office); queued seq 337
+recheck national-fostering-agency-london-south, 2026-12-01 am, found londonsouthadmin@nfa.co.uk (nationalfosteringgroup.co.uk NFA London South page, "Contact us", Croydon office); queued seq 338
