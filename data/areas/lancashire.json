@@ -1,14 +1,29 @@
 {
   "slug": "lancashire",
-  "updatedOn": "2026-11-03",
+  "updatedOn": "2026-12-01",
   "paragraphs": [
-    "Children in care in Lancashire are looked after by Lancashire County Council's service, Foster for Lancashire, and by the independent agencies listed on this page. The council looks for carers for many kinds of fostering: older children and teenagers, brothers and sisters who need to stay together, children with additional needs, parent and child placements, long-term care, family and friends care, and step-down and pause and reflect placements. In 2022 it launched a campaign aimed specifically at finding homes for children aged 10 and over, saying the need for carers for older children and teenagers was urgent.",
-    "To apply you must be over 21 by the end of your assessment, have a spare room for a child's sole use (or plans for one soon), and have lived in the UK for the last six months. You should speak, read and write English fluently or be willing to build those skills. Age, marital status, gender, sexuality, race, religion, disability and employment status are not barriers, and you can own or rent. You do not need to drive, but you must be able to get children to school and to family time. Smokers can foster children over five, but not smoke inside the home.",
-    "Every new carer completes the Skills to Foster course, meets regularly with a social worker and can join support groups, and carers' own children have their own groups and activities. The council notes that allowances are paid only while a child is living with you, so it is worth planning for gaps between placements.",
-    "If you live in Lancashire, speak to the council and two or three of the agencies below, and compare their training, support and pay before you decide."
+    "Children in care in Lancashire live with carers approved by Lancashire County Council's own service, Foster for Lancashire, and with independent agencies such as those shown above. During Foster Care Fortnight 2026 the council said carers were urgently needed for children of every age, for anything from one night to several years, and that the need is greatest for brothers and sisters who must stay together and for teenagers.",
+    "You do not need qualifications or previous experience. The council asks that you are over 21, live in or near Lancashire and have a spare room. Every new carer goes through its induction programme, can join a mentoring scheme and peer-support groups, and keeps up training locally.",
+    "Pay for mainstream fostering has two parts: an allowance for each child, which rises with the child's age, and a fee for the carer's time and skill, paid fortnightly. There are yearly payments for a child's holiday, birthday and religious festivals, a higher Fee Plus rate for children with significant additional needs, enhanced allowances for parent and child fostering, and one-off payments when a new carer is approved, when three or more siblings are placed together, and for long service. Carers who move to the council with a Lancashire child already living with them have their existing payments matched.",
+    "Each household has a locally based supervising social worker, an out-of-hours advice line every evening and through the day at weekends, and access to the council's own therapeutic team led by clinical child psychologists, as well as a team of experienced carers who give practical and emotional support. The council's own staff who foster can take paid fostering leave each year.",
+    "Ask the council and two or three of the services above what they pay at your stage, how out-of-hours help works and what training you would get, before you decide."
   ],
   "sources": [
-    { "title": "Can I foster? (Lancashire County Council)", "url": "https://www.lancashire.gov.uk/fostering/can-i-foster/" },
-    { "title": "Foster carers needed in Lancashire for older children and teenagers (Lancashire County Council, 24 November 2022)", "url": "https://news.lancashire.gov.uk/news/foster-carers-needed-in-lancashire-for-older-children-and-teenagers" }
+    {
+      "title": "Foster carer allowances and rewards (Lancashire County Council)",
+      "url": "https://www.lancashire.gov.uk/fostering/foster-for-lancashire/benefits-and-support/money/foster-carer-allowances-and-rewards/"
+    },
+    {
+      "title": "Foster Care Fortnight 2026 (Lancashire County Council)",
+      "url": "https://lancashire.gov.uk/fostering/information-and-events/foster-care-fortnight/"
+    },
+    {
+      "title": "Supervision and advice (Lancashire County Council)",
+      "url": "https://www.lancashire.gov.uk/fostering/foster-for-lancashire/benefits-and-support/supervision-and-advice"
+    },
+    {
+      "title": "Fostering leave (Lancashire County Council)",
+      "url": "https://www.lancashire.gov.uk/fostering/foster-for-lancashire/benefits-and-support/fostering-leave/"
+    }
   ]
 }

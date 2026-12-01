@@ -1,11 +1,11 @@
 {
   "slug": "warwickshire",
-  "updatedOn": "2026-11-10",
+  "updatedOn": "2026-12-01",
   "paragraphs": [
-    "Warwickshire County Council recruits and supports its own foster carers through Fostering in Warwickshire, and the independent agencies listed below also approve carers across the county.",
-    "The council pays a basic weekly allowance for each child to cover day-to-day living costs, plus a clothing and personal allowance that depends on the child's age. Carers who meet the required standards can receive an extra skill-level payment for each child, and the council runs specialist schemes paid at a higher rate, called Solo, Breathing Space, Parent and Child and Treehouse, for carers with experience of challenging behaviour or additional needs. There are also payments for each child's birthday, a holiday contribution and a festival allowance, for example at Christmas or Eid. Payments are made fortnightly in arrears, and the full rates are in the council's 2026/27 guide. Carers moving from another service, or with relevant professional experience, may be considered for the skill-level scheme.",
-    "Alongside social workers and support workers, carers can join the Warwickshire Foster Carer Association, a peer network that offers a helpline and runs social events such as coffee mornings.",
-    "To find out more, the council's fostering enquiry line is 0800 408 1556. Compare its offer with two or three of the agencies below, and ask each about training, support and what they pay."
+    "Warwickshire County Council recruits and supports its own foster carers through Fostering in Warwickshire, and independent agencies such as those shown above also approve carers across the county.",
+    "Beyond mainstream fostering, the council runs specialist schemes that pay a regular fee at a higher rate. Breathing Space carers take children from birth to 18 who need a home straight away, for up to 28 days while their needs are assessed and a longer plan is made; at least one carer needs to be free during the day. Treehouse carers act as a hub for a group of six to nine other foster families, offering their children daytime breaks or short sleepovers, usually one to three nights, and offering mentoring and support. Solo and Parent and Child are the other specialist schemes. Each comes with enhanced training, a dedicated supervising social worker, therapeutic advice and planned time off.",
+    "For mainstream carers, the council pays a basic weekly allowance for each child, a clothing and personal allowance that depends on the child's age, and, for carers who meet the required standards, an extra skill-level payment. There are also birthday, holiday and festival payments, and carers transferring from another service with relevant experience may be considered for the skill-level scheme. Payments are made fortnightly in arrears, and the full rates are in the council's 2026/27 guide.",
+    "In March 2026 the council published Hey, We've Got You, a short film in which its fostering staff explain the network of support around each carer. The council's fostering enquiry line is 0800 408 1556, and it holds free online information events. Compare its offer with two or three of the services above, and ask each about training, support and pay."
   ],
   "sources": [
     {
@@ -13,8 +13,16 @@
       "url": "https://fostering.warwickshire.gov.uk/fostering-warwickshire/financial-information"
     },
     {
-      "title": "Support for carers fostering for Warwickshire (Warwickshire County Council)",
-      "url": "https://www.warwickshire.gov.uk/news/article/646/support-for-carers-fostering-for-warwickshire"
+      "title": "Breathing Space (Fostering in Warwickshire)",
+      "url": "https://warwickshire.gov.uk/fosteringinwarwickshire/types-fostering/breathing-space"
+    },
+    {
+      "title": "Treehouse foster carer (Fostering in Warwickshire)",
+      "url": "https://www.warwickshire.gov.uk/fosteringinwarwickshire/types-fostering/treehouse-foster-carer"
+    },
+    {
+      "title": "Hey, We've Got You: Warwickshire Fostering's project supports foster carers (Warwickshire County Council, March 2026)",
+      "url": "https://www.warwickshire.gov.uk/news/article/7488/hey-we-ve-got-you-warwickshire-fostering-s-heartfelt-project-supports-foster-carers-"
     }
   ]
 }

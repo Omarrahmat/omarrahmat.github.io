@@ -1,16 +1,28 @@
 {
   "slug": "buckinghamshire",
-  "updatedOn": "2026-11-06",
+  "updatedOn": "2026-12-01",
   "paragraphs": [
-    "Buckinghamshire Council has more than 500 children and young people in its care, and it approved 42 new foster carers in 2025-26. It recruits through its own service, Foster with Bucks, and children from the county may also live with independent agencies such as those listed on this page.",
-    "Alongside its allowances, the council offers carers a perks package that includes help with the full council tax bill for eligible carers, free parking in council car parks, free bus travel in Bucks for carers and the children they look after, a free leisure centre membership, a device for fostering paperwork, and family passes to local museums and events. Carers also get 24/7 support and training.",
-    "In April 2026 the council launched a drive for therapeutic foster carers for children with the most complex needs, including young people ready to move on from residential homes. It says these carers receive enhanced training, tailored support and allowances of £48,500 to £56,000 a year, depending on the child's age. It is particularly keen to hear from people with backgrounds in health, education, SEND, emergency services or youth justice.",
-    "Foster with Bucks holds free online information evenings each month. Compare what the council offers with two or three of the agencies below, and ask each about the training, support and allowances for the type of fostering you have in mind."
+    "Buckinghamshire Council has more than 500 children and young people in its care. It recruits and supports carers through its own service, Foster with Bucks, and approved 42 new foster carers in 2025-26; children from the county also live with independent agencies such as those shown above.",
+    "The council says it most needs carers who can offer a long-term, stable home, including therapeutic foster carers for children with complex, trauma-related needs who may have moved several times. Carers looking after these children get trauma-informed training, a therapeutic care plan drawn up with the local child and adolescent mental health service, and help with school.",
+    "Alongside its allowances, the council gives carers a package of perks that includes a refund of council tax, free parking, family passes for days out and gym membership. Nearly four in ten Bucks foster carers also work in another job, and in January 2026 the council invited local employers to join the Fostering Friendly scheme it runs with The Fostering Network, which encourages flexible working and other practical help for staff who foster. In May 2026 it held a conference for its carers, and its annual awards evening marks long service and outstanding care.",
+    "Foster with Bucks runs regular information evenings, most of them online, with sessions listed for December 2026 and into the new year. Go along to one, then compare what the council offers with two or three of the services above, asking each about training, support and allowances for the kind of fostering you have in mind."
   ],
   "sources": [
-    { "title": "Foster with Bucks (Buckinghamshire Council)", "url": "https://fostering.buckinghamshire.gov.uk" },
-    { "title": "Buckinghamshire Council urges residents to consider fostering during Foster Care Fortnight (May 2026)", "url": "https://www.buckinghamshire.gov.uk/news/buckinghamshire-council-urges-residents-to-consider-fostering-during-foster-care-fortnight/" },
-    { "title": "Could you become a therapeutic foster carer? (Buckinghamshire Council, April 2026)", "url": "https://www.buckinghamshire.gov.uk/news/could-you-become-a-therapeutic-foster-carer-and-help-some-of-buckinghamshires-most-vulnerable-children/" },
-    { "title": "Council unveils unique benefits package in drive to recruit more foster carers (Buckinghamshire Council)", "url": "https://www.buckinghamshire.gov.uk/news/council-unveils-unique-benefits-package-in-drive-to-recruit-more-foster-carers" }
+    {
+      "title": "Buckinghamshire Council urges residents to consider fostering during Foster Care Fortnight (May 2026)",
+      "url": "https://www.buckinghamshire.gov.uk/news/buckinghamshire-council-urges-residents-to-consider-fostering-during-foster-care-fortnight/"
+    },
+    {
+      "title": "Children like Jayden need long-term stable foster carers (Foster with Bucks, April 2026)",
+      "url": "https://fostering.buckinghamshire.gov.uk/fostering-stories/children-like-jayden-need-long-term-stable-foster-carers/"
+    },
+    {
+      "title": "Buckinghamshire businesses invited to join Fostering Friendly initiative (January 2026)",
+      "url": "https://www.buckinghamshire.gov.uk/news/buckinghamshire-businesses-invited-to-join-fostering-friendly-initiative"
+    },
+    {
+      "title": "Annual Fostering Awards celebrate dedicated Bucks foster carers (September 2025)",
+      "url": "https://www.buckinghamshire.gov.uk/news/annual-fostering-awards-celebrate-dedicated-bucks-foster-carers"
+    }
   ]
 }
