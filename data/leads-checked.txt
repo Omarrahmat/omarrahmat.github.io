@@ -583,3 +583,18 @@ recheck isp-enfield, 2026-12-01 am, found enquiries@ispfostering.org.uk (same na
 recheck isp-midlands, 2026-12-01 am, found enquiries@ispfostering.org.uk (same national address; queued under integrated-services-programme-isp-chesham, not added again)
 recheck national-fostering-agency-north-west, 2026-12-01 am, found nfanwadmin@nfa.co.uk (nationalfosteringgroup.co.uk NFA North West page, "Contact us", Warrington office); queued seq 337
 recheck national-fostering-agency-london-south, 2026-12-01 am, found londonsouthadmin@nfa.co.uk (nationalfosteringgroup.co.uk NFA London South page, "Contact us", Croydon office); queued seq 338
+recheck national-fostering-agency-south-west, 2026-12-01 pm, none found (search returned no NFA South West page on nationalfosteringgroup.co.uk; only council and Action for Children pages)
+recheck capstone-foster-care-south-west, 2026-12-01 pm, none found (search returned no capstonefostercare.co.uk page; only directories and data brokers, not used)
+recheck capstone-foster-care-uk-london, 2026-12-01 pm, none found (as above)
+recheck capstone-excel, 2026-12-01 pm, none found (as above)
+recheck darlington-borough-council-fostering, 2026-12-01 pm, none published (darlington.gov.uk fostering enquiries page: Foster with North East link and phone only; newbeta page blocked)
+recheck foster-for-solihull, 2026-12-01 pm, none published (how-to-become and transferring pages: phone only)
+recheck foster-for-staffordshire, 2026-12-01 pm, none published (enquire page: button only; statement of purpose PDF (Oct 2021): only Ofsted's address)
+recheck fostering-for-wolverhampton, 2026-12-01 pm, none published (fostering and adoption page and Jan events news: phone and social links only)
+recheck kent-county-council-fostering, 2026-12-01 pm, found kentfostering@kent.gov.uk (news.kent.gov.uk "Urgent need for foster carers in Kent", Kent Fostering enquiries); queued seq 339
+recheck leicestershire-county-council-fostering, 2026-12-01 pm, none published (get-in-touch and get-in-contact pages: forms only; a bookings address only inside a link, not used)
+recheck lincolnshire-fostering-service, 2026-12-01 pm, none usable (transfer and support pages say "email us" with no address; 2022-23 statement of purpose: named manager only, not used)
+recheck manchester-city-council-fostering, 2026-12-01 pm, none published (contact-the-fostering-team form and transfer page: no address)
+recheck angus-council-fostering, 2026-12-01 pm, none published (about and transfer pages: enquiry form only)
+recheck renfrewshire-council-fostering, 2026-12-01 pm, none published (Fostering in Renfrewshire and support pages: phone and online form only)
+recheck halton-borough-council-fostering, 2026-12-01 pm, none fostering-specific (2016 statement of purpose: none; 2020 letter on children in care: named officers and other teams only, not used)
