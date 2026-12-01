@@ -1,22 +1,53 @@
 {
   "slug": "stockport",
-  "updatedOn": "2026-11-29",
+  "updatedOn": "2026-12-01",
   "paragraphs": [
     "The fostering services shown above all list Stockport as an area they cover: Stockport Council's own fostering service and the independent agencies beside it. The council says it has over 300 children in foster placements at any one time. Fostering with the council means caring for Stockport's own children with its social workers behind you; an independent agency recruits, trains and supervises its carers itself and is asked by councils to find homes when they need them.",
     "Need has grown. The council's sufficiency strategy for 2024 to 2027 records 495 children in care in March 2024, more than a third higher than the 362 of March 2018, with 342 of them (69.1%) in foster placements, and it identifies a need for more foster homes both within the council's own service and from agencies. Of the children it placed with independent agencies, only 18% lived in Stockport; over 80% were in other council areas. The council says there are not enough foster carers in Stockport or across Greater Manchester, and that it needs more agency carers living in the borough, particularly for teenagers, brothers and sisters, and children with disabilities or more complex needs. So local carers are wanted whichever service you choose.",
     "In May 2025 the council counted around 500 local children and young people in care and about 230 fostering households, and spoke of an urgent need for more carers. Its fostering pages say many of the children who need foster care are part of a sibling group, and it has also asked for foster carers and supported lodgings hosts for refugee children arriving in the region. Applicants need to be over 21, and fostering can range from a few nights a week to a long-term home.",
     "Stockport was part of the first Mockingbird pilot in 2015 and now has five constellations, each a hub home with up to ten satellite homes, offering sleepovers, peer support, monthly meetings and social activities. Council carers also get a Max Card for days out, free Life Leisure membership and a Blue Light Card. Greater Manchester is the UK's first fostering-friendly city-region, and Stockport Council is among the employers there offering flexible working and time off for training and for settling a child in.",
-    "We do not yet have a Stockport allowance page, so ask the council and two or three of the agencies above to set out in writing what they pay and what support comes with it. If you live near the borough's edges, the Manchester, Tameside, Trafford, Cheshire East and Greater Manchester pages list more services nearby."
+    "Our Stockport pay page does not yet show the council's 2026-27 rates, because we could not find a current scale, so ask the council and two or three of the agencies above to set out in writing what they pay and what support comes with it. If you live near the borough's edges, the Manchester, Tameside, Trafford, Cheshire East and Greater Manchester pages list more services nearby."
   ],
   "sources": [
-    { "title": "Sufficiency Strategy for Children in Care 2024-2027 (Stockport Council)", "url": "https://democracy.stockport.gov.uk/mgConvert2PDF.aspx?ID=241658" },
-    { "title": "Accommodation for children in our care (Stockport Council)", "url": "https://www.stockport.gov.uk/accommodation-for-children-in-our-care" },
-    { "title": "Fostering with us (Stockport Council)", "url": "https://www.stockport.gov.uk/fostering-with-us" },
-    { "title": "Stockport's fostering community celebrated to launch Foster Care Fortnight (Stockport Council, May 2025)", "url": "https://www.stockport.gov.uk/news/stockports-fostering-community-celebrated-to-launch-foster-care-fortnight" },
-    { "title": "Stockport Council calls for more foster carers as Foster Care Fortnight launches (Stockport Council)", "url": "https://www.stockport.gov.uk/news/stockport-council-calls-for-more-foster-carers-as-foster-care-fortnight-launches" },
-    { "title": "Fostering siblings (Stockport Council)", "url": "https://www.stockport.gov.uk/fostering-siblings" },
-    { "title": "Foster carers needed in Stockport to help provide a safe space for refugee children (Stockport Council)", "url": "https://www.stockport.gov.uk/news/foster-carers-needed-in-stockport-to-help-provide-a-safe-space-for-refugee" },
-    { "title": "Stockport's Mockingbird project (Stockport Council)", "url": "https://www.stockport.gov.uk/stockports-mockingbird-project" },
-    { "title": "Stockport businesses urged to become Fostering Friendly (Stockport Council)", "url": "https://www.stockport.gov.uk/news/stockport-businesses-urged-to-become-fostering-friendly" }
+    {
+      "title": "Sufficiency Strategy for Children in Care 2024-2027 (Stockport Council)",
+      "url": "https://democracy.stockport.gov.uk/mgConvert2PDF.aspx?ID=241658"
+    },
+    {
+      "title": "Accommodation for children in our care (Stockport Council)",
+      "url": "https://www.stockport.gov.uk/accommodation-for-children-in-our-care"
+    },
+    {
+      "title": "Fostering with us (Stockport Council)",
+      "url": "https://www.stockport.gov.uk/fostering-with-us"
+    },
+    {
+      "title": "Stockport's fostering community celebrated to launch Foster Care Fortnight (Stockport Council, May 2025)",
+      "url": "https://www.stockport.gov.uk/news/stockports-fostering-community-celebrated-to-launch-foster-care-fortnight"
+    },
+    {
+      "title": "Stockport Council calls for more foster carers as Foster Care Fortnight launches (Stockport Council)",
+      "url": "https://www.stockport.gov.uk/news/stockport-council-calls-for-more-foster-carers-as-foster-care-fortnight-launches"
+    },
+    {
+      "title": "Fostering siblings (Stockport Council)",
+      "url": "https://www.stockport.gov.uk/fostering-siblings"
+    },
+    {
+      "title": "Foster carers needed in Stockport to help provide a safe space for refugee children (Stockport Council)",
+      "url": "https://www.stockport.gov.uk/news/foster-carers-needed-in-stockport-to-help-provide-a-safe-space-for-refugee"
+    },
+    {
+      "title": "Stockport's Mockingbird project (Stockport Council)",
+      "url": "https://www.stockport.gov.uk/stockports-mockingbird-project"
+    },
+    {
+      "title": "Stockport businesses urged to become Fostering Friendly (Stockport Council)",
+      "url": "https://www.stockport.gov.uk/news/stockport-businesses-urged-to-become-fostering-friendly"
+    },
+    {
+      "title": "Stockport foster carer allowance (Fostering Today)",
+      "url": "https://fosteringtoday.com/fostering-allowance/stockport/"
+    }
   ]
 }
