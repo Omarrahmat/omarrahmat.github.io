@@ -1,28 +1,19 @@
 {
   "slug": "exeter",
-  "updatedOn": "2026-11-23",
+  "updatedOn": "2026-12-01",
   "paragraphs": [
-    "Children in care in Exeter are looked after by Devon County Council's own fostering service, Fostering Devon, and by the independent agencies shown above. Devon is short of local foster homes: in May 2026 the council said it had around 810 children in care and around 271 approved foster homes, and that it was losing more carers than it was gaining. It also said more than 30 people were then going through approval.",
-    "The council has changed the way it recruits, with more open conversations, real carers' experiences and work with local communities and employers. One example was in Exeter: in March 2026 Fostering Devon held its Hearts and Homes conference at the Future Skills Centre in Exeter, with talks from experienced foster carers, workshops on the Skills to Foster course and therapeutic parenting, and information on how employers can support staff who foster. The council also offers a no-obligation call to anyone who cannot get to an event.",
-    "Devon says you can apply if you are over 21 and have a spare bedroom, and that carers can be single or in a couple, working or retired. Its carers get training and support, financial help and possible savings on council tax. In September 2025 the council set out further improvements for carers, including a new online carer portal, changes to the way payments and expenses are handled, a yearly celebration designed with carers and continued backing for the Mockingbird programme, which links groups of foster families with an experienced hub carer.",
-    "Before you decide, speak to Fostering Devon and to two or three of the agencies above, and ask each about training, support and payments for the children you could look after."
+    "Children in care in Exeter are looked after by Devon County Council's fostering service, Fostering Devon, and by independent agencies such as those shown above. Fostering with the council means caring for Devon's own children, with the council's social workers supporting you. An agency assesses, trains and supports its own carers and takes children that councils ask it to place.",
+    "Devon needs more local foster homes. In May 2026 the council said it had around 810 children in care and around 271 approved foster homes, which means some children live outside the county or in residential care, and that more than 30 people were then going through approval. In February 2026 it said the number of approved fostering households had fallen by a third since 2020. Its sufficiency strategy for children in care runs from 2024 to 2029, and the council says the needs analysis behind it is being refreshed.",
+    "Exeter has hosted some of the council's newer, more open recruiting, which relies on honest conversations and carers' real experiences rather than sign-up drives. In March 2026 it held its Hearts and Homes fostering conference at the Future Skills Centre in Exeter, and the same month its Promoting Stability Team, which has worked with children, carers and families for ten years, finished an 810-mile challenge at Princesshay, one mile for each child in Devon's care.",
+    "The council says you can apply if you are over 21 and have a spare bedroom, whether you are single or in a couple, working or retired. At the end of 2025 it committed £2 million to its fostering service, for enhanced payments and allowances, training, specialist advice and wellbeing support, and an annual council tax relief scheme. It has also promised a carer portal, improvements to payments and expenses, a yearly celebration designed with carers and continued support for the Mockingbird programme. Our Devon pay page does not yet show 2026-27 rates, because we could not find a current published scale, so ask Fostering Devon and each agency what they pay now.",
+    "Speak to Fostering Devon and to two or three of the agencies above before you choose. The Devon, Torbay, Plymouth, Somerset and South West England pages list more services nearby."
   ],
   "sources": [
-    {
-      "title": "New approach to recruiting foster carers in Devon showing early impact (Devon County Council, May 2026)",
-      "url": "https://www.devon.gov.uk/children-families-education/news/new-approach-recruiting-foster-carers-devon-showing-early-impact/"
-    },
-    {
-      "title": "Celebrating Devon's foster carers in Fostering Fortnight 2026 (Devon County Council)",
-      "url": "https://www.devon.gov.uk/children-families-education/news/celebrating-devons-foster-carers-fostering-fortnight-2026-this-fostering"
-    },
-    {
-      "title": "Local people invited to explore fostering at Exeter event (Devon County Council, March 2026)",
-      "url": "https://www.devon.gov.uk/news/local-people-invited-explore-fostering-exeter-event/?amp=1"
-    },
-    {
-      "title": "Devon County Council strengthens support for foster carers with new measures and ongoing improvements (September 2025)",
-      "url": "https://www.devon.gov.uk/children-families-education/news/devon-county-council-strengthens-support-for-foster-carers-with-new-measures-and-ongoing-improvements"
-    }
+    { "title": "New approach to recruiting foster carers in Devon showing early impact (Devon County Council, 21 May 2026)", "url": "https://www.devon.gov.uk/children-families-education/news/new-approach-recruiting-foster-carers-devon-showing-early-impact/" },
+    { "title": "Devon welcomes government drive to raise profile of fostering (Devon County Council, 4 February 2026)", "url": "https://www.devon.gov.uk/children-families-education/news/devon-welcomes-government-drive-raise-profile-of-fostering/" },
+    { "title": "Fostering Devon team covers 810 miles to highlight urgent need for foster carers (Devon County Council, 31 March 2026)", "url": "https://www.devon.gov.uk/news/fostering-devon-team-covers-810-miles-highlight-urgent-need-foster-carers-2/?amp=1" },
+    { "title": "Devon County Council strengthens support for foster carers (26 September 2025)", "url": "https://www.devon.gov.uk/children-families-education/news/devon-county-council-strengthens-support-for-foster-carers-with-new-measures-and-ongoing-improvements" },
+    { "title": "Devon's sufficiency strategy for children in care and care leavers 2024 to 2029", "url": "https://www.devon.gov.uk/children-families-education/childrens-social-care/adoption-and-fostering/devons-sufficiency-strategy/" },
+    { "title": "Devon foster carer allowances (Fostering Today)", "url": "https://fosteringtoday.com/fostering-allowance/devon/" }
   ]
 }
