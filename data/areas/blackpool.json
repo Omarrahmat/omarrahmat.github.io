@@ -1,12 +1,12 @@
 {
   "slug": "blackpool",
-  "updatedOn": "2026-11-10",
+  "updatedOn": "2026-12-02",
   "paragraphs": [
-    "Blackpool Council runs its own fostering service, and the independent agencies listed below also approve carers in the town. The council says it needs a diverse range of foster carers from all walks of life, including single people, couples, families with or without children, LGBT carers and people whose own children have left home.",
-    "It offers short breaks, emergency, long-term and mother and child fostering. To apply you need to be over 21 and have a spare bedroom; childcare experience is preferred but not required.",
-    "Council carers receive allowances meant to cover the full cost of caring for a child, with a payment for skills scheme that the team explains when you enquire. Each family has a supervising social worker, there is a 24-hour telephone duty service, and the council can provide equipment such as beds, car seats and stair gates. Training includes support to gain qualifications such as a Level 3 in health and social care, and there are support groups, coffee mornings, peer mentors for new carers and quarterly carer forums with managers.",
-    "In April 2026 the council was accredited as a Fostering Friendly employer by The Fostering Network: its own staff who foster, or are applying to, can take up to ten extra days of paid leave a year for training, panels, reviews and meetings, whichever fostering service they are with.",
-    "You can request an information pack or call the team on 01253 420222. Speak to two or three of the services on this page before you decide."
+    "Blackpool Council runs its own fostering service, and independent agencies among the services shown above also approve carers in the town. The council says it welcomes foster carers from all walks of life: single people, couples, families with or without children at home, LGBT carers and people whose own children have grown up. It offers short breaks, emergency, long-term, and mother and child fostering.",
+    "In its 2022-24 sufficiency statement the council said it wanted more carers skilled in supporting children with additional needs, including disabilities, autism and neurodiversity, more carers able to help sibling groups live together, and carers able to support older children who may be at risk of exploitation. To apply you need a spare bedroom and to be over 21, and some experience of looking after children is preferred.",
+    "Council carers receive allowances intended to cover the costs of caring for a child, together with a payment for skills scheme that the team explains when you enquire. Each fostered child has their own social worker and each foster family has a supervising worker, with a telephone duty line available around the clock. The council can provide equipment such as beds, furniture, car seats, prams and stair gates. There are support groups, coffee mornings, peer mentors for new carers, and quarterly forums where carers meet social workers and managers. Training is ongoing, with support towards qualifications such as an NVQ Level 3 in Health and Social Care.",
+    "In April 2026 The Fostering Network accredited Blackpool Council as a Fostering Friendly employer. Council staff who foster, are kinship carers or are going through assessment can work more flexibly and take up to 10 days of additional paid leave a year for things like pre-approval training, panels, reviews, family time and support groups, whichever fostering service they are registered with.",
+    "To find out more, you can ask the council a question, request a free information pack, come along to an informal open event or call the team on 01253 420222. It is worth speaking to two or three of the services shown above before you decide."
   ],
   "sources": [
     {
@@ -18,8 +18,12 @@
       "url": "https://www.blackpool.gov.uk/news/new-film-shows-any-of-us-can-foster.aspx"
     },
     {
-      "title": "Blackpool Council named Fostering Friendly Employer (Blackpool Council)",
+      "title": "Blackpool Council named Fostering Friendly employer (Blackpool Council)",
       "url": "https://www.blackpool.gov.uk/news/blackpool-council-named-fostering-friendly-employer.aspx"
+    },
+    {
+      "title": "Sufficiency statement 2022-24 (Blackpool Council)",
+      "url": "https://trixcms.trixonline.co.uk/api/assets/blackpoolcs/a60ea1b5-6245-4428-a2f7-49ad581a40e5/sufficiency-statement.pdf"
     }
   ]
 }
