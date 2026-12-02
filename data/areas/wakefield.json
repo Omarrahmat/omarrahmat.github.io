@@ -1,16 +1,36 @@
 {
   "slug": "wakefield",
-  "updatedOn": "2026-11-02",
+  "updatedOn": "2026-12-02",
   "paragraphs": [
-    "Children in care in the Wakefield district are looked after by the council's own service, Fostering Wakefield, and by the independent agencies listed on this page. In January 2025 the council said 680 local children were in care, and that some had to be placed outside the district because there were not enough local foster carers. Fostering is open to single people, couples and people who already have children, and the council says you do not need to be a parent, own your home or have experience.",
-    "Teenagers are the clearest local need. In October 2025 the council said teenagers make up more than 40% of the children it looks after, and that 126 of them were living outside the district, away from their schools and support networks, because of a shortage of local carers. It has released short films challenging myths about fostering teenagers, and has opened a Fostering Hub Home where young people can get to know foster carers before moving in with them long term.",
-    "Wakefield pays its own carers a weekly allowance for each child, from £177 for a child up to two to £267 for a young person of 16 or over, plus a weekly skill-based payment of £53 to £477 depending on the carer's level. The council also pays a £500 welcome bonus after three months with a child, a further £500 after the first 12 months, and from April 2026 a £500 yearly loyalty payment for carers who offer placements for 48 weeks or more. Our Wakefield allowance page has the full figures.",
-    "Agencies set their own fees and support, so it is worth speaking to Fostering Wakefield and two or three of the agencies below, and asking each about training, out-of-hours help and what they pay, before you decide."
+    "Children in care across the Wakefield district are looked after by the council's own service, Fostering Wakefield, and by the independent agencies shown above. The council says you do not need to be a parent, own your home or have fostering experience, and you can be single, married or living with a partner and keep working full time. You need a spare bedroom, unless you are fostering a baby under two who can sleep in your room. It says assessment typically takes four to eight months.",
+    "Wakefield pays a weekly allowance for each child, from £177 for children up to two to £267 for young people of 16 and over, plus a weekly skill-based payment of £53, £133, £239 or £477 depending on the carer's level. On top of that it pays a £500 welcome bonus after three months with a child, £500 after the first 12 months, and from April 2026 a £500 yearly loyalty payment for carers who offer placements for 48 weeks or more. Mainstream carers also get a 70% council tax reduction, free gym membership, a family railcard and FosterTalk membership. Our Wakefield allowance page sets out the full scale.",
+    "Not everyone can foster full time, so the council has started Weekend with Us, in which a carer or family looks after a child one weekend a month; it suggests this suits people in full-time work, empty nesters and retired professionals. In June 2025 it opened a Fostering Hub Home, a dedicated space where young people moving into long-term care can get to know their foster carers, with peer support and residential staff on hand.",
+    "Each carer has a link worker who usually visits every four to six weeks, with a duty team five days a week and out-of-hours help seven days a week. Fostering Wakefield can be reached on 0800 197 0320. Speak to the council and to two or three of the agencies above, and ask each about training, support and pay, before you decide."
   ],
   "sources": [
-    { "title": "Fostering in 2025 (Wakefield Council)", "url": "https://www.wakefield.gov.uk/your-district/fostering-in-2025" },
-    { "title": "Wakefield Council films challenge myths about fostering teenagers", "url": "https://www.wakefield.gov.uk/your-district/wakefield-council-films-challenge-myths-about-fostering-teenagers" },
-    { "title": "Wakefield Council introduces new financial incentives for foster carers", "url": "https://www.wakefield.gov.uk/your-district/wakefield-council-introduces-new-financial-incentives-for-foster-carers" },
-    { "title": "Wakefield foster carer allowance 2026-27 (Fostering Today)", "url": "https://fosteringtoday.com/fostering-allowance/wakefield/" }
+    {
+      "title": "Why Foster with us? (Wakefield Council)",
+      "url": "https://www.wakefield.gov.uk/children-and-families/fostering/why-foster-with-us"
+    },
+    {
+      "title": "About fostering (Wakefield Council)",
+      "url": "https://www.wakefield.gov.uk/children-and-families/fostering/about-fostering/"
+    },
+    {
+      "title": "Weekend with Us (Wakefield Council)",
+      "url": "https://www.wakefield.gov.uk/children-and-families/fostering/weekend-with-us"
+    },
+    {
+      "title": "Wakefield's Fostering Hub Home is leading the way (Wakefield Council, June 2025)",
+      "url": "https://www.wakefield.gov.uk/your-district/wakefield-s-fostering-hub-home-is-leading-the-way"
+    },
+    {
+      "title": "Wakefield Council introduces new financial incentives for foster carers (October 2025)",
+      "url": "https://www.wakefield.gov.uk/your-district/wakefield-council-introduces-new-financial-incentives-for-foster-carers"
+    },
+    {
+      "title": "Wakefield foster carer allowance 2026-27 (Fostering Today)",
+      "url": "https://fosteringtoday.com/fostering-allowance/wakefield/"
+    }
   ]
 }
