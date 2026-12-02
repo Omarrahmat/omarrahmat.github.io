@@ -243,3 +243,5 @@ fostering-hampshire-children, 2026-12-01, re-check (hand-off 790): hampshirehive
 shropshire-fostering, 2026-12-01, re-check: 9 Sep 2026 cabinet report proposes 5% skills uplift from 1 April 2026 but the age-band allowances are only in appendices not read, and no decision is recorded
 foster-for-lancashire, 2026-12-01, re-check: cabinet report s213287 is the 2023/24 revision with figures only in an appendix; 2022 fee review PDF would not open; still no dated 2026-27 scale
 east-sussex-county-council-fostering, 2026-12-02, re-check: weekly-pay page (new.eastsussex.gov.uk) still gives combined totals only (0-4 £403 to £563 ... 16+ £498 to £658), no year and no allowance/fee split; payments subpage gives no figures
+havering-fostering, 2026-12-02, re-check: 12 Nov 2025 cabinet report "Review of Foster Carer Allowances" is a proposal only; its rate tables did not extract and no 2026-27 scale or decision is published
+lambeth-fostering, 2026-12-02, re-check: fees-and-allowances page (Approved and Enhanced weekly tables, 0-2 £198.00 to 16-17 £299.00) still states no year or effective date
