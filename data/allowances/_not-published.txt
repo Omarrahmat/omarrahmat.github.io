@@ -246,3 +246,6 @@ east-sussex-county-council-fostering, 2026-12-02, re-check: weekly-pay page (new
 havering-fostering, 2026-12-02, re-check: 12 Nov 2025 cabinet report "Review of Foster Carer Allowances" is a proposal only; its rate tables did not extract and no 2026-27 scale or decision is published
 lambeth-fostering, 2026-12-02, re-check: fees-and-allowances page (Approved and Enhanced weekly tables, 0-2 £198.00 to 16-17 £299.00) still states no year or effective date
 sandwell-childrens-trust-fostering, 2026-12-03, re-check: newest scale is the trust's "Payments for Foster Carers 2025 - 2026" booklet; fees page gives no figures or year; no 2026-27 scale found
+east-riding-of-yorkshire-council-fostering, 2026-12-03, re-check: allowances procedures chapter (last updated 1 Dec 2023) describes basic allowance, teenage supplement and skills fees reviewed each 1 April but gives no figures; no 2026-27 scale found
+bcp-council-fostering, 2026-12-03, re-check: council foster carer job advert (posted 22 Jul 2026) gives only "up to £789 per week, per child", no scale, levels or year
+east-lothian-council-fostering, 2026-12-03, re-check: new fees-and-allowances page gives allowances £168.31 to £268.41 and a £315 fee but still states no year, and allowances remain below the 2026-27 Scottish Recommended Allowance
