@@ -1,14 +1,36 @@
 {
   "slug": "yorkshire",
-  "updatedOn": "2026-11-17",
+  "updatedOn": "2026-12-03",
   "paragraphs": [
-    "Children in care in Yorkshire are looked after by the county's councils, each with its own fostering service, and by the independent fostering agencies listed on this page. In May 2024 councils across Yorkshire and the Humber said the region needed about 1,000 new foster carers, with more children coming into care than ever before. North Yorkshire said that, on its own, it needs around 300 fostering families at any one time.",
-    "The councils have worked together on recruitment for several years. In 2021 Bradford, Calderdale, Hull, Kirklees, Leeds, North Yorkshire, Wakefield and York launched Foster4YourCouncil, a joint partnership with shared online events, noting reports that the number of children needing a safe home could rise by a third by 2030. In 2024 seven councils, including East Riding of Yorkshire, made a short film together for Foster Care Fortnight to show what fostering is really like.",
-    "The councils say there is no typical foster carer, welcome people from every background, and look for both full-time and part-time carers. Their carers receive a weekly fee and allowance alongside ongoing training and support.",
-    "Yorkshire is a big place, so look at the page for your own city or council area too, such as Leeds, Bradford, Sheffield or York. Speak to your council and to two or three of the agencies below, and ask each about the ages of children they most need homes for, the training and support they give, and what they pay, before you choose."
+    "Yorkshire has no single fostering service. Each council runs its own: North Yorkshire, York, East Riding of Yorkshire and Hull; Leeds, Bradford, Calderdale, Kirklees and Wakefield in West Yorkshire; and Sheffield, Rotherham, Barnsley and Doncaster in South Yorkshire. The independent agencies shown above work across the county alongside them, and each of those places has its own page on Fostering Today, as do West Yorkshire, South Yorkshire and North Yorkshire.",
+    "In May 2024 seven councils, North Yorkshire, Bradford Children and Families Trust, Calderdale, Hull, East Riding of Yorkshire, Kirklees and Leeds, made a film together for Foster Care Fortnight and said about 1,000 new foster carers were needed in Yorkshire and the Humber. North Yorkshire said that it alone needs about 300 fostering families at any one time, and by October 2025 it had 323 active fostering households. The councils have worked together for some years: in 2021 Bradford, Calderdale, Hull, Kirklees, Leeds, North Yorkshire, Wakefield and York formed Foster4YourCouncil, a joint push to raise awareness, saying there is no typical foster carer and that they welcome people of all backgrounds.",
+    "Nationally, the Department for Education reported 81,770 children in care in England in March 2025, while the number of approved mainstream foster carers had fallen to 56,345. Its plan, published in February 2026, aims to create 10,000 more foster places by April 2029.",
+    "Yorkshire falls in the rest of England band of the national minimum allowance. For April 2026 to April 2027 that is at least £176 a week for a child aged 0 to 2, £182 for ages 3 to 4, £201 for ages 5 to 10, £227 for ages 11 to 15 and £267 for ages 16 to 17. A fee for the carer usually comes on top and varies by service. Start with the page for your own council area, then speak to the council and two or three agencies and compare their support and pay."
   ],
   "sources": [
-    { "title": "Film launched as 1,000 new foster carers urgently needed (North Yorkshire Council, 14 May 2024)", "url": "https://www.northyorks.gov.uk/news/2024/film-launched-1000-new-foster-carers-urgently-needed" },
-    { "title": "Yorkshire councils unite for vital push on fostering (Leeds City Council, 2021)", "url": "https://news.leeds.gov.uk/news/yorkshire-councils-unite-for-vital-push-on-fostering" }
+    {
+      "title": "Film launched as 1,000 new foster carers urgently needed (North Yorkshire Council, 14 May 2024)",
+      "url": "https://www.northyorks.gov.uk/news/2024/film-launched-1000-new-foster-carers-urgently-needed"
+    },
+    {
+      "title": "Collaborative film showcases a foster child's path to success (North Yorkshire Council, 13 October 2025)",
+      "url": "https://www.northyorks.gov.uk/news/2025/collaborative-film-showcases-foster-childs-path-success"
+    },
+    {
+      "title": "Yorkshire councils unite for vital push on fostering (Leeds City Council, August 2021)",
+      "url": "https://news.leeds.gov.uk/news/yorkshire-councils-unite-for-vital-push-on-fostering"
+    },
+    {
+      "title": "Renewing Fostering: homes for 10,000 more children (Department for Education, February 2026)",
+      "url": "https://assets.publishing.service.gov.uk/media/6982286fe833d031a3158ff1/Renewing_Fostering_-_homes_for_10_000_more_children_-_February_2026_Print_ready.pdf"
+    },
+    {
+      "title": "End-to-end Fostering Hubs programme booklet (Department for Education, March 2026)",
+      "url": "https://assets.publishing.service.gov.uk/media/69c407bdb66ff902f45441d9/Fostering_Recruitment_and_Retention_Programme_end-to-end_programme_booklet.pdf"
+    },
+    {
+      "title": "Help with the cost of fostering (GOV.UK)",
+      "url": "https://www.gov.uk/support-for-foster-carers/help-with-the-cost-of-fostering"
+    }
   ]
 }

@@ -1,13 +1,40 @@
 {
   "slug": "aberdeen",
-  "updatedOn": "2026-11-20",
+  "updatedOn": "2026-12-03",
   "paragraphs": [
-    "Children in care in Aberdeen are looked after by Aberdeen City Council's foster care team and by independent fostering agencies, including those shown above. The city council is separate from Aberdeenshire Council, which runs its own fostering service for the surrounding towns and countryside.",
-    "During Foster Care Fortnight in May 2024 the city council published figures from April that year: 73 fostering households, made up of 128 foster carers, were looking after 83 children and young people, while 139 Aberdeen children were living with carers from external fostering agencies. The council said it wanted more carers in the city so that children can stay in their own communities, because Aberdeen children are often placed in other parts of Scotland.",
-    "The council says you need to be over 21 and have the right to work in the UK to apply. Single people, married couples and partners can all foster, whatever their sexual orientation, and renters can foster as well as homeowners. It looks for carers who are nurturing and who understand how trauma and difficult early experiences affect children, and its team supports carers once they are approved.",
-    "If you live in Aberdeen, it is worth talking to the council and to two or three of the agencies above, and asking each about the training, round-the-clock support and payments they offer for the children you could care for."
+    "Children in care in Aberdeen are looked after by Aberdeen City Council's Kinship, Adoption and Fostering Service and by independent fostering agencies, including those shown above. The city council is separate from Aberdeenshire Council, which runs its own fostering service for the towns and countryside around the city.",
+    "The council's figures for April 2024 showed 73 fostering households, with 128 foster carers between them, looking after 83 children and young people, while 139 Aberdeen children were living with carers from external fostering agencies. It wants more carers in the city so that children can stay in their own communities and keep the relationships that matter to them.",
+    "It looks for short break carers, who offer anything from an overnight stay to a few weeks in the holidays, interim carers, who look after a child until a permanent plan is in place, and permanent carers, who give a home until a young person moves on to independence. Continuing care can extend a placement up to the age of 21, and the council also needs carers for young people who arrive in Aberdeen on their own from overseas. To apply you need to be over 21 and have the right to work in the UK; you can be single, married or in a partnership, and rent or own your home.",
+    "Across Scotland the Scottish Recommended Allowance sets the least a council pays towards a fostered child's keep. From April 2026 it is £177.68 a week for children aged 0 to 4, £206.71 for ages 5 to 15 and £283.35 for those aged 16 and over, and any fee for the carer is paid on top. Aberdeen City pays an annual household fee that rises with the carer's level, but the most recent table on its website is dated April 2023, and our Aberdeen City allowance page records that we have not found a current scale, so ask the council for its figures. mygov.scot says the assessment can take six to 12 months. Speak to the council and two or three of the services above before you decide."
   ],
   "sources": [
-    { "title": "Foster Care Fortnight 2024 (Aberdeen City Council)", "url": "https://www.aberdeencity.gov.uk/node/11231" }
+    {
+      "title": "Kinship, Adoption and Fostering Service (Aberdeen City Council)",
+      "url": "https://aberdeencity.gov.uk/kinship-adoption-and-fostering-service"
+    },
+    {
+      "title": "Urgent need for foster carers for Aberdeen children (Aberdeen City Council)",
+      "url": "https://www.aberdeencity.gov.uk/node/11231"
+    },
+    {
+      "title": "Types of fostering (Aberdeen City Council)",
+      "url": "https://www.aberdeencity.gov.uk/node/9654"
+    },
+    {
+      "title": "Fostering: financial matters (Aberdeen City Council)",
+      "url": "https://aberdeencity.gov.uk/node/9660"
+    },
+    {
+      "title": "Foster and kinship carers payment rise (Scottish Government, 25 March 2026)",
+      "url": "https://www.gov.scot/news/foster-and-kinship-carers-payment-rise/"
+    },
+    {
+      "title": "Become a foster carer (mygov.scot)",
+      "url": "https://www.mygov.scot/foster-care/become-foster-carer"
+    },
+    {
+      "title": "Aberdeen City fostering allowance (Fostering Today)",
+      "url": "https://fosteringtoday.com/fostering-allowance/aberdeen-city/"
+    }
   ]
 }
