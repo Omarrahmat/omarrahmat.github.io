@@ -1,28 +1,77 @@
 {
   "slug": "south-east",
-  "updatedOn": "2026-11-29",
+  "updatedOn": "2026-12-03",
   "paragraphs": [
     "The South East is a region, not one council: it runs from Kent and Sussex across Surrey and Hampshire to Berkshire, Oxfordshire and Milton Keynes. Children in care here are looked after by the county and unitary councils and by independent agencies such as the services shown above. London has its own page and its own, higher, minimum allowance.",
-    "In July 2024 twenty councils began recruiting together as Local Authority Fostering South East, a virtual hub led by Bracknell Forest and funded by the Department for Education. Its members are Bracknell Forest, Brighton and Hove, East Sussex, Hampshire, the Isle of Wight, Kent, Medway, Milton Keynes, Oxfordshire, Portsmouth, Reading (through Brighter Futures for Children), Slough, Southampton, Surrey, West Berkshire, West Sussex and Wokingham, with Kingston, Richmond and Windsor and Maidenhead through Achieving for Children. It is the largest of the nine regions in the government's programme.",
+    "In July 2024 twenty councils began recruiting together as Local Authority Fostering South East, a virtual hub led by Bracknell Forest and funded by the Department for Education. Its members are Bracknell Forest, Brighton and Hove, East Sussex, Hampshire, the Isle of Wight, Kent, Medway, Milton Keynes, Oxfordshire, Portsmouth, Reading (whose children's services, Brighter Futures for Children, rejoined Reading Borough Council in October 2025), Slough, Southampton, Surrey, West Berkshire, West Sussex and Wokingham, with Kingston, Richmond and Windsor and Maidenhead through Achieving for Children. It is the largest of the nine regions in the government's programme.",
     "The councils set it up because more than 11,000 children were in care across the region, while fewer than 3,000 foster carers were approved by the councils themselves. The hub takes your first enquiry, runs campaigns and has a fostering ambassador scheme, so you can talk to someone who already fosters before your own council takes you through assessment, training and support.",
     "Every fostering service in the South East must pay at least the regional minimum allowance. For 6 April 2026 to 5 April 2027 it is £195 a week for a child aged 0 to 2, £203 for 3 to 4, £223 for 5 to 10, £255 for 11 to 15 and £298 for 16 to 17, and most services add a fee. Our Kent, Slough, Bracknell Forest and Milton Keynes pay pages show what those councils pay their own carers.",
     "For more on the region see our South East England page, or go straight to Kent, Surrey, Hampshire, Medway, West Sussex, East Sussex or Oxfordshire, then talk to your council and to two or three of the services above."
   ],
   "sources": [
-    { "title": "Medway Council: councils across the south east join forces to recruit foster carers", "url": "https://www.medway.gov.uk/news/article/1707/councils_across_the_south_east_join_forces_to_recruit_foster_carers" },
-    { "title": "Bracknell Forest Council: official launch of the new South East Fostering Hub", "url": "https://www.bracknell-forest.gov.uk/news/2024/07/official-launch-new-south-east-fostering-hub" },
-    { "title": "GOV.UK: help with the cost of fostering", "url": "https://www.gov.uk/support-for-foster-carers/help-with-the-cost-of-fostering" },
-    { "title": "Fostering Today: Kent County Council fostering allowances", "url": "https://fosteringtoday.com/fostering-allowance/kent/" },
-    { "title": "Fostering Today: Slough Borough Council fostering allowances", "url": "https://fosteringtoday.com/fostering-allowance/slough/" },
-    { "title": "Fostering Today: Bracknell Forest Council fostering allowances", "url": "https://fosteringtoday.com/fostering-allowance/bracknell-forest/" },
-    { "title": "Fostering Today: Milton Keynes City Council fostering allowances", "url": "https://fosteringtoday.com/fostering-allowance/milton-keynes/" },
-    { "title": "Fostering Today: fostering agencies in South East England", "url": "https://fosteringtoday.com/fostering-agencies/south-east-england/" },
-    { "title": "Fostering Today: fostering agencies in Kent", "url": "https://fosteringtoday.com/fostering-agencies/kent/" },
-    { "title": "Fostering Today: fostering agencies in Surrey", "url": "https://fosteringtoday.com/fostering-agencies/surrey/" },
-    { "title": "Fostering Today: fostering agencies in Hampshire", "url": "https://fosteringtoday.com/fostering-agencies/hampshire/" },
-    { "title": "Fostering Today: fostering agencies in Medway", "url": "https://fosteringtoday.com/fostering-agencies/medway/" },
-    { "title": "Fostering Today: fostering agencies in West Sussex", "url": "https://fosteringtoday.com/fostering-agencies/west-sussex/" },
-    { "title": "Fostering Today: fostering agencies in East Sussex", "url": "https://fosteringtoday.com/fostering-agencies/east-sussex/" },
-    { "title": "Fostering Today: fostering agencies in Oxfordshire", "url": "https://fosteringtoday.com/fostering-agencies/oxfordshire/" }
+    {
+      "title": "Medway Council: councils across the south east join forces to recruit foster carers",
+      "url": "https://www.medway.gov.uk/news/article/1707/councils_across_the_south_east_join_forces_to_recruit_foster_carers"
+    },
+    {
+      "title": "Bracknell Forest Council: official launch of the new South East Fostering Hub",
+      "url": "https://www.bracknell-forest.gov.uk/news/2024/07/official-launch-new-south-east-fostering-hub"
+    },
+    {
+      "title": "GOV.UK: help with the cost of fostering",
+      "url": "https://www.gov.uk/support-for-foster-carers/help-with-the-cost-of-fostering"
+    },
+    {
+      "title": "Fostering Today: Kent County Council fostering allowances",
+      "url": "https://fosteringtoday.com/fostering-allowance/kent/"
+    },
+    {
+      "title": "Fostering Today: Slough Borough Council fostering allowances",
+      "url": "https://fosteringtoday.com/fostering-allowance/slough/"
+    },
+    {
+      "title": "Fostering Today: Bracknell Forest Council fostering allowances",
+      "url": "https://fosteringtoday.com/fostering-allowance/bracknell-forest/"
+    },
+    {
+      "title": "Fostering Today: Milton Keynes City Council fostering allowances",
+      "url": "https://fosteringtoday.com/fostering-allowance/milton-keynes/"
+    },
+    {
+      "title": "Fostering Today: fostering agencies in South East England",
+      "url": "https://fosteringtoday.com/fostering-agencies/south-east-england/"
+    },
+    {
+      "title": "Fostering Today: fostering agencies in Kent",
+      "url": "https://fosteringtoday.com/fostering-agencies/kent/"
+    },
+    {
+      "title": "Fostering Today: fostering agencies in Surrey",
+      "url": "https://fosteringtoday.com/fostering-agencies/surrey/"
+    },
+    {
+      "title": "Fostering Today: fostering agencies in Hampshire",
+      "url": "https://fosteringtoday.com/fostering-agencies/hampshire/"
+    },
+    {
+      "title": "Fostering Today: fostering agencies in Medway",
+      "url": "https://fosteringtoday.com/fostering-agencies/medway/"
+    },
+    {
+      "title": "Fostering Today: fostering agencies in West Sussex",
+      "url": "https://fosteringtoday.com/fostering-agencies/west-sussex/"
+    },
+    {
+      "title": "Fostering Today: fostering agencies in East Sussex",
+      "url": "https://fosteringtoday.com/fostering-agencies/east-sussex/"
+    },
+    {
+      "title": "Fostering Today: fostering agencies in Oxfordshire",
+      "url": "https://fosteringtoday.com/fostering-agencies/oxfordshire/"
+    },
+    {
+      "title": "Reading Fostering Service: about us",
+      "url": "https://www.readingfostering.co.uk/your-local-not-for-profit-agency/about-us/"
+    }
   ]
 }
