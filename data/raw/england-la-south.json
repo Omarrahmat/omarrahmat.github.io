@@ -436,35 +436,71 @@
   },
   {
     "id": "brighter-futures-for-children-reading",
-    "name": "Brighter Futures for Children",
+    "name": "Reading Fostering Service",
     "providerType": "local_authority",
     "nation": "England",
     "areasServed": [
       "Reading"
     ],
     "address": {
-      "line1": null,
-      "town": null,
-      "postcode": null
+      "line1": "Civic Centre, Bridge Street",
+      "town": "Reading",
+      "postcode": "RG1 2LU"
     },
-    "phone": null,
-    "website": "https://www.reading.gov.uk/fostering",
-    "recruitmentUrl": null,
-    "publicEnquiryEmail": null,
+    "phone": "0300 131 2797",
+    "website": "https://www.readingfostering.co.uk/",
+    "recruitmentUrl": "https://www.readingfostering.co.uk/contact/",
+    "publicEnquiryEmail": "foster@reading.gov.uk",
     "fosteringTypes": [],
     "regulatorName": "Ofsted",
     "regulatorReference": null,
     "sources": [
       {
         "url": "https://www.reading.gov.uk/fostering",
-        "retrievedOn": "2026-10-27",
+        "retrievedOn": "2026-12-03",
         "supports": [
           "website",
           "areasServed"
         ]
+      },
+      {
+        "url": "https://www.readingfostering.co.uk/",
+        "retrievedOn": "2026-12-03",
+        "supports": [
+          "name",
+          "website",
+          "phone",
+          "publicEnquiryEmail",
+          "areasServed"
+        ]
+      },
+      {
+        "url": "https://www.readingfostering.co.uk/contact/",
+        "retrievedOn": "2026-12-03",
+        "supports": [
+          "name",
+          "phone",
+          "publicEnquiryEmail",
+          "address",
+          "recruitmentUrl"
+        ]
+      },
+      {
+        "url": "https://www.reading.gov.uk/news/council-agrees-to-bring-children-s-services-back-in-house/",
+        "retrievedOn": "2026-12-03",
+        "supports": [
+          "name"
+        ]
+      },
+      {
+        "url": "https://media.reading.gov.uk/news/reading-childrens-services-moves-back-in-house",
+        "retrievedOn": "2026-12-03",
+        "supports": [
+          "name"
+        ]
       }
     ],
-    "notes": "Council-owned company delivering children's services, including fostering, for Reading Borough Council. The council's fostering page (reading.gov.uk/fostering) redirects to www.readingfostering.co.uk, which could not be fetched (not on allowlist), so phone, email and fostering types are unconfirmed."
+    "notes": "Reading Borough Council's own fostering service; its website says Reading Fostering is run by the council. Listed here as Brighter Futures for Children until 3 December 2026. Brighter Futures for Children is the council-owned company that ran Reading's children's services from December 2018. On 28 January 2025 the council agreed to bring children's services back in-house, including closing the independent fostering agency and moving to a local authority fostering service, and children's services moved back into the council on 1 October 2025. Phone is the number the service's site gives for new enquiries, a regional line shared with Local Authority Fostering South East, which also takes new enquiries at info@lafosteringse.org.uk; 0118 469 3020 and foster@reading.gov.uk are given for existing foster carers and people already in the approval process. Fostering types are not confirmed. The id is kept so the profile's history and the Reading page stay intact."
   },
   {
     "id": "slough-children-first",
