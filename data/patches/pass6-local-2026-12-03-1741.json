@@ -1,0 +1,14 @@
+[
+  {
+    "id": "greater-london-fostering",
+    "areasServed": ["Westminster", "Kensington and Chelsea", "Hammersmith and Fulham"],
+    "sources": [{"url": "https://greaterlondonfostering.org/areaswecover/", "retrievedOn": "2026-12-03", "supports": ["areasServed"]}],
+    "notes": "Its own Areas We Cover page: 'We recruit and support foster carers across every London borough', followed by a list of boroughs naming Westminster, Kensington & Chelsea and Hammersmith & Fulham. Only these three non-held boroughs added this run."
+  },
+  {
+    "id": "lika-family-fostering",
+    "areasServed": ["Westminster", "Kensington and Chelsea", "Hammersmith and Fulham"],
+    "sources": [{"url": "https://likafamilyfostering.co.uk/", "retrievedOn": "2026-12-03", "supports": ["areasServed"]}],
+    "notes": "Its own home page: 'We operate in all London boroughs. We're currently in:' followed by a list naming Westminster, Kensington and Chelsea and Hammersmith and Fulham. Head office (Battersea) not used. Only these three boroughs added this run."
+  }
+]
