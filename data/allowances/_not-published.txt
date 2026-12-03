@@ -245,3 +245,4 @@ foster-for-lancashire, 2026-12-01, re-check: cabinet report s213287 is the 2023/
 east-sussex-county-council-fostering, 2026-12-02, re-check: weekly-pay page (new.eastsussex.gov.uk) still gives combined totals only (0-4 £403 to £563 ... 16+ £498 to £658), no year and no allowance/fee split; payments subpage gives no figures
 havering-fostering, 2026-12-02, re-check: 12 Nov 2025 cabinet report "Review of Foster Carer Allowances" is a proposal only; its rate tables did not extract and no 2026-27 scale or decision is published
 lambeth-fostering, 2026-12-02, re-check: fees-and-allowances page (Approved and Enhanced weekly tables, 0-2 £198.00 to 16-17 £299.00) still states no year or effective date
+sandwell-childrens-trust-fostering, 2026-12-03, re-check: newest scale is the trust's "Payments for Foster Carers 2025 - 2026" booklet; fees page gives no figures or year; no 2026-27 scale found
