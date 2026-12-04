@@ -1,23 +1,49 @@
 {
   "slug": "liverpool",
-  "updatedOn": "2026-11-30",
+  "updatedOn": "2026-12-04",
   "paragraphs": [
-    "Liverpool City Council runs its own fostering service, and the independent agencies shown above also approve carers in the city. The council says it is responsible for more than 1,500 looked-after children. Fostering for the council means caring for Liverpool children close to their friends, schools and communities, with the council's social workers behind you; an independent agency assesses, approves and supervises you itself and offers homes to children placed by councils.",
-    "Liverpool recruits through Foster4, a hub shared with neighbouring councils and backed by the Department for Education. When it launched in May 2024 the eight councils had more than 4,600 children in care between them and just over 1,150 approved council foster carers. By October 2025, when the Foster4 roadshow bus came to Church Street, the councils were citing more than 5,000 children in care and only 1,200 approved carers. Government funding announced in December 2023 put over £1 million into the recruitment hub and a further £1 million into extending Mockingbird.",
-    "Mockingbird groups nearby fostering families around an experienced hub carer, like an extended family. Liverpool's first group, launched in December 2024, brought ten foster families together, and the council announced its second hub in July 2026. Since March 2025 carers have also had the Liverpool Foster Care Association, run by foster carers for foster carers, with the council meeting it every quarter.",
-    "To foster with the council you need to be 21 or over and have a spare room. Council carers get Council Tax exemption, training before and after approval, free Lifestyles membership for the household, breaks at a council caravan at Presthaven, 24-hour emergency support, mentors, monthly forums and baby and toddler groups. Carers already with an agency can transfer, which the council aims to complete in eight to twelve weeks, and it says it can often match current fees. Family and friends who step in for a child are assessed and approved as foster carers too, starting with a visit from the child's social worker.",
-    "Our Liverpool pay page does not yet show the council's 2026-27 rates, because we could not find a current scale, so ask the council and two or three of the services above for their rates and compare their support. If you live near the city's edge, the Knowsley, Sefton and Wirral pages list more services."
+    "Liverpool City Council runs its own fostering service, not for profit, and the independent agencies shown above also approve carers in the city. The council says it is responsible for more than 1,500 looked-after children. Fostering for the council means caring for Liverpool children close to their friends, schools and communities, with the council's social workers behind you; an independent agency assesses, approves and supervises you itself and offers homes to children placed by councils.",
+    "The council's Commissioning and Sufficiency Strategy for 2025 to 2030 is about having enough good-quality, stable homes within the Liverpool area for the children it looks after. It is looking for carers from all backgrounds for children and sibling groups of every age, from babies to teenagers, whether that means full-time care, weekend support or emergency placements, with some children needing short-term care and others long-term stability.",
+    "Liverpool recruits through Foster4, a hub shared with neighbouring councils in Cheshire and Merseyside and backed by the Department for Education. When it launched in May 2024 the eight councils had more than 4,600 children in care between them and just over 1,150 approved council foster carers. At the Foster4 roadshow bus on Church Street in October 2025 the council cited more than 5,000 children in care across the partner councils and only 1,200 approved carers. Government funding announced in December 2023 put over £1 million into the hub and a further £1 million into extending Mockingbird.",
+    "Mockingbird groups several nearby fostering families around an experienced hub carer. Liverpool's first group, announced in December 2024, was set up for ten foster families, and in July 2026 the council launched its second hub, Phoenix. The Liverpool Foster Care Association, set up in March 2025 by foster carers for foster carers, gives carers a shared voice and social events, and the council held its second annual celebration for carers at Sefton Park Palm House in June 2026.",
+    "To foster with the council you need to be 21 or over with a spare room. Council carers get Council Tax exemption, training before and after approval, free Lifestyles membership for the household, breaks in a council caravan at Presthaven, 24/7 emergency support, mentors, monthly forums and baby and toddler groups. Carers already with an agency or another council can transfer, which Liverpool aims to complete in eight to twelve weeks, often matching current fees. Our Liverpool pay page does not yet show the council's 2026-27 rates, because we could not find a current scale, so ask the council and two or three of the services above for their rates and compare their support. Near the city's edge, the Knowsley, Sefton, St Helens and Wirral pages list more services."
   ],
   "sources": [
-    { "title": "Why foster for your local authority? (Liverpool City Council)", "url": "https://fostering.liverpool.gov.uk/why-foster-with-liverpool/why-us" },
-    { "title": "Join our fostering community in Liverpool (Liverpool City Council)", "url": "https://fostering.liverpool.gov.uk/why-foster-with-liverpool/our-community/" },
-    { "title": "North West local authorities launch fostering recruitment hub (Liverpool Express, 27 May 2024)", "url": "https://liverpoolexpress.co.uk/northwest-local-authorities-launch-fostering-recruitment-hub/" },
-    { "title": "Foster4 roadshow rolls into Liverpool (Liverpool City Council, 1 October 2025)", "url": "https://fosteringadmin.liverpool.gov.uk/stories-and-news/foster4-roadshow-rolls-into-liverpool" },
-    { "title": "Funding boost for fostering across Cheshire and Merseyside (Liverpool Express, 18 December 2023)", "url": "https://liverpoolexpress.co.uk/funding-boost-for-fostering-across-cheshire-and-merseyside/" },
-    { "title": "Liverpool launches new approach to supporting foster carers (Liverpool Express, 5 December 2024)", "url": "https://liverpoolexpress.co.uk/liverpool-launches-new-approach-to-supporting-foster-carers/" },
-    { "title": "Liverpool Foster Care Association is launched (Liverpool Express, 18 March 2025)", "url": "https://liverpoolexpress.co.uk/liverpool-foster-care-association-is-launched/" },
-    { "title": "Stories and news (Liverpool City Council)", "url": "https://fostering.liverpool.gov.uk/stories-and-news" },
-    { "title": "What is friends and family foster care? (Liverpool City Council)", "url": "https://liverpool.gov.uk/children-and-families/childrens-social-care/kinship-local-offer/friends-and-family-fostering/what-is-friends-and-family-foster-care" },
-    { "title": "Liverpool foster carer allowances (Fostering Today)", "url": "https://fosteringtoday.com/fostering-allowance/liverpool/" }
+    {
+      "title": "Why foster for your local authority? (Liverpool City Council)",
+      "url": "https://fostering.liverpool.gov.uk/why-foster-with-liverpool/why-us"
+    },
+    {
+      "title": "Join our fostering community in Liverpool (Liverpool City Council)",
+      "url": "https://fostering.liverpool.gov.uk/why-foster-with-liverpool/our-community/"
+    },
+    {
+      "title": "How we meet the needs of children (Liverpool City Council)",
+      "url": "https://liverpool.gov.uk/children-and-families/how-we-meet-the-needs-of-children"
+    },
+    {
+      "title": "Foster4 roadshow rolls into Liverpool (Liverpool City Council, 1 October 2025)",
+      "url": "https://fostering.liverpool.gov.uk/stories-and-news/foster4-roadshow-rolls-into-liverpool/"
+    },
+    {
+      "title": "Stories and news (Liverpool City Council fostering)",
+      "url": "https://fostering.liverpool.gov.uk/stories-and-news"
+    },
+    {
+      "title": "North West local authorities launch fostering recruitment hub (Liverpool Express, 27 May 2024)",
+      "url": "https://liverpoolexpress.co.uk/northwest-local-authorities-launch-fostering-recruitment-hub/"
+    },
+    {
+      "title": "Funding boost for fostering across Cheshire and Merseyside (Liverpool Express, 18 December 2023)",
+      "url": "https://liverpoolexpress.co.uk/funding-boost-for-fostering-across-cheshire-and-merseyside/"
+    },
+    {
+      "title": "Liverpool launches new approach to supporting foster families (Liverpool Express, 5 December 2024)",
+      "url": "https://liverpoolexpress.co.uk/liverpool-launches-new-approach-to-supporting-foster-carers/"
+    },
+    {
+      "title": "Liverpool foster carer allowances (Fostering Today)",
+      "url": "https://fosteringtoday.com/fostering-allowance/liverpool/"
+    }
   ]
 }
