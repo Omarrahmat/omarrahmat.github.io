@@ -250,3 +250,4 @@ east-riding-of-yorkshire-council-fostering, 2026-12-03, re-check: allowances pro
 bcp-council-fostering, 2026-12-03, re-check: council foster carer job advert (posted 22 Jul 2026) gives only "up to £789 per week, per child", no scale, levels or year
 east-lothian-council-fostering, 2026-12-03, re-check: new fees-and-allowances page gives allowances £168.31 to £268.41 and a £315 fee but still states no year, and allowances remain below the 2026-27 Scottish Recommended Allowance
 foster-wales-caerphilly, 2026-12-04, re-check: Foster Wales Caerphilly pages give only an allowance range (£198-£248 a week by age, no bands) and a fee range (140.76 to 203.44), no year; full breakdown only in an information pack on request
+wandsworth-council-fostering, 2026-12-04, re-check (hand-off 510): why-choose-us page gives fee and allowance for 0-10 and 11-18 but no year, and its enhanced total (£718.74) does not match its own figures; scheme PDF still April 2022
