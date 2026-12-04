@@ -1,16 +1,19 @@
 {
   "slug": "taunton",
-  "updatedOn": "2026-11-20",
+  "updatedOn": "2026-12-04",
   "paragraphs": [
-    "Children in care from Taunton are looked after by Somerset Council, which recruits carers under the name Fostering in Somerset, and by the independent agencies shown above. In September 2026 the council said it had around 700 children in care and wanted more local carers, so that children can stay close to their schools, friends, family and communities.",
-    "The council says its greatest need is for full-time carers for older children and teenagers, and that a large share of the children waiting for foster homes are aged 11 to 18. It needs both short-term and long-term homes, and also offers parent and child fostering and occasional care, such as one weekend a month or one evening a week, for people who cannot foster full time. You need to be 21 or over and have a spare room; no previous experience is needed.",
-    "Council carers are given training, guidance and financial support, a supervising social worker, and the chance to join carers' groups and coffee mornings. The council runs informal Cuppa with a Carer sessions around the county, including at the Brewhouse in Taunton, where people can ask experienced carers what fostering is really like without committing to anything. Dates change through the year, so check the Fostering in Somerset events page for the next one.",
-    "Somerset's fees page did not give a dated scale we could check, so ask the council and two or three of the agencies above how they pay and support carers before you decide."
+    "Children in care from Taunton are looked after by Somerset Council, which recruits carers as Fostering in Somerset, and by the independent services shown above. In September 2026 the council said around 700 children were in care across Somerset and that it needed more local carers, so children can stay near their schools, friends and families. Its sufficiency strategy found that 38 per cent of Somerset's children in care were living outside the county in 2023.",
+    "The council says a large share of the children who need foster homes are aged 11 to 18, and its strongest need is for full-time carers for older children and teenagers. It needs short-term and long-term carers, offers parent and child fostering, and has occasional care, such as a weekend a month or an evening a week, for people who cannot foster full time. It has also asked for carers for young people who arrive in the UK alone seeking asylum. You need to be 21 or over with a spare room; no experience is needed.",
+    "Council carers have a supervising social worker, a family assessment and support team, training, and carers' groups and coffee mornings. Somerset gives its own approved carers a 50 per cent council tax discount once they have fostered for 26 weeks in a year. The council does not publish a dated fee scale we could check, so our Somerset pay page quotes no figures; ask each service what it pays.",
+    "Fostering in Somerset holds informal Cuppa with a Carer evenings around the county, and Taunton has hosted several, including at the Brewhouse in September 2026, where you can talk to experienced carers without committing to anything. Check the council's events page for the next date, and speak to the council and two or three of the services shown above before you decide."
   ],
   "sources": [
-    { "title": "About fostering (Somerset Council)", "url": "https://somerset.gov.uk/children-families-and-education/fostering" },
     { "title": "More local foster carers needed to keep Somerset children and young people close to home (Somerset Council, September 2026)", "url": "https://www.somerset.gov.uk/news/more-local-foster-carers-needed-to-keep-somerset-children-and-young-people-close-to-home/" },
     { "title": "Somerset foster carers highlight need for more carers after 25-year journey (Somerset Council, July 2026)", "url": "https://www.somerset.gov.uk/news/somerset-foster-carers-highlight-need-for-more-carers-after-25-year-journey/" },
-    { "title": "Curious about fostering? Share a cuppa with a carer this November (Somerset Council, 2025)", "url": "https://www.somerset.gov.uk/news/curious-about-fostering-share-a-cuppa-with-a-carer-this-november" }
+    { "title": "Curious about fostering? Share a Cuppa with a Carer this November (Somerset Council, October 2025)", "url": "https://www.somerset.gov.uk/news/curious-about-fostering-share-a-cuppa-with-a-carer-this-november" },
+    { "title": "Nurturing homes required for Somerset's most vulnerable children (Somerset Council)", "url": "https://content.govdelivery.com/landing_pages/51628/6bdd22cd1056dcd456bdaebee6a1c7fc" },
+    { "title": "Get help with your Council Tax (Somerset Council)", "url": "https://somerset.gov.uk/council-tax/council-tax-discounts-and-exemptions" },
+    { "title": "Sufficiency Strategy for children looked after and care leavers 2023-28 (Somerset Council)", "url": "https://democracy.somerset.gov.uk/documents/s22121/Sufficiency%20Strategy%20for%20children%20looked%20after%20and%20care%20leavers%202023-28.pdf" },
+    { "title": "Somerset foster carer pay (Fostering Today)", "url": "https://fosteringtoday.com/fostering-allowance/somerset/" }
   ]
 }

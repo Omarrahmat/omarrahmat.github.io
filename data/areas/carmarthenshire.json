@@ -1,28 +1,20 @@
 {
   "slug": "carmarthenshire",
-  "updatedOn": "2026-11-05",
+  "updatedOn": "2026-12-04",
   "paragraphs": [
-    "Children in care in Carmarthenshire are looked after by Foster Wales Carmarthenshire, the county council's fostering service based at Ty Elwyn in Llanelli, and by the agencies listed on this page. The service is one of the 22 council fostering services that make up Foster Wales.",
-    "Llanelli is where the need is greatest. The council says that in 2023-24, 76 per cent of the children in foster care in Carmarthenshire came from Llanelli, and that many have to live away from their home town because there are not enough local carers. In August 2025 it launched a Fostering in Llanelli campaign, built on the message of local carers for local children, so that children can stay near their schools, friends and families. It says the need for carers continues across the whole county.",
-    "The council says the only firm requirement is a spare bedroom, and it welcomes people from every background, with or without experience. Training starts before approval with the Skills to Foster course and continues afterwards, and qualified social workers offer support 24 hours a day. Under its fostering payments framework, the council said in October 2025 that its carers receive between £351 and £942 a week, combining an allowance for the child's needs with a payment recognising the carer's skills and time. Carers also get free membership of The Fostering Network.",
-    "From 1 April 2026, the Welsh Government says new fostering providers in Wales must be not-for-profit. Speak to the council and the other services below, and compare their support and pay."
+    "Children in care in Carmarthenshire are looked after by Foster Wales Carmarthenshire, the county council's fostering service, based at Ty Elwyn in Llanelli, and by the services shown above. It is one of the 22 council fostering teams that work together as Foster Wales.",
+    "Llanelli is where the need is sharpest. The council says that in 2023-24, 76 per cent of the children in foster care in the county came from Llanelli, and many have to live away from their home town because there are not enough carers nearby. Its Fostering in Llanelli campaign, launched in August 2025, asks for local carers for local children, though carers are wanted across the whole county.",
+    "The service offers short-term care from a few days to around two years, long-term care, short breaks for disabled children and those with additional learning needs, respite from one night to a week, parent and child placements, therapeutic fostering and homes for young people seeking asylum. It sets no fixed upper or lower age limit, welcomes renters and homeowners, single people and couples, and people of any sexual orientation or gender identity; the main requirement is a spare bedroom.",
+    "Carers have their own social worker, support around the clock, peer groups including one for men who foster, and training before and after approval under an all-Wales framework. Membership of The Fostering Network and AFKA Cymru is paid, and carers get local perks such as free swimming at Actif leisure centres. The service's website mentions weekly payments but gives no year for its figures, so our Carmarthenshire pay page does not quote them; ask the team what applies now.",
+    "Since 1 April 2026, the Welsh Government requires any new fostering provider in Wales to be not-for-profit, as part of a phased move away from profit in children's care. Speak to the council team and the other services shown above, and compare their support."
   ],
   "sources": [
-    {
-      "title": "Foster Wales Carmarthenshire launch new Fostering in Llanelli campaign (Carmarthenshire County Council, August 2025)",
-      "url": "https://newsroom.carmarthenshire.gov.wales/2025/08/foster-wales-carmarthenshire-launch-new-fostering-in-llanelli-campaign/"
-    },
-    {
-      "title": "The incredible emotional and financial support offered by Foster Wales Carmarthenshire (13 October 2025)",
-      "url": "https://carmarthenshire.fosterwales.gov.wales/the-incredible-emotional-and-financial-support-offered-by-foster-wales-carmarthenshire/"
-    },
-    {
-      "title": "Foster Wales Carmarthenshire (Carmarthenshire County Council)",
-      "url": "https://www.carmarthenshire.gov.wales/council-services/children-family-services/fostering/"
-    },
-    {
-      "title": "Wales leading the way: profit removed from children's homes, fostering and secure accommodation from 1 April (Welsh Government, 10 March 2026)",
-      "url": "https://www.gov.wales/wales-leading-way-profit-removed-childrens-homes-fostering-and-secure-accommodation-1-april"
-    }
+    { "title": "Foster Wales Carmarthenshire launch new Fostering in Llanelli campaign (Carmarthenshire County Council, August 2025)", "url": "https://newsroom.carmarthenshire.gov.wales/2025/08/foster-wales-carmarthenshire-launch-new-fostering-in-llanelli-campaign/" },
+    { "title": "Types of fostering (Foster Wales Carmarthenshire)", "url": "https://carmarthenshire.fosterwales.gov.wales/types-of-fostering/" },
+    { "title": "Who can foster in Carmarthenshire? (Foster Wales Carmarthenshire)", "url": "https://carmarthenshire.fosterwales.gov.wales/who-can-foster/" },
+    { "title": "Support and rewards (Foster Wales Carmarthenshire)", "url": "https://carmarthenshire.fosterwales.gov.wales/support-and-rewards/" },
+    { "title": "Fostering (Carmarthenshire County Council)", "url": "https://www.carmarthenshire.gov.wales/council-services/children-family-services/fostering/" },
+    { "title": "Wales leading the way: profit removed from children's homes, fostering and secure accommodation from 1 April (Welsh Government, 10 March 2026)", "url": "https://www.gov.wales/wales-leading-way-profit-removed-childrens-homes-fostering-and-secure-accommodation-1-april" },
+    { "title": "Carmarthenshire foster carer pay (Fostering Today)", "url": "https://fosteringtoday.com/fostering-allowance/carmarthenshire/" }
   ]
 }

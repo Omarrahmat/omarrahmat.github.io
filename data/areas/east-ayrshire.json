@@ -1,15 +1,20 @@
 {
   "slug": "east-ayrshire",
-  "updatedOn": "2026-11-02",
+  "updatedOn": "2026-12-04",
   "paragraphs": [
-    "Children and young people in East Ayrshire who cannot live with their birth families are cared for by East Ayrshire Council's fostering and adoption service and by the independent agencies listed on this page. The council looks after children from birth to 18, and its stated aim is that every looked after child in the area gets the same love, support and opportunities as any other.",
-    "The council offers short-term fostering, for children whose families are going through a crisis while plans are made, permanent fostering, where a child stays with the same carers into adulthood, intensive fostering, where one child at a time is cared for with a wider support team around them and the carer receives a higher fee, and short breaks that give families a rest. Applicants can be single, married or in a same-sex relationship, working or not, and renting or owning their home. They need to be at least 21 and have a spare room.",
-    "East Ayrshire pays each child's allowance at the Scottish Recommended Allowance rates for 2026-27, from £177.68 a week for a child under five to £283.35 for a young person of 16 or over. On top of this it pays a weekly household fee of £280 for one child, £420 for two and £560 for three or more. The council says carers are registered as self-employed and most will not pay tax on their fostering income. Our East Ayrshire allowance page has the details.",
-    "The council runs informal local information events for anyone curious about fostering. As agencies set their own fees and support, it is worth comparing the council with one or two of the agencies below before you apply."
+    "Children and young people in East Ayrshire who cannot live with their birth families are cared for by East Ayrshire Council's fostering and adoption service and by the independent services shown above. The council fosters children from birth to 18. When the Care Inspectorate last inspected its fostering service, in October 2023, it graded support and wellbeing, staffing and leadership at 5 and care planning at 4.",
+    "The council offers short-term fostering, usually while plans are made for a child to return home; permanent fostering, where a child stays into adulthood; short breaks; and intensive fostering, where one child at a time is cared for with a wider team around them and the carer receives a higher fee. Applicants must be 21 or over with a spare room, and can be single, married or in a same-sex relationship, working or not, renting or owning.",
+    "For 2026-27 East Ayrshire pays each child's allowance at the Scottish Recommended Allowance rates the Scottish Government set in March 2026: £177.68 a week for a child under five, £206.71 for ages 5 to 15 and £283.35 for 16 and over. On top of that is a weekly household fee of £280 for one child, £420 for two and £560 for three or more. The council's own example is £457.68 a week for one four-year-old. Start-up payments and fuel costs are also covered, and our East Ayrshire allowance page has the full table.",
+    "Carers have a supervising social worker at least monthly, mentoring, support for their own children, advice from the council's psychological services, out-of-hours phone support from residential childcare staff, and paid membership of The Fostering Network. Carers moving from an agency can ask the council to match their current fees.",
+    "Compare the council with one or two of the services shown above before you apply."
   ],
   "sources": [
+    { "title": "Support and fees (East Ayrshire Council)", "url": "https://www.east-ayrshire.gov.uk/SocialCareAndHealth/FosteringAdoptingAndLookedAfterChildren/Fostering/Support-and-fees.aspx" },
     { "title": "Find out about becoming a foster carer (East Ayrshire Council)", "url": "https://www.east-ayrshire.gov.uk/SocialCareAndHealth/FosteringAdoptingAndLookedAfterChildren/Fostering/Find-out-about-becoming-a-foster-carer.aspx" },
-    { "title": "Information on fostering (East Ayrshire Council)", "url": "https://www.east-ayrshire.gov.uk/SocialCareAndHealth/FosteringAdoptingAndLookedAfterChildren/Fostering/Information-on-Fostering.aspx" },
+    { "title": "Why foster with East Ayrshire Council (East Ayrshire Council)", "url": "https://www.east-ayrshire.gov.uk/SocialCareAndHealth/FosteringAdoptingAndLookedAfterChildren/Fostering/Why-foster-with-East-Ayrshire-Council.aspx" },
+    { "title": "Transferring from another agency (East Ayrshire Council)", "url": "https://www.east-ayrshire.gov.uk/SocialCareAndHealth/FosteringAdoptingAndLookedAfterChildren/Fostering/Transferring-from-another-agency.aspx" },
+    { "title": "Registered services as at 31 March 2026 (East Ayrshire Health and Social Care Partnership)", "url": "https://www.east-ayrshire.gov.uk/Resources/PDF/H/hscp-apr-appendices-registered-services-inspections.pdf" },
+    { "title": "Foster and kinship carers payment rise (Scottish Government, 25 March 2026)", "url": "https://www.gov.scot/news/foster-and-kinship-carers-payment-rise/" },
     { "title": "East Ayrshire foster carer allowance 2026-27 (Fostering Today)", "url": "https://fosteringtoday.com/fostering-allowance/east-ayrshire/" }
   ]
 }
