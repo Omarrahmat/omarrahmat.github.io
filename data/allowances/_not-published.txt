@@ -249,3 +249,4 @@ sandwell-childrens-trust-fostering, 2026-12-03, re-check: newest scale is the tr
 east-riding-of-yorkshire-council-fostering, 2026-12-03, re-check: allowances procedures chapter (last updated 1 Dec 2023) describes basic allowance, teenage supplement and skills fees reviewed each 1 April but gives no figures; no 2026-27 scale found
 bcp-council-fostering, 2026-12-03, re-check: council foster carer job advert (posted 22 Jul 2026) gives only "up to £789 per week, per child", no scale, levels or year
 east-lothian-council-fostering, 2026-12-03, re-check: new fees-and-allowances page gives allowances £168.31 to £268.41 and a £315 fee but still states no year, and allowances remain below the 2026-27 Scottish Recommended Allowance
+foster-wales-caerphilly, 2026-12-04, re-check: Foster Wales Caerphilly pages give only an allowance range (£198-£248 a week by age, no bands) and a fee range (140.76 to 203.44), no year; full breakdown only in an information pack on request
