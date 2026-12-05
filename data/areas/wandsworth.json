@@ -1,20 +1,53 @@
 {
   "slug": "wandsworth",
-  "updatedOn": "2026-12-03",
+  "updatedOn": "2026-12-05",
   "paragraphs": [
-    "Wandsworth Council's own service, Foster with Wandsworth, and the independent agencies that cover the borough are shown above. Fostering for the council means looking after Wandsworth's own children, with its fostering social workers beside you, and the council says its own carers are offered placements first, ahead of agency carers. An agency recruits, assesses and supervises its carers itself and takes children placed with it by councils, Wandsworth among them.",
-    "The council needs carers for children of every age, from babies to teenagers, and says more are needed for older children and for brothers and sisters who should stay together. Its carers can offer short-term care lasting from a few weeks up to two years, emergency care at less than a day's notice, long-term care usually until 18, Family Link short breaks for disabled children, respite, parent and child placements, and, with extra training, remand and specialist therapeutic care.",
-    "The criteria are practical. You must be at least 25, with no upper age limit; you can own or rent, keep pets, be retired, foster while on benefits, and you need no car or driving licence. Each foster child needs a bedroom of their own, though a baby or toddler under two can share with their main carer. You may live outside the borough, but no more than an hour from the child's school. A single carer can work part-time and flexibly; in a couple, one of you needs to be at home or free before and after school. A criminal record is looked at case by case, and the council pays for each applicant's enhanced DBS check.",
-    "From first enquiry to approval takes around 16 to 20 weeks: a home visit, an application with DBS, medical and council checks, a three-day preparation course, then a formal assessment of six to eight visits that the council aims to finish within 12 weeks, and finally the fostering panel. Approved carers get a supervising social worker and a training programme, and the fostering support team handles payments and runs support groups.",
-    "Wandsworth pays its carers a weekly fee and allowance and says both are higher for children aged 11 to 18, but it does not publish the figures, so our Wandsworth pay page says we could not find a current scale. Ask the council (freephone 0808 175 3327, fosteringrecruitment@wandsworth.gov.uk) and two or three of the agencies above for their rates in writing. The Lambeth, Merton, Richmond upon Thames, Sutton and London pages list more services nearby."
+    "Wandsworth Council's own service, Foster with Wandsworth, and the independent agencies that cover the borough are shown above. Fostering for the council means looking after Wandsworth's own children with its fostering social workers beside you, and the council says its own carers are offered placements first, ahead of agency carers. An agency recruits, assesses and supervises its carers itself and takes children placed with it by councils, Wandsworth among them.",
+    "Ofsted inspected Wandsworth's children's services in March 2026 and judged them outstanding in every area, including the experiences and progress of children in care. Inspectors said the fostering service's capacity to meet a wide range of needs is still being developed, so that children can stay in stable homes, that its carers are trained in therapeutic and trauma-informed ways of caring, and that a significant number of children are well looked after by kinship carers.",
+    "The council needs carers for every age, from babies to teenagers, and says more are needed for older children and for brothers and sisters. Its carers offer short-term care lasting from a few weeks up to two years, emergency care at less than 24 hours' notice, long-term care usually until 18, overnight short breaks for disabled children, respite, parent and child placements and, with extra training, remand and therapeutic care.",
+    "You must be at least 25, with no upper age limit; you can own or rent, keep pets, be retired or on benefits, and you need no car or driving licence. Each child needs a bedroom of their own, though under-twos can share with their main carer. You may live outside the borough, but no more than an hour from the child's school. A single carer can work part-time and flexibly; in a couple, one of you needs to be free before and after school. Applications are looked at individually, and the council pays for each applicant's enhanced DBS check. From first enquiry to approval takes around 16 to 20 weeks: a home visit, checks, a three-day preparation course, an assessment of six to eight visits that the council aims to finish within 12 weeks, and the fostering panel. Approved carers get a supervising social worker and training, and the fostering support team arranges payments and runs support groups.",
+    "Wandsworth lists a weekly fee and allowance on its fostering site, both higher for children aged 11 to 18. Our Wandsworth pay page does not yet show a scale we have confirmed as current, so ask the council (freephone 0808 175 3327, fosteringrecruitment@wandsworth.gov.uk) and two or three of the agencies above for their rates in writing. The Lambeth, Merton, Richmond upon Thames, Sutton and London pages list more services nearby."
   ],
   "sources": [
-    { "title": "Foster with us (Wandsworth Council)", "url": "https://fostering.wandsworth.gov.uk/" },
-    { "title": "Who can foster (Wandsworth Council)", "url": "https://fostering.wandsworth.gov.uk/who-can-foster" },
-    { "title": "How fostering works (Wandsworth Council)", "url": "https://fostering.wandsworth.gov.uk/how-fostering-works" },
-    { "title": "Fostering process (Wandsworth Council)", "url": "https://fostering.wandsworth.gov.uk/fostering-process" },
-    { "title": "Contact us (Wandsworth Council fostering)", "url": "https://fostering.wandsworth.gov.uk/contact-us" },
-    { "title": "Fostering Support Team (Wandsworth Family Information Service)", "url": "https://fis.wandsworth.gov.uk/all-services/LP-fostering-support-team/" },
-    { "title": "Wandsworth foster carer allowance (Fostering Today)", "url": "https://fosteringtoday.com/fostering-allowance/wandsworth/" }
+    {
+      "title": "Inspection of Wandsworth local authority children's services, 2 to 6 March 2026 (Ofsted)",
+      "url": "https://files.ofsted.gov.uk/v1/file/50301929"
+    },
+    {
+      "title": "Wandsworth achieves Ofsted's highest possible rating for children's services (Wandsworth Council, 18 May 2026)",
+      "url": "https://wandsworth.gov.uk/news/news-may-2026/wandsworth-achieves-ofsted-s-highest-possible-rating-for-children-s-services/"
+    },
+    {
+      "title": "Foster with us (Wandsworth Council)",
+      "url": "https://fostering.wandsworth.gov.uk/"
+    },
+    {
+      "title": "Why choose us (Wandsworth Council)",
+      "url": "https://fostering.wandsworth.gov.uk/why-choose-us"
+    },
+    {
+      "title": "Who can foster (Wandsworth Council)",
+      "url": "https://fostering.wandsworth.gov.uk/who-can-foster"
+    },
+    {
+      "title": "How fostering works (Wandsworth Council)",
+      "url": "https://fostering.wandsworth.gov.uk/how-fostering-works"
+    },
+    {
+      "title": "Fostering process (Wandsworth Council)",
+      "url": "https://fostering.wandsworth.gov.uk/fostering-process"
+    },
+    {
+      "title": "Contact us (Wandsworth Council fostering)",
+      "url": "https://fostering.wandsworth.gov.uk/contact-us"
+    },
+    {
+      "title": "Fostering Support Team (Wandsworth Family Information Service)",
+      "url": "https://fis.wandsworth.gov.uk/all-services/LP-fostering-support-team/"
+    },
+    {
+      "title": "Wandsworth foster carer allowance (Fostering Today)",
+      "url": "https://fosteringtoday.com/fostering-allowance/wandsworth/"
+    }
   ]
 }
