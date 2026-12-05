@@ -1,15 +1,89 @@
 {
   "slug": "west-midlands",
-  "updatedOn": "2026-11-17",
+  "updatedOn": "2026-12-05",
   "paragraphs": [
-    "Children in care across the West Midlands are looked after by the region's councils, each of which runs its own fostering service, and by the independent fostering agencies listed on this page. Figures reported in April 2021 put the number of looked-after children in the West Midlands at 10,700 in 2020, up from 10,060 in 2018, with the number living in residential care rising from 1,230 to 1,450 over the same period.",
-    "That growth led Staffordshire County Council and Dudley Council to set up the Big Fostering Partnership in 2021, a pilot backed by the government's Life Chances Fund and social investors. Its aim was to find long-term, nurturing foster homes for children aged seven to sixteen who were then living in children's homes, many of whom had been through trauma, so that more of them could grow up in a family.",
-    "Councils in the region also recruit for themselves. Solihull's Foster for Solihull campaign, for example, welcomes applicants from all walks of life, with or without children of their own, single people and those in work, and says its carers can live anywhere in the West Midlands, not only in Solihull. It promises round-the-clock access to an experienced fostering team, local training and a community of other carers.",
-    "Because the West Midlands covers so many councils, the best first step is to look at the page for your own town or borough as well as this one. Speak to your council and to two or three of the agencies below, and ask each about the ages of children they most need homes for, the training and out-of-hours support on offer, and what they pay, before you decide."
+    "The West Midlands region runs from Herefordshire, Shropshire and Worcestershire through Staffordshire, Stoke-on-Trent and Warwickshire to the metropolitan boroughs of Birmingham, Coventry, Dudley, Sandwell, Solihull, Walsall and Wolverhampton, plus Telford and Wrekin. Each of those councils runs its own fostering service, alongside the independent agencies shown above.",
+    "In July 2026 the fourteen councils won Department for Education backing, in a bid led by Sandwell, to form a West Midlands Regional Care Co-operative with health, police and youth justice partners: up to £680,000 in 2026-27 and £1.026 million in 2027-28. Sandwell said around 11,560 children and young people were in care across the region, and that the partnership aims to improve fostering, make placements more stable and help more children stay near their families, friends and schools.",
+    "Councils still recruit for themselves. Solihull's Foster for Solihull campaign welcomes people from all walks of life, single or in work, with or without children, offers round-the-clock support, local training and a carers' community, and says its carers can live anywhere in the West Midlands. Our pay pages for Coventry and Walsall show what those councils pay their own carers in 2026-27.",
+    "For 2026-27 the minimum weekly allowance for a foster child in this part of England is £176 for a child aged 0 to 2, £182 for 3 to 4, £201 for 5 to 10, £227 for 11 to 15 and £267 for 16 to 17; many services add a fee for the carer on top.",
+    "Because the region covers so many councils, look at the page for your own town or county as well as this one, then speak to your council and to two or three of the services above about the children they most need homes for, the support they give and what they pay."
   ],
   "sources": [
-    { "title": "West Midlands taskforce aims to find foster families for children in residential care (Children and Young People Now, 21 April 2021)", "url": "https://www.cypnow.co.uk/news/article/west-midlands-taskforce-aims-to-find-foster-families-for-children-in-residential-care" },
-    { "title": "Partnership to secure positive futures for children in care (Dudley Council, 21 April 2021)", "url": "https://councilnews.dudley.gov.uk/news/partnership-to-secure-positive-futures-for-children-in-care" },
-    { "title": "Solihull Council launches new fostering campaign (Solihull Council)", "url": "https://www.solihull.gov.uk/news/solihull-council-launches-new-fostering-campaign" }
+    {
+      "title": "Successful West Midlands bid for new partnership to support children in care (Sandwell Council, 15 July 2026)",
+      "url": "https://www.sandwell.gov.uk/news/article/814/successful-west-midlands-bid-for-new-partnership-to-support-children-in-care"
+    },
+    {
+      "title": "Solihull Council launches new fostering campaign (Solihull Council)",
+      "url": "https://www.solihull.gov.uk/news/solihull-council-launches-new-fostering-campaign"
+    },
+    {
+      "title": "GOV.UK: help with the cost of fostering",
+      "url": "https://www.gov.uk/support-for-foster-carers/help-with-the-cost-of-fostering"
+    },
+    {
+      "title": "Fostering Today: Coventry City Council foster carer pay 2026-27",
+      "url": "https://fosteringtoday.com/fostering-allowance/coventry/"
+    },
+    {
+      "title": "Fostering Today: Walsall Council foster carer pay 2026-27",
+      "url": "https://fosteringtoday.com/fostering-allowance/walsall/"
+    },
+    {
+      "title": "Fostering Today: fostering agencies in Birmingham",
+      "url": "https://fosteringtoday.com/fostering-agencies/birmingham/"
+    },
+    {
+      "title": "Fostering Today: fostering agencies in Coventry",
+      "url": "https://fosteringtoday.com/fostering-agencies/coventry/"
+    },
+    {
+      "title": "Fostering Today: fostering agencies in Dudley",
+      "url": "https://fosteringtoday.com/fostering-agencies/dudley/"
+    },
+    {
+      "title": "Fostering Today: fostering agencies in Sandwell",
+      "url": "https://fosteringtoday.com/fostering-agencies/sandwell/"
+    },
+    {
+      "title": "Fostering Today: fostering agencies in Solihull",
+      "url": "https://fosteringtoday.com/fostering-agencies/solihull/"
+    },
+    {
+      "title": "Fostering Today: fostering agencies in Walsall",
+      "url": "https://fosteringtoday.com/fostering-agencies/walsall/"
+    },
+    {
+      "title": "Fostering Today: fostering agencies in Wolverhampton",
+      "url": "https://fosteringtoday.com/fostering-agencies/wolverhampton/"
+    },
+    {
+      "title": "Fostering Today: fostering agencies in Staffordshire",
+      "url": "https://fosteringtoday.com/fostering-agencies/staffordshire/"
+    },
+    {
+      "title": "Fostering Today: fostering agencies in Warwickshire",
+      "url": "https://fosteringtoday.com/fostering-agencies/warwickshire/"
+    },
+    {
+      "title": "Fostering Today: fostering agencies in Worcestershire",
+      "url": "https://fosteringtoday.com/fostering-agencies/worcestershire/"
+    },
+    {
+      "title": "Fostering Today: fostering agencies in Shropshire",
+      "url": "https://fosteringtoday.com/fostering-agencies/shropshire/"
+    },
+    {
+      "title": "Fostering Today: fostering agencies in Herefordshire",
+      "url": "https://fosteringtoday.com/fostering-agencies/herefordshire/"
+    },
+    {
+      "title": "Fostering Today: fostering agencies in Stoke-on-Trent",
+      "url": "https://fosteringtoday.com/fostering-agencies/stoke-on-trent/"
+    },
+    {
+      "title": "Fostering Today: fostering agencies in Telford and Wrekin",
+      "url": "https://fosteringtoday.com/fostering-agencies/telford-and-wrekin/"
+    }
   ]
 }

@@ -1,15 +1,69 @@
 {
   "slug": "greater-manchester",
-  "updatedOn": "2026-11-17",
+  "updatedOn": "2026-12-05",
   "paragraphs": [
-    "Children in care in Greater Manchester are looked after by the city region's ten councils and by the independent fostering agencies listed on this page. The ten councils recruit together under one banner, Foster for Greater Manchester, a partnership run with the Greater Manchester Combined Authority. Carers still foster with their own council, which provides local training, specialist social workers and support groups.",
-    "In October 2023 the lead councillors for children's services in all ten boroughs signed the Greater Manchester Fostering Promise, a shared commitment to clear and honest support for foster carers and a relationship built on trust. Greater Manchester was also chosen as a pathfinder area for the national fostering reforms. An earlier campaign, Fostering Unfiltered, used existing local carers to show everyday family life in fostering, and the combined authority described the city region's community of carers as nearly 1,500 strong.",
-    "The partnership says people of any age, sexuality, gender, marital status, employment status, ethnicity, religion and background can make good foster carers. You need to be over 21, have a suitable home that you own or rent securely, good spoken and written English, and be open about any criminal record. Enquiries get a reply within one working day.",
-    "Look at the page for your own borough too, such as Manchester, Salford, Stockport or Wigan. Speak to your council and to two or three of the agencies below, and ask each about the children they most need homes for, their training and support, and what they pay, before you decide."
+    "Greater Manchester is made up of ten councils: Bolton, Bury, Manchester, Oldham, Rochdale, Salford, Stockport, Tameside, Trafford and Wigan. Each runs its own fostering service, and they recruit together as Foster for Greater Manchester, alongside the independent agencies shown above. Whoever you foster with, your council provides local training, support groups and specialist social workers.",
+    "The partnership says anyone who enquires will hear back within one working day. To apply you need to be over 21, fit and able to care for children, living in a home you own or rent securely that suits a child, with a good level of spoken and written English, and you must disclose any criminal record. Age, sexuality, gender, marital status, job, nationality, ethnicity, religion and background do not rule anyone out. In October 2023 the ten councils' lead members for children signed up to a Fostering Promise for carers.",
+    "The city region's Room Makers scheme helps carers turn a room into a bedroom for a foster child. It began after a 2021 survey found more than 100 carers with a room that could be used for fostering; the first round created 26 bedrooms and won a national children in care award in December 2023, and the 2026-27 delivery plan says larger renovation and extension projects are expected to create more than 40 places.",
+    "For 2026-27 the minimum weekly allowance for a foster child in this part of England is £176 for a child aged 0 to 2, £182 for 3 to 4, £201 for 5 to 10, £227 for 11 to 15 and £267 for 16 to 17; many services add a fee for the carer on top.",
+    "Look at the page for your own borough as well, from Bolton and Wigan to Stockport and Trafford, then speak to your council and to two or three of the services above before you decide."
   ],
   "sources": [
-    { "title": "Foster for Greater Manchester (Greater Manchester Combined Authority)", "url": "https://greatermanchester-ca.gov.uk/what-we-do/children-and-young-people/foster-for-greater-manchester" },
-    { "title": "Fostering Promise launches first ever Greater Manchester Fostering Fortnight (GMCA, 18 October 2023)", "url": "https://greatermanchester-ca.gov.uk/news/fostering-promise-launches-first-ever-greater-manchester-fostering-fortnight" },
-    { "title": "Greater Manchester residents urged to consider fostering as part of new campaign (GMCA, 27 June 2023)", "url": "https://www.greatermanchester-ca.gov.uk/news/greater-manchester-residents-urged-to-consider-fostering-as-part-of-new-campaign" }
+    {
+      "title": "Foster for Greater Manchester (Greater Manchester Combined Authority)",
+      "url": "https://greatermanchester-ca.gov.uk/what-we-do/children-and-young-people/foster-for-greater-manchester"
+    },
+    {
+      "title": "GM RCC: Delivery Plan 2026-2027 (Greater Manchester Combined Authority)",
+      "url": "https://greatermanchester-ca.gov.uk/what-we-do/children-and-young-people/greater-manchester-regional-care-cooperative/gm-rcc-delivery-plan-2025-2026"
+    },
+    {
+      "title": "Greater Manchester fostering scheme Room Makers wins national award (GMCA, 7 December 2023)",
+      "url": "https://greatermanchester-ca.gov.uk/news/greater-manchester-fostering-scheme-room-makers-wins-national-award"
+    },
+    {
+      "title": "GOV.UK: help with the cost of fostering",
+      "url": "https://www.gov.uk/support-for-foster-carers/help-with-the-cost-of-fostering"
+    },
+    {
+      "title": "Fostering Today: fostering agencies in Bolton",
+      "url": "https://fosteringtoday.com/fostering-agencies/bolton/"
+    },
+    {
+      "title": "Fostering Today: fostering agencies in Bury",
+      "url": "https://fosteringtoday.com/fostering-agencies/bury/"
+    },
+    {
+      "title": "Fostering Today: fostering agencies in Manchester",
+      "url": "https://fosteringtoday.com/fostering-agencies/manchester/"
+    },
+    {
+      "title": "Fostering Today: fostering agencies in Oldham",
+      "url": "https://fosteringtoday.com/fostering-agencies/oldham/"
+    },
+    {
+      "title": "Fostering Today: fostering agencies in Rochdale",
+      "url": "https://fosteringtoday.com/fostering-agencies/rochdale/"
+    },
+    {
+      "title": "Fostering Today: fostering agencies in Salford",
+      "url": "https://fosteringtoday.com/fostering-agencies/salford/"
+    },
+    {
+      "title": "Fostering Today: fostering agencies in Stockport",
+      "url": "https://fosteringtoday.com/fostering-agencies/stockport/"
+    },
+    {
+      "title": "Fostering Today: fostering agencies in Tameside",
+      "url": "https://fosteringtoday.com/fostering-agencies/tameside/"
+    },
+    {
+      "title": "Fostering Today: fostering agencies in Trafford",
+      "url": "https://fosteringtoday.com/fostering-agencies/trafford/"
+    },
+    {
+      "title": "Fostering Today: fostering agencies in Wigan",
+      "url": "https://fosteringtoday.com/fostering-agencies/wigan/"
+    }
   ]
 }

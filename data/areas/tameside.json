@@ -1,16 +1,52 @@
 {
   "slug": "tameside",
-  "updatedOn": "2026-11-16",
+  "updatedOn": "2026-12-05",
   "paragraphs": [
-    "Families in Tameside can foster with the council's own service, which works under the Foster for Tameside name and takes enquiries through Foster for Greater Manchester, or with one of the independent agencies listed above. The council describes its service as not for profit, with its carers working directly alongside the borough's children's services.",
-    "The council says more foster carers are needed in the borough, and it recruits for short-term, long-term, specialist, emergency and respite care. To apply you need to be 21 or over and have a spare room, unless you are fostering a child under two. There is no upper age limit and no formal qualifications are needed, though experience of children, including relatives' or friends' children, helps. Single people, LGBT+ people, people with pets, people living in flats and people who do not drive can all apply. The main carer is usually expected to foster full time, but part-time or flexible work is talked through case by case.",
-    "Carers receive an allowance based on the child's age and their own skills, along with training (some of it online) and ongoing support. The council does not publish its rates on these pages, so ask for them when you enquire. It also runs Let's Talk Fostering information sessions with local carers, held at Portland Basin Museum in Ashton-under-Lyne and online during 2026, and has held a family fun day for carers and the children they look after.",
-    "The council aims to reply to online enquiries within two working days. Talk to the council and two or three of the services above before deciding, and see the Oldham, Stockport and Manchester pages if you live near the borough's edge."
+    "Tameside Council has its own not-for-profit council fostering service, and you can also foster with one of the independent agencies shown above. The council recruits through Foster for Greater Manchester, the partnership of the city region's ten councils, so a first enquiry can go to the council or to the partnership.",
+    "The council's service recruits, assesses, trains and supports its carers, and says fostering with it means looking after local children so they can stay in their own schools and near the people who support them. It offers a training programme, a dedicated social worker, a network of other carers and the chance to foster any age from babies to teenagers. The types it describes are short-term care, from one night to two years, long-term care, respite breaks, task-centred care that works with parents or prepares a child for a permanent home, care for brothers and sisters together, and connected care for relatives or friends. When it recruited in 2024 it also named specialist and emergency fostering, and said the Mockingbird model, in which an experienced hub carer supports a group of fostering households, was coming to the borough.",
+    "To apply you need to be 21 or over, have a spare room and be able to give a child a safe and loving home; people from all backgrounds are welcome. The council aims to reply to its online enquiry form within two working days. It says its allowances are competitive, and our Tameside pay page explains what it publishes. The minimum allowance for 2026-27 in this part of England runs from £176 a week for a baby to £267 for a 16 or 17 year old.",
+    "Speak to the council and to two or three of the services above, and see the Oldham, Stockport and Greater Manchester pages if you live near the borough's edge."
   ],
   "sources": [
-    { "title": "Who can foster (Tameside Council)", "url": "https://tameside.gov.uk/fostering/whocan" },
-    { "title": "What fostering is (Tameside Council)", "url": "https://www.tameside.gov.uk/fostering/whatis" },
-    { "title": "Find out more about fostering at upcoming information sessions (Tameside Correspondent, 16 February 2026)", "url": "https://www.tamesidecorrespondent.co.uk/2026/02/16/find-out-more-about-fostering-at-upcoming-information-sessions/" },
-    { "title": "Tameside foster carers enjoy Fostering Family Fun Day (Tameside Council, August 2024)", "url": "https://tameside.gov.uk/Newsroom/Articles/Tameside-Foster-Carers-enjoy-Fostering-Family-Fun-Day" }
+    {
+      "title": "Why foster with us (Tameside Council)",
+      "url": "https://tameside.gov.uk/fostering/whyus"
+    },
+    {
+      "title": "Types of fostering (Tameside Council)",
+      "url": "https://tameside.gov.uk/fostering/types"
+    },
+    {
+      "title": "New fostering recruitment coffee mornings (Tameside Council, 4 June 2024)",
+      "url": "https://tameside.gov.uk/Newsroom/Articles/New-Fostering-Recruitment-Coffee-Mornings"
+    },
+    {
+      "title": "Fostering recruitment stall at the Tameside Jobs Fair (Tameside Council, 2 September 2024)",
+      "url": "https://tameside.gov.uk/Newsroom/Articles/Fostering-Recruitment-Stall-to-be-held-at-the-upcoming-Tameside-Jobs-Fair"
+    },
+    {
+      "title": "Foster for Greater Manchester (Greater Manchester Combined Authority)",
+      "url": "https://greatermanchester-ca.gov.uk/what-we-do/children-and-young-people/foster-for-greater-manchester"
+    },
+    {
+      "title": "GOV.UK: help with the cost of fostering",
+      "url": "https://www.gov.uk/support-for-foster-carers/help-with-the-cost-of-fostering"
+    },
+    {
+      "title": "Fostering Today: Tameside Council foster carer pay",
+      "url": "https://fosteringtoday.com/fostering-allowance/tameside/"
+    },
+    {
+      "title": "Fostering Today: fostering agencies in Oldham",
+      "url": "https://fosteringtoday.com/fostering-agencies/oldham/"
+    },
+    {
+      "title": "Fostering Today: fostering agencies in Stockport",
+      "url": "https://fosteringtoday.com/fostering-agencies/stockport/"
+    },
+    {
+      "title": "Fostering Today: fostering agencies in Greater Manchester",
+      "url": "https://fosteringtoday.com/fostering-agencies/greater-manchester/"
+    }
   ]
 }
