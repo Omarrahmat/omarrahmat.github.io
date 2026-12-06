@@ -1,17 +1,44 @@
 {
   "slug": "gloucester",
-  "updatedOn": "2026-11-20",
+  "updatedOn": "2026-12-06",
   "paragraphs": [
-    "Fostering for children from Gloucester is arranged by Gloucestershire County Council, whose fostering recruitment team is based in the city at Shire Hall, and by the independent agencies shown above. The council says it most needs long-term homes for children over five, carers for brothers and sisters who need to stay together (which means more than one spare room), homes for children over ten and teenagers, regular short breaks for older children, and carers for children with disabilities or additional needs.",
-    "The council's route in has five steps. A first call may be answered by Fostering South West, a government-funded regional hub that the council runs with 14 other councils from the Isles of Scilly to Bournemouth, which then passes you to the Gloucester team. A home visit, application, checks and a medical follow, with an assessment that the council says usually takes about six months, alongside six Skills to Foster training sessions. A fostering panel then makes a recommendation and the head of the fostering service decides.",
-    "Once approved, council carers have a mentor from the start, extra support from a social worker and a family support worker in the first three months, then a supervising social worker, help available 24 hours a day, local support groups, a group for carers' own children and membership of The Fostering Network. The council also runs the Mockingbird programme, in which fostering families support each other around an experienced hub carer.",
-    "Gloucestershire's published payment information did not give a dated scale that we could check, so ask the council and two or three of the agencies above to explain their fees, training and local support before you choose."
+    "Children from Gloucester who need a foster home are looked after by carers approved by Gloucestershire County Council's fostering service and by the independent agencies shown above. The council's sufficiency strategy for 2025 to 2028 put the number of children in its care at around 800 in September 2024. Fostering is the form of care it uses most, with 68% of those children living with foster carers, roughly seven in ten of them with the council's own carers and the rest with independent agencies. The strategy sets a goal of 10 more foster care places, net, each year.",
+    "The council's statement of purpose for 2025-26 describes general fostering, kinship care, Family Link Plus short breaks for disabled children and children with complex health needs, and specialist and parent and child placements. It names brothers and sisters, teenagers, unaccompanied asylum-seeking children and disabled children as groups it recruits for in particular. Enquiries come in through the South West Fostering Hub, which covers 15 councils, and every applicant completes Skills to Foster training. Approved carers have supervision at least every eight weeks, support groups, a training programme and access to advice from a child therapist. The strategy also plans to grow the Mockingbird programme from two groups of fostering families to six, one for each district.",
+    "In February 2026 the council thanked its carers at an event at Tortworth Court, near Wotton-under-Edge, attended by more than 140 foster carers from across the county.",
+    "For 2026-27 the government's national minimum weekly allowance for a foster child outside London and the South East runs from £176 for a child aged 0 to 2 up to £267 for a 16 or 17 year old, and services usually pay a fee for the carer on top. Our Gloucestershire pay page records that we have not yet found the council's current published scale, so ask the council and two or three of the services above what they pay and how they support carers. The Gloucestershire, Cheltenham and South Gloucestershire pages cover neighbouring areas."
   ],
   "sources": [
-    { "title": "Why foster with GCC? (Gloucestershire County Council)", "url": "https://www.gloucestershire.gov.uk/fostering/foster-with-us/why-foster-with-gcc" },
-    { "title": "24/7 local support (Gloucestershire County Council)", "url": "https://www.gloucestershire.gov.uk/fostering/foster-with-us/why-foster-with-gcc/247-local-support" },
-    { "title": "Regional fostering hub: Fostering South West (Gloucestershire County Council)", "url": "https://www.gloucestershire.gov.uk/fostering/foster-with-us/why-foster-with-gcc/regional-fostering-hub-fostering-south-west" },
-    { "title": "5 steps to fostering (Gloucestershire County Council)", "url": "https://www.gloucestershire.gov.uk/fostering/foster-with-us/5-steps-to-fostering" },
-    { "title": "Foster carer vacancies (Gloucestershire County Council)", "url": "https://www.gloucestershire.gov.uk/recruitment/parent-and-child-foster-carers" }
+    {
+      "title": "Sufficiency Strategy 2025 (Gloucestershire County Council)",
+      "url": "https://gloucestershire.gov.uk/media/njbhqoy4/302a-sufficiency-strategy-2025.pdf"
+    },
+    {
+      "title": "Fostering service statement of purpose 2025-26 (Gloucestershire County Council)",
+      "url": "https://www.gloucestershire.gov.uk/media/jg1lz0kq/fostering-service-sop-2025-26.pdf"
+    },
+    {
+      "title": "Foster carers celebrated at special Gloucestershire County Council thank you event (27 February 2026)",
+      "url": "https://www.gloucestershire.gov.uk/gcc-news/news-february-2026/foster-carers-celebrated-at-special-gloucestershire-county-council-thank-you-event"
+    },
+    {
+      "title": "GOV.UK: help with the cost of fostering (weekly allowances 2026 to 2027)",
+      "url": "https://www.gov.uk/support-for-foster-carers/help-with-the-cost-of-fostering"
+    },
+    {
+      "title": "Gloucestershire foster carer pay (Fostering Today)",
+      "url": "https://fosteringtoday.com/fostering-allowance/gloucestershire/"
+    },
+    {
+      "title": "Fostering Today: fostering agencies in Gloucestershire",
+      "url": "https://fosteringtoday.com/fostering-agencies/gloucestershire/"
+    },
+    {
+      "title": "Fostering Today: fostering agencies in Cheltenham",
+      "url": "https://fosteringtoday.com/fostering-agencies/cheltenham/"
+    },
+    {
+      "title": "Fostering Today: fostering agencies in South Gloucestershire",
+      "url": "https://fosteringtoday.com/fostering-agencies/south-gloucestershire/"
+    }
   ]
 }
