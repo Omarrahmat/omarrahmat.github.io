@@ -251,3 +251,6 @@ bcp-council-fostering, 2026-12-03, re-check: council foster carer job advert (po
 east-lothian-council-fostering, 2026-12-03, re-check: new fees-and-allowances page gives allowances £168.31 to £268.41 and a £315 fee but still states no year, and allowances remain below the 2026-27 Scottish Recommended Allowance
 foster-wales-caerphilly, 2026-12-04, re-check: Foster Wales Caerphilly pages give only an allowance range (£198-£248 a week by age, no bands) and a fee range (140.76 to 203.44), no year; full breakdown only in an information pack on request
 wandsworth-council-fostering, 2026-12-04, re-check (hand-off 510): why-choose-us page gives fee and allowance for 0-10 and 11-18 but no year, and its enhanced total (£718.74) does not match its own figures; scheme PDF still April 2022
+foster-wales-newport, 2026-12-06, re-check (hand-off 936): support page (modified 23 Nov 2026) still gives only ranges (child allowance £204-£255, fee £139-£183), no age bands, no year; full breakdown only in an information pack
+hounslow-council-fostering, 2026-12-06, re-check (hand-off 937): only "up to £1,130 per fortnight" and "£408 to £848 a week" (news, 11 May 2026); no scale or year found
+wandsworth-council-fostering, 2026-12-06, re-check (hand-off 935): search found no 2026-27 scale; why-choose-us page still states no year and scheme PDF is April 2022
