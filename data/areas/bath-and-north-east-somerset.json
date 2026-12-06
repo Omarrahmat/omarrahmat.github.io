@@ -1,17 +1,48 @@
 {
   "slug": "bath-and-north-east-somerset",
-  "updatedOn": "2026-11-19",
+  "updatedOn": "2026-12-06",
   "paragraphs": [
-    "Bath and North East Somerset Council runs its own fostering service for children from Bath, Keynsham and the rest of the district, and independent agencies such as the services shown above also care for children from the area. The council's current information pack says around 150 children are in foster care locally and that there are not enough approved carers offering the different kinds of care they need.",
-    "Those kinds range widely: short-term care of up to about two years, long-term homes, emergency care at night or at weekends, stays of a few days to two weeks, parent and child placements, Family Link short breaks for disabled children, and supported lodgings for young people aged 16 to 25.",
-    "To apply you need to be over 21 with a spare bedroom for a child; you do not have to own your home, and working outside the home may be possible. Homes fostering under-fives must be smoke-free. The assessment takes four to six months. Once approved, carers have a supervising social worker, a buddy for the first year, an out-of-hours phone line, support groups, a psychologist who works with foster carers and at least four training events a year. In 2025 the council set up its first Mockingbird constellation, a group of ten foster families supported by a hub home carer.",
-    "Our Bath and North East Somerset allowance page sets out the council's published scale: a weekly allowance from £198.17 for children under five to £320.29 for 16 to 18-year-olds, plus a weekly tier payment that starts at £209.96 for every new carer and rises to £287.08 with training. Parent and child placements are paid at £964.08 a week.",
-    "Talk to the council and two or three of the services above, and ask each about training, support and the children waiting nearest to you."
+    "Bath and North East Somerset Council runs its own fostering service for children from Bath, Keynsham and the rest of the district, and independent agencies such as the services shown above also care for children from the area. The council's information pack says around 150 children are in foster care locally. During Foster Care Fortnight in May 2026 it described itself as a not-for-profit provider and spoke of an urgent need for homes.",
+    "The kinds of care it recruits for range from short-term care of up to about two years and long-term homes to emergency care, short stays, parent and child placements, Family Link short breaks for disabled children and supported lodgings for young people aged 16 to 25. Its Fostering Families service, which helps parents keep children at home, had 16 approved carers and was working with 11 families in May 2026.",
+    "Applicants must be over 21, with a bedroom for each child, and homes taking under-fives must be smoke-free. The council aims to finish assessments within four to six months. Approved carers get a supervising social worker, a buddy for the first year, an out-of-hours line, support groups, a psychologist who works with carers and at least four training events a year, and the council offers a 25% council tax discount. In February 2026 cabinet was asked to put £500,000 into a scheme to extend or adapt carers' homes, for example so brothers and sisters can stay together.",
+    "Our Bath and North East Somerset pay page sets out the council's 2026-27 scale: a weekly allowance from £198.17 for children under five to £320.29 for 16 to 18 year olds, plus a weekly tier payment that starts at £209.96 for new carers and rises to £287.08, and £964.08 a week for parent and child placements. That compares with a national minimum allowance for this part of England of £176 to £267 a week, depending on age. The Bristol, North Somerset, Somerset and Wiltshire pages cover neighbouring areas."
   ],
   "sources": [
-    { "title": "Fostering Information Pack (Bath & North East Somerset Council)", "url": "https://fostering.bathnes.gov.uk/sites/default/files/2026-06/Fostering_Information_Pack.pdf" },
-    { "title": "Fostering in Bath & North East Somerset", "url": "https://fostering.bathnes.gov.uk/" },
-    { "title": "Bath and North East Somerset Council newsroom: Mockingbird and Foster Care Fortnight (May 2025)", "url": "https://newsroom.bathnes.gov.uk/node/33151" },
-    { "title": "Bath and North East Somerset foster carer allowances (Fostering Today)", "url": "https://fosteringtoday.com/fostering-allowance/bath-and-north-east-somerset/" }
+    {
+      "title": "Fostering Information Pack (Bath & North East Somerset Council)",
+      "url": "https://fostering.bathnes.gov.uk/sites/default/files/2026-06/Fostering_Information_Pack.pdf"
+    },
+    {
+      "title": "Council highlights urgent need for homes during Foster Care Fortnight (Bath & North East Somerset Council, 12 May 2026)",
+      "url": "https://newsroom.bathnes.gov.uk/node/35116"
+    },
+    {
+      "title": "Homes investment bid for B&NES foster families (Bath & North East Somerset Council, 4 February 2026)",
+      "url": "https://newsroom.bathnes.gov.uk/node/34614"
+    },
+    {
+      "title": "GOV.UK: help with the cost of fostering (weekly allowances 2026 to 2027)",
+      "url": "https://www.gov.uk/support-for-foster-carers/help-with-the-cost-of-fostering"
+    },
+    {
+      "title": "Bath and North East Somerset foster carer pay (Fostering Today)",
+      "url": "https://fosteringtoday.com/fostering-allowance/bath-and-north-east-somerset/"
+    },
+    {
+      "title": "Fostering Today: fostering agencies in Bristol",
+      "url": "https://fosteringtoday.com/fostering-agencies/bristol/"
+    },
+    {
+      "title": "Fostering Today: fostering agencies in North Somerset",
+      "url": "https://fosteringtoday.com/fostering-agencies/north-somerset/"
+    },
+    {
+      "title": "Fostering Today: fostering agencies in Somerset",
+      "url": "https://fosteringtoday.com/fostering-agencies/somerset/"
+    },
+    {
+      "title": "Fostering Today: fostering agencies in Wiltshire",
+      "url": "https://fosteringtoday.com/fostering-agencies/wiltshire/"
+    }
   ]
 }
