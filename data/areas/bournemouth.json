@@ -1,28 +1,48 @@
 {
   "slug": "bournemouth",
-  "updatedOn": "2026-11-23",
+  "updatedOn": "2026-12-07",
   "paragraphs": [
-    "Children in care in Bournemouth are looked after by BCP Council, the council for Bournemouth, Christchurch and Poole, and by the independent agencies shown above. The council's fostering service is run from the Civic Centre in Bournemouth and works across the whole BCP area, recruiting carers for children and young people from birth to 18.",
-    "BCP Council says it needs more foster carers and that it recruits only people who live locally, so that children can stay near their schools, friends and families. When the council set out its fostering drive in May 2024 it said it wanted another 30 foster families, and it asked in particular for more applications from single people, same-sex couples, disabled people and people from diverse ethnic communities. In February 2026 it backed What I Need Most, a campaign from the regional Fostering South West partnership, and said that when no local home is available a child can end up placed 20 miles or more away.",
-    "Fostering with the council can mean full-time care, shared care, supported lodgings or short breaks. Carers get tailored training, ongoing guidance, financial support and access to a support network. Since December 2024 the council has also run the Mockingbird model, in which a group of foster families is linked to an experienced hub home carer for advice, sleepovers where appropriate and shared activities, an approach designed to make placements more stable.",
-    "The council says what matters is being able to give a child a safe, stable home where they feel part of the family, whether you are married or single. Speak to BCP Fostering and to two or three of the agencies above, and compare training, support and payments before you choose. Poole has its own page on this site."
+    "Children in care in Bournemouth are looked after by BCP Council, the council for Bournemouth, Christchurch and Poole, and by independent services such as those shown above. The council's fostering service, BCP Fostering, recruits, trains and supports foster carers across all three towns, and it is part of Fostering South West, a regional partnership of councils.",
+    "The council's own figures show why local carers matter. Its sufficiency update to March 2026 counted 642 children in care, about two thirds of them living in foster homes. It also reports that recruitment of new mainstream carers to the council's own service was at its lowest level in five years, and that around 31% of children were placed more than 20 miles from BCP in March 2026, against 22% nationally. In February 2026 the council backed What I Need Most, a Fostering South West campaign, saying it has more than 300 foster carers in over 200 households and that 62% of them offer homes to children aged 11 and over.",
+    "Fostering with the council can mean full-time care, shared care, supported lodgings or short breaks. The same update notes that about 97% of the council's carers stay with it, and that its supported lodgings service was registered with Ofsted in March 2026. A carer quoted by the council in October 2025 described the assessment as taking about six months, with training and support along the way.",
+    "For 2026-27 the government's minimum weekly allowance outside London and the South East runs from £176 for a child aged 0 to 2 to £267 for a 16 or 17 year old. Our Bournemouth, Christchurch and Poole pay page records that we have not found the council's current published scale, so ask BCP Fostering and two or three of the services above what they pay. The Poole, Dorset and Hampshire pages cover neighbouring areas."
   ],
   "sources": [
     {
-      "title": "Fostering Service – BCP Council (Family Information Directory)",
-      "url": "https://fid.bcpcouncil.gov.uk/family-information-directory/directory/health-and-wellbeing/counselling-relationships/family-life/fostering-service-bcp-council"
+      "title": "BCP Fostering (BCP Council)",
+      "url": "https://www.bcpcouncil.gov.uk/about-the-council/our-websites/bcp-fostering"
     },
     {
-      "title": "BCP Council launches fostering drive to support children and young people (May 2024)",
-      "url": "https://www.bcpcouncil.gov.uk/news-hub/news-articles/bcp-council-launches-fostering-drive-to-support-children-and-young-people"
+      "title": "Children in Care and Care Experienced Young People Sufficiency Report, annual update 2025-2026, Appendix 1 (BCP Council)",
+      "url": "https://democracy.bcpcouncil.gov.uk/documents/s66850/Appendix%201%20for%20CiC%20and%20CEYP%20Sufficiency%20Report%20Annual%20Update%202025-2026.pdf"
     },
     {
-      "title": "BCP Council backs new campaign calling for more foster carers (February 2026)",
+      "title": "BCP Council backs new campaign calling for more foster carers (9 February 2026)",
       "url": "https://www.bcpcouncil.gov.uk/news-hub/news-articles/bcp-council-backs-new-campaign-calling-for-more-foster-carers"
     },
     {
-      "title": "Innovative programme of support for foster carers launched (BCP Council, December 2024)",
-      "url": "https://www.bcpcouncil.gov.uk/news-hub/news-articles/innovative-programme-of-support-for-foster-carers-launched"
+      "title": "Life-changing foster carers recognised at award ceremony (BCP Council, 17 October 2025)",
+      "url": "https://www.bcpcouncil.gov.uk/news-hub/news-articles/life-changing-foster-carers-recognised-at-award-ceremony"
+    },
+    {
+      "title": "GOV.UK: help with the cost of fostering (weekly allowances 2026 to 2027)",
+      "url": "https://www.gov.uk/support-for-foster-carers/help-with-the-cost-of-fostering"
+    },
+    {
+      "title": "Bournemouth, Christchurch and Poole foster carer pay (Fostering Today)",
+      "url": "https://fosteringtoday.com/fostering-allowance/bournemouth-christchurch-and-poole/"
+    },
+    {
+      "title": "Fostering Today: fostering agencies in Poole",
+      "url": "https://fosteringtoday.com/fostering-agencies/poole/"
+    },
+    {
+      "title": "Fostering Today: fostering agencies in Dorset",
+      "url": "https://fosteringtoday.com/fostering-agencies/dorset/"
+    },
+    {
+      "title": "Fostering Today: fostering agencies in Hampshire",
+      "url": "https://fosteringtoday.com/fostering-agencies/hampshire/"
     }
   ]
 }
