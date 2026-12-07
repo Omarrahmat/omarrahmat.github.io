@@ -1,32 +1,20 @@
 {
   "slug": "aldershot",
-  "updatedOn": "2026-11-24",
+  "updatedOn": "2026-12-07",
   "paragraphs": [
-    "Children in care in Aldershot are the responsibility of Hampshire County Council, whose own fostering service works alongside the independent agencies shown above. The council describes its service as a community of more than 450 fostering households supported by around 60 staff, and says it is rated outstanding by Ofsted. Since July 2024 it has also been part of Local Authority Fostering South East, a partnership of 20 councils funded by the Department for Education; when it launched, Hampshire said another child came into its care every 12 hours.",
-    "Local support matters for carers here. Hampshire's carers belong to the Hampshire Hive, a network of local groups offering support meetings, one-to-one help and family events, and the council's Hive page lists three separate groups for Aldershot and Farnborough. Carers also have an out-of-hours helpline, a buddy carer and free FosterTalk membership for legal, counselling and money advice.",
-    "The council has a page for armed forces families. It sets no minimum time living in Hampshire before you apply, but asks approved carers to expect to stay in the county for at least two years, because approval does not move with you and a child cannot follow a carer on a posting. People in Single Living Accommodation cannot foster, though they can apply to move to Service Families Accommodation, and visits on base can be arranged with an escorted pass.",
-    "To apply you need to be over 21, with no upper age limit, and a spare bedroom is essential. You can rent, you do not need to drive, and a criminal record is not an automatic bar. Assessment usually takes four to six months. Allowances are paid for each child by age, with skills fees on top as you train. In Aldershot, it is worth speaking to the council and two or three of the agencies above before you decide."
+    "If you are looking for a fostering agency in Aldershot, you can foster with Hampshire County Council, which is responsible for children in care in the town, or with one of the independent agencies shown above. The council's own service describes itself as a community of more than 450 fostering households supported by about 60 staff. Fostering with the council means caring for Hampshire's children with its social workers behind you; an agency recruits, assesses and supports its own carers and takes children that councils, Hampshire among them, ask it to look after.",
+    "Hampshire's market position statement for agencies, dated May 2025, shows where the pressure is. Most fostering referrals are for children aged 11 to 15, and young teenagers of 13 to 15, children who come into care as teenagers and those with complex mental health needs are the hardest to find homes for. Sibling groups, mostly pairs, made up 36% of referrals. Over half of the placements made from October 2024 to March 2025 were outside the county, and the council's stated aim is Hampshire homes for Hampshire children.",
+    "Aldershot's army community gets its own advice. The council says there is no minimum time living in Hampshire before you apply, but approved carers should expect to stay in the county for at least two years, because approval does not travel with you and a child usually cannot follow a carer on a posting. Fostering is not possible from Single Living Accommodation, though you can apply to move to Service Families Accommodation, and an escorted pass can be arranged for visits on base.",
+    "Support is close by. The council's Hampshire Hive groups bring nearby fostering families together with a support worker for meetings, one-to-one help and family events, and it lists three separate Hives for Aldershot and Farnborough. Carers also have a buddy, an out-of-hours helpline and free FosterTalk membership. Ofsted rated Hampshire's children's services outstanding again after its June 2024 inspection, finding that children in care receive consistently good and nurturing care.",
+    "You need to be 21 or over, with no upper age limit, and a spare bedroom is essential. You can rent if your landlord agrees, you do not have to drive, and a criminal record is not automatically a bar. Assessment usually takes four to six months. The council pays a weekly allowance by the child's age with skills fees on top, and agencies set their own rates, so ask each service for its figures in writing. The Hampshire, Surrey and Berkshire pages list more services nearby."
   ],
   "sources": [
-    {
-      "title": "About Hampshire County Council Fostering Service",
-      "url": "https://www.hants.gov.uk/socialcareandhealth/fostering/consideringfostering/aboutus"
-    },
-    {
-      "title": "Hampshire Hive (Hampshire County Council)",
-      "url": "https://www.hants.gov.uk/hampshirehive"
-    },
-    {
-      "title": "Fostering in the Armed Forces (Hampshire County Council)",
-      "url": "https://www.hants.gov.uk/socialcareandhealth/fostering/typesoffostering/armedforces"
-    },
-    {
-      "title": "Frequently asked questions (Hampshire County Council Fostering Service)",
-      "url": "https://www.hants.gov.uk/socialcareandhealth/fostering/consideringfostering/faqs"
-    },
-    {
-      "title": "Hampshire joins forces with councils across the South East to find more foster carers (11 July 2024)",
-      "url": "https://www.hants.gov.uk/socialcareandhealth/fostering/storiesandevents/news/find-more-foster-carers-110724"
-    }
+    { "title": "About Hampshire County Council Fostering Service", "url": "https://www.hants.gov.uk/socialcareandhealth/fostering/consideringfostering/aboutus" },
+    { "title": "Market position statement: independent fostering agencies, May 2025 (Hampshire County Council)", "url": "https://documents.hants.gov.uk/childrens-services/market-position-statement-ifa.docx" },
+    { "title": "Fostering in the Armed Forces (Hampshire County Council)", "url": "https://www.hants.gov.uk/socialcareandhealth/fostering/typesoffostering/armedforces" },
+    { "title": "Hampshire Hive (Hampshire County Council)", "url": "https://www.hants.gov.uk/socialcareandhealth/fostering/trainingandsupport/hampshirehive" },
+    { "title": "Frequently asked questions (Hampshire County Council Fostering Service)", "url": "https://www.hants.gov.uk/socialcareandhealth/fostering/consideringfostering/faqs" },
+    { "title": "Outstanding rating continues for Hampshire County Council's Children's Services (23 July 2024)", "url": "https://www.hants.gov.uk/socialcareandhealth/fostering/storiesandevents/news/outstanding-rating-continues-230724" },
+    { "title": "Hampshire foster carer allowance (Fostering Today)", "url": "https://fosteringtoday.com/fostering-allowance/hampshire/" }
   ]
 }
