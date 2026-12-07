@@ -153,5 +153,50 @@
         "date": "2025-04-01"
       }
     ]
+  },
+  {
+    "slug": "scottish-budget-2027-28-keeping-the-promise-care-experienced-children-december-2026",
+    "title": "Scottish Budget 2027-28 sets out funding for Keeping the Promise and care-experienced young people",
+    "standfirst": "The Scottish Government's draft budget for 2027-28, published on 3 December 2026, puts £32.9 million against Keeping the Promise and names support for care-experienced young people and those leaving care.",
+    "publishedOn": "2026-12-07",
+    "eventDate": "2026-12-03",
+    "topics": [
+      "policy",
+      "scotland"
+    ],
+    "body": [
+      "The Scottish Government published its Scottish Budget 2027 to 2028 on 3 December 2026. Under its child poverty chapter, the document says Keeping the Promise means building a Scotland where every child, including children in care, grows up loved, safe and respected, and that ministers will fund reforms aimed at better outcomes for care-experienced children and young people.",
+      "Three items are listed under that heading. There is £10.5 million towards expanding the Bairns' Hoose model, which is part of multi-year funding announced earlier. There is £3.1 million for the school-based mentoring programme run by the charity MCR Pathways, which the budget says will let it keep supporting more than 5,000 care-experienced young people and others facing disadvantage. And there is funding to extend support for young people leaving children's care services, although the document does not put an amount on that line.",
+      "The education and children's portfolio tables give the dedicated Keeping the Promise budget line as £32.9 million in 2027-28, against £33.0 million in 2026-27 and £37.2 million in 2025-26. The same portfolio repeats the government's commitment to keep the Promise by 2030, and says the budget supports reform of the children's hearings system and continued support for secure care. Elsewhere, the budget lists £53.8 million for children's social care workforce development in 2027-28, up from £44.0 million in 2026-27, and £52.3 million for whole family support system change, which merges the Whole Family Wellbeing Fund with the Fairer Futures Partnership.",
+      "For foster carers in Scotland, the figure most watched each year is the Scottish Recommended Allowance, the minimum weekly allowance for children in foster and kinship care. The Promise section of the budget does not give a figure for it. The current rates were announced separately on 25 March 2026: from April 2026 the allowance rose by 3.8 per cent to £177.68 a week for children aged 0 to 4, £206.71 for 5 to 15-year-olds and £283.35 for 16 and 17-year-olds. The government said then that, following a review, it had agreed to uprate the allowance every year in line with inflation.",
+      "For people thinking about fostering in Scotland, the budget is a reminder that support for children in care runs well beyond the weekly allowance: mentoring, help for young people moving on from care, and investment in the social care workforce all shape the experience of the children foster carers look after. Councils and fostering services set their own fees and any payments above the recommended minimum, so anyone considering fostering should ask the service directly what it pays.",
+      "The budget is a draft and now goes before the Scottish Parliament, where it can be amended before it is passed. We will report the 2027-28 Scottish Recommended Allowance rates when the government announces them."
+    ],
+    "sources": [
+      {
+        "title": "Scottish Budget 2027 to 2028",
+        "url": "https://www.gov.scot/publications/scottish-budget-2027-to-2028/",
+        "publisher": "Scottish Government",
+        "date": "2026-12-03"
+      },
+      {
+        "title": "Scottish Budget 2027 to 2028: Chapter 7, Education, Culture and Gaelic",
+        "url": "https://www.gov.scot/publications/scottish-budget-2027-to-2028/pages/7/",
+        "publisher": "Scottish Government",
+        "date": "2026-12-03"
+      },
+      {
+        "title": "Scottish Budget 2027 to 2028: Chapter 5, Deputy First Minister, Finance and Local Government",
+        "url": "https://www.gov.scot/publications/scottish-budget-2027-to-2028/pages/5/",
+        "publisher": "Scottish Government",
+        "date": "2026-12-03"
+      },
+      {
+        "title": "Foster and kinship carers payment rise",
+        "url": "https://www.gov.scot/news/foster-and-kinship-carers-payment-rise/",
+        "publisher": "Scottish Government",
+        "date": "2026-03-25"
+      }
+    ]
   }
 ]
