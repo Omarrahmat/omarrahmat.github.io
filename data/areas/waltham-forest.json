@@ -1,15 +1,52 @@
 {
   "slug": "waltham-forest",
-  "updatedOn": "2026-11-22",
+  "updatedOn": "2026-12-07",
   "paragraphs": [
-    "Waltham Forest Council is looking for foster carers living in and around the borough to give a family home to children who cannot live with their own families, whether for a short emergency stay or for much longer. Its own fostering service is shown above with the independent agencies that list Waltham Forest as an area they cover.",
-    "First enquiries go through Local Community Fostering, a hub the council shares with Barking and Dagenham, Havering, Newham, Redbridge and Tower Hamlets. The hub has an initial chat with you and does the first screening, then passes your application to the council, whose fostering team carries out a two-stage assessment: background checks first, then a fuller look at your suitability, before the fostering and adoption panel.",
-    "The council describes fostering as a paid professional role with training and support, working alongside social workers and teachers. It welcomes people of any age, ethnicity, religion, sexuality, marital status or employment status, and it is open to experienced carers who want to move across from an independent agency. You will need a spare bedroom, although a baby can share your room until the age of two if there is space for a cot. The council's fostering privacy notice also says its foster carers receive a council tax exemption each year.",
-    "If you live in Waltham Forest, talk to the council and to two or three of the agencies above, and ask each what it pays, what training it gives and how it supports carers before you decide."
+    "In Waltham Forest, children who cannot live at home are cared for by the council's own fostering service and by independent services such as those shown above. The council is part of Local Community Fostering, a partnership with Barking and Dagenham, Havering, Newham, Redbridge and Tower Hamlets that acts as a shared front door: it handles first enquiries and early screening, then passes your application to the borough you choose to foster for.",
+    "The council's fostering statement of purpose, last revised in 2019, describes the range of care it arranges: short-term and emergency homes, long-term care through to adulthood, parent and child placements, remand placements, care for children with complex health needs, and specialist placements, as well as family and friends care and fostering to adopt. Applicants take a Skills to Foster preparation course before panel, and the statement puts a typical assessment at six to eight months from the formal application.",
+    "The same document sets out the support offered at that time: supervision visits every four to six weeks, monthly daytime and evening support groups, a skills payment on top of the fostering allowance, a training programme that includes Fostering Changes, a fast-track route to child mental health support, the local foster carers' association, and telephone advice around the clock through an out-of-hours fostering line and then the emergency duty team. Ask the council what has changed since.",
+    "For 2026-27 the government's minimum weekly allowance in London runs from £205 for a child aged 0 to 2 to £309 for a 16 or 17 year old. Our Waltham Forest pay page records that we have not found the council's current published scale, so ask the council and two or three of the services above for theirs. The Redbridge, Hackney, Enfield, Newham and East London pages cover neighbouring areas."
   ],
   "sources": [
-    { "title": "Fostering in Waltham Forest (London Borough of Waltham Forest)", "url": "https://www.walthamforest.gov.uk/families-young-people-and-children/fostering-and-adoption/fostering-waltham-forest" },
-    { "title": "Local Community Fostering privacy notice (Waltham Forest Council)", "url": "https://www.walthamforest.gov.uk/node/5510" },
-    { "title": "Adoption and fostering service privacy notice (Waltham Forest Council)", "url": "https://www.walthamforest.gov.uk/council-and-elections/your-data-and-privacy/our-privacy-notices/adoption-and-fostering-service-privacy-notice" }
+    {
+      "title": "Fostering and adoption (London Borough of Waltham Forest)",
+      "url": "https://www.walthamforest.gov.uk/families-young-people-and-children/fostering-and-adoption"
+    },
+    {
+      "title": "Local Community Fostering privacy notice (London Borough of Waltham Forest)",
+      "url": "https://www.walthamforest.gov.uk/council-and-elections/your-data-and-privacy/our-privacy-notices/local-community-fostering-privacy-notice"
+    },
+    {
+      "title": "Fostering Service Statement of Purpose (Waltham Forest, revised August 2019)",
+      "url": "https://walthamforestchildcare.proceduresonline.com/files/sop_fostering.pdf"
+    },
+    {
+      "title": "GOV.UK: help with the cost of fostering (weekly allowances 2026 to 2027)",
+      "url": "https://www.gov.uk/support-for-foster-carers/help-with-the-cost-of-fostering"
+    },
+    {
+      "title": "Waltham Forest foster carer pay (Fostering Today)",
+      "url": "https://fosteringtoday.com/fostering-allowance/waltham-forest/"
+    },
+    {
+      "title": "Fostering Today: fostering agencies in Redbridge",
+      "url": "https://fosteringtoday.com/fostering-agencies/redbridge/"
+    },
+    {
+      "title": "Fostering Today: fostering agencies in Hackney",
+      "url": "https://fosteringtoday.com/fostering-agencies/hackney/"
+    },
+    {
+      "title": "Fostering Today: fostering agencies in Enfield",
+      "url": "https://fosteringtoday.com/fostering-agencies/enfield/"
+    },
+    {
+      "title": "Fostering Today: fostering agencies in Newham",
+      "url": "https://fosteringtoday.com/fostering-agencies/newham/"
+    },
+    {
+      "title": "Fostering Today: fostering agencies in East London",
+      "url": "https://fosteringtoday.com/fostering-agencies/east-london/"
+    }
   ]
 }
