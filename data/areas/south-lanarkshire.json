@@ -1,16 +1,52 @@
 {
   "slug": "south-lanarkshire",
-  "updatedOn": "2026-11-23",
+  "updatedOn": "2026-12-08",
   "paragraphs": [
-    "Children in care in South Lanarkshire are looked after by South Lanarkshire Council's own fostering service, based at the council offices in Hamilton, and by the independent agencies shown above. Its Family Connections team works with carers. During Foster Care Fortnight in May 2025 the council asked for more carers living in South Lanarkshire, and said it particularly needed people who could look after older children and brothers and sisters, so that families do not have to be split up.",
-    "The council describes two main kinds of fostering. Interim carers look after a child for days, weeks or months while plans are made for them to go home or move to a permanent family. Permanent carers give a long-term home to a child who cannot return to their birth family; the council says most of these children are over eight and some have brothers or sisters.",
-    "To apply you need to be over 21. You can live on your own, with a partner or with your family; couples need to have lived together for at least two years. You need a spare bedroom so that a child has a room of their own, and to be well enough to manage day-to-day care. The council says it welcomes carers from all backgrounds and will talk through things like pets and smoking with you.",
-    "Assessment includes home visits, checks and references, and the council aims to complete it within six months before your application goes to its fostering panel. Approved carers get a supervising social worker, regular training and support at any hour, along with a weekly allowance that depends on the child's age, a fee, and help with equipment and travel costs. The council runs information sessions with experienced foster carers in towns across the area; in June 2025 these included Larkhall, Stonehouse, Carluke, New Lanark and Calderglen.",
-    "Before you decide, speak to the council and to two or three of the agencies above, and ask each what training, support and payments they offer for the children you could care for."
+    "Children in care in South Lanarkshire are looked after by the council's own fostering service, based at its headquarters in Hamilton, and by independent agencies such as the services shown above. In April 2026 the council advertised for foster carers to look after South Lanarkshire children of all ages, living in South Lanarkshire or the surrounding areas, and for community short break carers who can offer at least one weekend a month. When it thanked long-serving carers in May 2025, with nearly 200 years of fostering between them, it said it especially wanted people who could care for older children and for brothers and sisters, so that siblings can keep living together.",
+    "Applicants need to be over 21. Single people and couples are welcome, no formal qualifications are needed, and couples do not have to be married but must have lived together for at least two years. A child needs a bedroom of their own, although brothers and sisters sharing is considered case by case. The council will not place children under five, children whose disability limits their mobility, or children with breathing conditions such as asthma with carers who smoke. Both partners attend preparation groups and take part in the assessment, which includes criminal record and reference checks.",
+    "Council foster carers are self-employed and receive a fee and an allowance for each child, paid every two weeks in advance. The allowance must be at least the Scottish Recommended Allowance, which rose by 3.8% for 2026-27 to £177.68 a week for a child aged 0 to 4, £206.71 for ages 5 to 15 and £283.35 for 16 and over. Our South Lanarkshire pay page records that we have not found the council's current published scale, so ask what it pays; agencies set their own allowance and fee.",
+    "Compare the council with two or three of the services above. The North Lanarkshire, Glasgow, East Ayrshire and Dumfries and Galloway pages cover neighbouring areas."
   ],
   "sources": [
-    { "title": "Fostering (South Lanarkshire Council)", "url": "https://www.southlanarkshire.gov.uk/info/200222/fostering_and_adoption/462/fostering" },
-    { "title": "Fostering relationships can transform children's lives (South Lanarkshire Council, 12 May 2025)", "url": "https://www.southlanarkshire.gov.uk/view/news/article/2561/fostering_relationships_can_transform_childrens_lives" },
-    { "title": "Learn more about becoming a foster carer (South Lanarkshire Council, 2 June 2025)", "url": "https://www.southlanarkshire.gov.uk/view/news/article/2578/learn_more_about_becoming_a_foster_carer" }
+    {
+      "title": "Fostering: who can foster (South Lanarkshire Council)",
+      "url": "https://www.southlanarkshire.gov.uk/info/200222/fostering_and_adoption/462/fostering/2"
+    },
+    {
+      "title": "Foster carer, ref 469180 (South Lanarkshire Council on myjobscotland, 28 April 2026)",
+      "url": "https://myjobscotland.gov.uk/councils/south-lanarkshire/jobs/foster-carer-469180"
+    },
+    {
+      "title": "Decades upon decades of foster care are lauded (South Lanarkshire Council, 23 May 2025)",
+      "url": "https://www.southlanarkshire.gov.uk/view/news/article/2570/decades_upon_decades_of_foster_care_are_lauded"
+    },
+    {
+      "title": "Foster and kinship carers payment rise (Scottish Government, 25 March 2026)",
+      "url": "https://www.gov.scot/news/foster-and-kinship-carers-payment-rise/"
+    },
+    {
+      "title": "Scottish Recommended Allowance: information for carers and professionals (gov.scot, updated 2 November 2026)",
+      "url": "https://www.gov.scot/publications/scottish-recommended-allowance-for-foster-and-kinship-carers-information-for-carers-and-professionals/"
+    },
+    {
+      "title": "South Lanarkshire foster carer pay (Fostering Today)",
+      "url": "https://fosteringtoday.com/fostering-allowance/south-lanarkshire/"
+    },
+    {
+      "title": "Fostering Today: fostering agencies in North Lanarkshire",
+      "url": "https://fosteringtoday.com/fostering-agencies/north-lanarkshire/"
+    },
+    {
+      "title": "Fostering Today: fostering agencies in Glasgow",
+      "url": "https://fosteringtoday.com/fostering-agencies/glasgow/"
+    },
+    {
+      "title": "Fostering Today: fostering agencies in East Ayrshire",
+      "url": "https://fosteringtoday.com/fostering-agencies/east-ayrshire/"
+    },
+    {
+      "title": "Fostering Today: fostering agencies in Dumfries and Galloway",
+      "url": "https://fosteringtoday.com/fostering-agencies/dumfries-and-galloway/"
+    }
   ]
 }

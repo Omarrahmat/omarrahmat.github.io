@@ -1,16 +1,56 @@
 {
   "slug": "westmorland-and-furness",
-  "updatedOn": "2026-11-23",
+  "updatedOn": "2026-12-08",
   "paragraphs": [
-    "Westmorland and Furness Council runs its fostering service jointly with Cumberland Council as Cumbria Fostering, so children in care here are looked after by that shared service and by independent agencies, including those shown above. In January 2026 the council said more than 700 children in Cumbria were in care.",
-    "That month Cumbria Fostering launched a campaign to tackle the myths that put people off. The council says there is no upper age limit as long as you are fit and healthy enough, that you can foster while working full or part time, that LGBTQ+ people are welcome, and that a disability or long-term health condition does not rule you out on its own; each application is looked at individually. You need a spare room and a way of life with space for a child.",
-    "The council lists what its carers receive: fees based on experience, availability and the number of children you look after, an allowance for each child's everyday costs, retainer payments for up to eight weeks a year without a child, help with set-up costs such as beds and uniforms, and mileage for approved journeys. Support includes your own social worker, a 24-hour support line, peer mentoring and support groups, therapeutic support, membership of The Fostering Network and a Mockingbird group. Training starts with the Skills to Foster course and continues online and in person at venues around Cumbria.",
-    "First enquiries can go through Foster With Us, a recruitment hub the council launched in July 2024 with Cumberland, Lancashire, Blackpool and Blackburn with Darwen councils. Cumbria Fostering holds information events through the year; its January 2026 campaign included sessions at Kendal Library and Barrow Library and one online.",
-    "Talk to the council and to two or three of the agencies above, and ask each how much travel is involved in your part of the area and what local support you would have."
+    "Westmorland and Furness Council runs its fostering service together with Cumberland Council as Cumbria Fostering, so children in care here are looked after by that shared service and by independent agencies such as the services shown above. In May 2026 Cumbria Fostering said the county had around 730 children in care and around 275 carers, and that homes were most needed for brothers and sisters, older children and children with more complex needs.",
+    "The council lists what its carers receive: fees that reflect experience, availability and how many children you look after; an allowance for each child's everyday costs; retainer payments for up to eight weeks a year without a child; help with set-up costs such as beds, uniforms and baby equipment; and mileage. Support includes your own social worker, a 24-hour support line, support groups, therapeutic and specialist support, membership of The Fostering Network and a Mockingbird group. The area's first Mockingbird group was launched in Barrow in October 2024, with an experienced hub carer supporting six to ten nearby fostering families. Training begins with Skills to Foster and continues online and in person around Cumbria.",
+    "The January 2026 campaign told people not to rule themselves out: there is no upper age limit, you can foster and work, LGBTQ+ people are welcome, and a disability or long-term condition is looked at case by case. Events in 2026 have included drop-ins at Kendal and Barrow libraries and Furness Pride in Barrow Park.",
+    "In England the national minimum allowance for 2026-27, outside London and the South East, runs from £176 a week for a child aged 0 to 2 to £267 for a 16 or 17-year-old. Our Westmorland and Furness pay page records that we have not found the council's current published scale, so ask Cumbria Fostering and two or three of the services above what they pay. The Cumberland, Cumbria, Lancashire, North Yorkshire and County Durham pages cover neighbouring areas."
   ],
   "sources": [
-    { "title": "Become a foster carer (Westmorland and Furness Council)", "url": "https://www.westmorlandandfurness.gov.uk/health-and-social-care/children-and-families/become-foster-carer" },
-    { "title": "Don't rule yourself out: Cumbria Fostering launches 2026 campaign to debunk myths (Westmorland and Furness Council, 19 January 2026)", "url": "https://www.westmorlandandfurness.gov.uk/news/2026/dont-rule-yourself-out-cumbria-fostering-launches-2026-campaign-debunk-myths" },
-    { "title": "New hub launches to recruit foster carers (Westmorland and Furness Council, 15 July 2024)", "url": "https://www.westmorlandandfurness.gov.uk/news/2024/new-hub-launches-recruit-foster-carers" }
+    {
+      "title": "Become a foster carer (Westmorland and Furness Council)",
+      "url": "https://www.westmorlandandfurness.gov.uk/health-and-social-care/children-and-families/become-foster-carer"
+    },
+    {
+      "title": "Cumbria Fostering calls for more carers during Foster Care Fortnight (Cumberland Council, 11 May 2026)",
+      "url": "https://www.cumberland.gov.uk/news/2026/cumbria-fostering-calls-more-carers-during-foster-care-fortnight"
+    },
+    {
+      "title": "Don't rule yourself out: Cumbria Fostering launches 2026 campaign to debunk myths (Westmorland and Furness Council, 19 January 2026)",
+      "url": "https://www.westmorlandandfurness.gov.uk/news/2026/dont-rule-yourself-out-cumbria-fostering-launches-2026-campaign-debunk-myths"
+    },
+    {
+      "title": "Cumbria Fostering launches innovative Mockingbird programme (Westmorland and Furness Council, 21 October 2024)",
+      "url": "https://www.westmorlandandfurness.gov.uk/news/2024/cumbria-fostering-launches-innovative-mockingbird-programme"
+    },
+    {
+      "title": "GOV.UK: help with the cost of fostering (weekly allowances 2026 to 2027)",
+      "url": "https://www.gov.uk/support-for-foster-carers/help-with-the-cost-of-fostering"
+    },
+    {
+      "title": "Westmorland and Furness foster carer pay (Fostering Today)",
+      "url": "https://fosteringtoday.com/fostering-allowance/westmorland-and-furness/"
+    },
+    {
+      "title": "Fostering Today: fostering agencies in Cumberland",
+      "url": "https://fosteringtoday.com/fostering-agencies/cumberland/"
+    },
+    {
+      "title": "Fostering Today: fostering agencies in Cumbria",
+      "url": "https://fosteringtoday.com/fostering-agencies/cumbria/"
+    },
+    {
+      "title": "Fostering Today: fostering agencies in Lancashire",
+      "url": "https://fosteringtoday.com/fostering-agencies/lancashire/"
+    },
+    {
+      "title": "Fostering Today: fostering agencies in North Yorkshire",
+      "url": "https://fosteringtoday.com/fostering-agencies/north-yorkshire/"
+    },
+    {
+      "title": "Fostering Today: fostering agencies in County Durham",
+      "url": "https://fosteringtoday.com/fostering-agencies/county-durham/"
+    }
   ]
 }

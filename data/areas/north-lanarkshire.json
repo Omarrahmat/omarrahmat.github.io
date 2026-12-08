@@ -1,11 +1,11 @@
 {
   "slug": "north-lanarkshire",
-  "updatedOn": "2026-11-23",
+  "updatedOn": "2026-12-08",
   "paragraphs": [
-    "Children in care in North Lanarkshire are looked after by North Lanarkshire Council's own fostering service and by the independent agencies shown above. The council's fostering, adoption, supported care and kinship teams are based at the Children's Carers' Centre on Mitchell Street in Airdrie, which has training and meeting rooms, a crèche and a drop-in service for carers. The council says foster carers can use the centre for support and for its training programme.",
-    "North Lanarkshire has used Foster Care Fortnight to ask more local people to come forward, and its information events have been held at the Airdrie centre, where the team answers questions about how to become a carer. Enquiries go to the council's fostering and adoption team, by freephone or by email, and the council also points people to the Fostering and Adoption website for more detail.",
-    "As in the rest of Scotland, every council must pay foster carers at least the Scottish Recommended Allowance, which covers the cost of looking after the child. The Scottish Government raised it for 2026-27, backdated to 1 April 2026, to £177.68 a week for children aged 0 to 4, £206.71 for ages 5 to 15, and £283.35 for young people aged 16 and over. Any fee paid on top for the carer's time and skills is set by each fostering service, so it differs between the council and agencies. Applying to foster does not normally cost anything.",
-    "North Lanarkshire pays kinship carers the same weekly amounts, which reflects the national parity between fostering and kinship allowances. Before you decide, speak to the council and to two or three of the services above, and ask each what fee, training and out-of-hours support they offer. Neighbouring South Lanarkshire has its own page on this site."
+    "Children in care in North Lanarkshire are looked after by North Lanarkshire Council's own fostering service and by independent agencies such as the services shown above. The council's specialist team for fostering, adoption, supported care and kinship care works from the Children's Carers' Centre at 7 Mitchell Street in Airdrie. The centre has meeting and training rooms, a crèche and a drop-in service, and foster, adoptive, kinship and supported carers can all go there for support and training.",
+    "The council has backed Foster Care Fortnight with an urgent appeal for more local carers, pointing to a national shortage of people coming forward and saying that children should be able to stay in communities they know. Enquiries go to the fostering and adoption team on freephone 0800 073 1566 or by email to fosterandadopt@northlan.gov.uk. Once you have read the council's information and are ready to go further, its online form asks for details of everyone living in your home and arranges a home visit from a social worker.",
+    "Every council in Scotland must pay at least the Scottish Recommended Allowance for each child, to cover everyday costs such as food, clothes, travel, birthdays and holidays. The Scottish Government raised it by 3.8% for 2026-27, backdated where needed to 1 April 2026: £177.68 a week for a child aged 0 to 4, £206.71 for ages 5 to 15 and £283.35 for 16 and over. A fee for the carer's time and skills comes on top and is set by each fostering service, and an independent agency pays its own allowance and fee. Our North Lanarkshire pay page records that we have not found the council's current published scale, so ask the team what it pays.",
+    "Speak to the council and to two or three of the services above, and ask about training, out-of-hours support and how far children would travel to school. The Glasgow, South Lanarkshire, Falkirk and West Lothian pages cover neighbouring areas."
   ],
   "sources": [
     {
@@ -13,24 +13,40 @@
       "url": "https://www.northlanarkshire.gov.uk/social-care-and-health/children-and-families/fostering-adoption-and-looked-after-children/childrens-carers-centre"
     },
     {
-      "title": "Supporting Foster Care Fortnight (North Lanarkshire Council)",
-      "url": "https://northlanarkshire.gov.uk/news/supporting-foster-care-fortnight"
+      "title": "Supporting Foster Care Fortnight (North Lanarkshire Council, 17 May 2024)",
+      "url": "https://www.northlanarkshire.gov.uk/news/supporting-foster-care-fortnight"
     },
     {
-      "title": "Ever wanted to be a foster carer? (North Lanarkshire Council)",
-      "url": "https://www.northlanarkshire.gov.uk/news/ever-wanted-be-foster-carer"
+      "title": "Fostering and adoption recruitment form (North Lanarkshire Council)",
+      "url": "https://www.northlanarkshire.gov.uk/form/fostering-and-adoption"
     },
     {
-      "title": "Kinship care (North Lanarkshire Council)",
-      "url": "https://www.northlanarkshire.gov.uk/social-care-and-health/children-and-families/fostering-adoption-and-looked-after-children/kinship-care"
+      "title": "Foster and kinship carers payment rise (Scottish Government, 25 March 2026)",
+      "url": "https://www.gov.scot/news/foster-and-kinship-carers-payment-rise/"
     },
     {
-      "title": "Scottish Recommended Allowance: information for carers and professionals (gov.scot)",
-      "url": "https://gov.scot/publications/scottish-recommended-allowance-for-foster-and-kinship-carers-information-for-carers-and-professionals"
+      "title": "Scottish Recommended Allowance: information for carers and professionals (gov.scot, updated 2 November 2026)",
+      "url": "https://www.gov.scot/publications/scottish-recommended-allowance-for-foster-and-kinship-carers-information-for-carers-and-professionals/"
     },
     {
-      "title": "Financial support for foster carers (mygov.scot)",
-      "url": "https://www.mygov.scot/foster-care/financial-support"
+      "title": "North Lanarkshire foster carer pay (Fostering Today)",
+      "url": "https://fosteringtoday.com/fostering-allowance/north-lanarkshire/"
+    },
+    {
+      "title": "Fostering Today: fostering agencies in Glasgow",
+      "url": "https://fosteringtoday.com/fostering-agencies/glasgow/"
+    },
+    {
+      "title": "Fostering Today: fostering agencies in South Lanarkshire",
+      "url": "https://fosteringtoday.com/fostering-agencies/south-lanarkshire/"
+    },
+    {
+      "title": "Fostering Today: fostering agencies in Falkirk",
+      "url": "https://fosteringtoday.com/fostering-agencies/falkirk/"
+    },
+    {
+      "title": "Fostering Today: fostering agencies in West Lothian",
+      "url": "https://fosteringtoday.com/fostering-agencies/west-lothian/"
     }
   ]
 }
