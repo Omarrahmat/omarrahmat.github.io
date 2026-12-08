@@ -1,0 +1,26 @@
+[
+  {
+    "id": "foster-care-group-wales",
+    "areasServed": ["Ceredigion", "Torfaen"],
+    "sources": [
+      {"url": "https://www.fcgw.co.uk/wp-content/uploads/2026/04/SOP-April-2026.pdf", "retrievedOn": "2026-12-08", "supports": ["areasServed"]}
+    ],
+    "notes": "Statement of Purpose, April 2026, section 1: provides fostering services for looked-after children across South/West Wales, listing Caerphilly, Vale of Glamorgan, Torfaen, Monmouthshire, Blaenau Gwent and Ceredigion among others. Added Ceredigion and Torfaen this run."
+  },
+  {
+    "id": "pathway-care-calon-cymru",
+    "areasServed": ["Pembrokeshire", "Ceredigion"],
+    "sources": [
+      {"url": "https://www.caloncymrufostering.co.uk/office-locations", "retrievedOn": "2026-12-08", "supports": ["areasServed"]}
+    ],
+    "notes": "Own Office locations page, 'Primary areas covered' list names Ceredigion, Caerphilly, Monmouthshire, Vale of Glamorgan, Torfaen, Pembrokeshire, Blaenau Gwent among others. Added Pembrokeshire and Ceredigion this run."
+  },
+  {
+    "id": "tlc-wales",
+    "areasServed": ["Pembrokeshire", "Ceredigion"],
+    "sources": [
+      {"url": "https://tlcwales.org.uk/about-tlc/locations/", "retrievedOn": "2026-12-08", "supports": ["areasServed"]}
+    ],
+    "notes": "Own Fostering Locations page: 'The placing authorities that we work with include' Torfaen, Caerphilly, Monmouthshire, Blaenau-Gwent, Ceredigion, Pembrokeshire among others. Added Pembrokeshire and Ceredigion this run."
+  }
+]
