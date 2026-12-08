@@ -1,17 +1,41 @@
 {
   "slug": "leicester",
-  "updatedOn": "2026-11-25",
+  "updatedOn": "2026-12-08",
   "paragraphs": [
-    "Leicester City Council looks after more than 600 children, and it recruits its own foster carers for them as well as working with independent agencies such as those shown above, which list Leicester among the places they cover. Fostering for the city council means caring for Leicester's own children with the team that plans for them; an agency recruits, trains and supports its own carers and offers homes to councils that need them.",
-    "The need is local and pressing. During Foster Care Fortnight in May 2026 the council said it urgently needs more foster carers, because when there are not enough carers nearby children can end up living outside the city, away from the people and places they know. The Fostering Network, speaking alongside the council, said many carers are leaving while the number of children coming into care is rising. In October 2025 Leicester was one of more than 90 councils behind The Run, a short film about fostering that follows an 11-year-old boy.",
-    "You can apply if you live in Leicester, Leicestershire, Rutland or a neighbouring county. The council says applicants are usually over 25, with no upper age limit, and single people and couples are both welcome. You need a secure home with a spare room but do not need to own it, and a disability or minor health problem will not rule you out. Smoking matters: a household with a smoker cannot foster a child under five or most disabled children, and ex-smokers need to have stopped for at least 12 months. Everyone in the household is checked.",
-    "Our Leicester allowance page sets out what the city pays: a weekly amount for each child from £182 for under-fives to £267 for young people of 16 and over, plus a weekly accreditation payment per child of £50 for newly approved carers, £90 once established after a year, £250 for enhanced fostering and £440 for specialist fostering. Carers also get an extra week's allowance for a birthday and for a festival, and two extra weeks a year for holidays. The council's page does not say which year the rates are for, so check them with the team.",
-    "The council's fostering team is on 0116 454 4500 and runs informal information events. Leicestershire County Council has a separate service for the rest of the county, so see the Leicestershire page too, and the Rutland, Coventry and Northamptonshire pages if you live nearby. Talk to the council and two or three of the services above before you decide."
+    "Leicester City Council looks after more than 600 children, and it recruits its own foster carers for them as well as working with independent agencies such as those shown above, which list Leicester among the places they cover. Fostering for the city council means caring for Leicester's own children with the team that plans for them; an agency recruits, trains and supports its own carers and offers homes to councils that need them. When Ofsted inspected the council's children's services in September 2024, it singled out the fostering service as having areas of significant strength and carers receiving very good support, and found most children in care living locally.",
+    "The need is pressing. During Foster Care Fortnight in May 2026 the council said it urgently needs more foster carers, and The Fostering Network said many carers are leaving while more children are coming into care. The council's placement sufficiency report to councillors in April 2025 described more older teenagers coming into care with complex needs, an ageing group of existing carers, and the need to recruit new carers beyond previous levels, so that children can stay close to home. It is building an enhanced foster carer programme for children with more complex needs.",
+    "You can apply if you live in Leicester, Leicestershire, Rutland or a bordering county. Applicants are usually over 25, with no upper age limit, and single people are welcome. You need a secure home with a spare room but do not have to own it, and a disability or minor health problem will not rule you out. A household with a smoker cannot foster a child under five or most disabled children, and ex-smokers need to have stopped for at least 12 months. After a registration form and home visits, the assessment takes around three to four months of weekly visits, including the three-day Skills to Foster course, before an independent panel.",
+    "Our Leicester allowance page sets out what the city pays: a weekly amount for each child from £182 for under-fives to £267 for young people of 16 and over, plus a weekly accreditation payment per child of £50 for newly approved carers, £90 once established after a year, £250 for enhanced fostering and £440 for specialist fostering. The council's page does not say which year the rates are for, so check them with the team on 0116 454 4500, who also run drop-in sessions with no booking needed.",
+    "Leicestershire County Council runs a separate service for the rest of the county, so see the Leicestershire page too, and the Rutland, Coventry and Northamptonshire pages if you live nearby. Talk to the council and two or three of the services above before you decide."
   ],
   "sources": [
-    { "title": "Urgent need for foster carers in Leicester (Leicester City Council news, 13 May 2026)", "url": "https://news.leicester.gov.uk/news-articles/2026/may/urgent-need-for-foster-carers-in-leicester/" },
-    { "title": "New film reinforces crucial role of foster carers (Leicester City Council news, 9 October 2025)", "url": "https://news.leicester.gov.uk/news-articles/2025/october/new-film-reinforces-crucial-role-of-foster-carers" },
-    { "title": "Who can foster? (Leicester City Council)", "url": "https://leicester.gov.uk/health-and-social-care/adoption-and-fostering/fostering/who-can-foster" },
-    { "title": "Leicester foster carer allowance (Fostering Today)", "url": "https://fosteringtoday.com/fostering-allowance/leicester/" }
+    {
+      "title": "Urgent need for foster carers in Leicester (Leicester City Council news, 13 May 2026)",
+      "url": "https://news.leicester.gov.uk/news-articles/2026/may/urgent-need-for-foster-carers-in-leicester/"
+    },
+    {
+      "title": "New film reinforces crucial role of foster carers (Leicester City Council news, 9 October 2025)",
+      "url": "https://news.leicester.gov.uk/news-articles/2025/october/new-film-reinforces-crucial-role-of-foster-carers"
+    },
+    {
+      "title": "Ofsted inspection of Leicester City Council children's services, 23 to 27 September 2024 (council copy)",
+      "url": "https://cabinet.leicester.gov.uk/%28S%28t1fziw45wvh0zr45gujmstei%29%29/documents/s160643/10145870%20-%20Leicester%20-%20short%20inspection%20report.pdf"
+    },
+    {
+      "title": "Placement Sufficiency Report, Children, Young People and Education Scrutiny Commission, 8 April 2025 (Leicester City Council)",
+      "url": "https://cabinet.leicester.gov.uk/%28S%28t1fziw45wvh0zr45gujmstei%29%29/documents/s161735/Placement%20Sufficiency%20Report%20CYPES%2008.04.25%20Final.pdf"
+    },
+    {
+      "title": "Who can foster? (Leicester City Council)",
+      "url": "https://leicester.gov.uk/health-and-social-care/adoption-and-fostering/fostering/who-can-foster"
+    },
+    {
+      "title": "How to become a foster carer (Leicester City Council)",
+      "url": "https://leicester.gov.uk/health-and-social-care/adoption-and-fostering/fostering/how-to-apply"
+    },
+    {
+      "title": "Leicester foster carer allowance (Fostering Today)",
+      "url": "https://fosteringtoday.com/fostering-allowance/leicester/"
+    }
   ]
 }
