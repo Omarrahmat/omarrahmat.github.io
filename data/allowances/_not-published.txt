@@ -254,3 +254,4 @@ wandsworth-council-fostering, 2026-12-04, re-check (hand-off 510): why-choose-us
 foster-wales-newport, 2026-12-06, re-check (hand-off 936): support page (modified 23 Nov 2026) still gives only ranges (child allowance £204-£255, fee £139-£183), no age bands, no year; full breakdown only in an information pack
 hounslow-council-fostering, 2026-12-06, re-check (hand-off 937): only "up to £1,130 per fortnight" and "£408 to £848 a week" (news, 11 May 2026); no scale or year found
 wandsworth-council-fostering, 2026-12-06, re-check (hand-off 935): search found no 2026-27 scale; why-choose-us page still states no year and scheme PDF is April 2022
+hackney-fostering, 2026-12-08, re-check: fostering-hackney page now shows weekly allowances by age (Inside London 0-2 £191 to 16-17 £289) and fee Levels 1-3 (£183.50, £220.50, £262.50) but states no year or effective date
