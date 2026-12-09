@@ -102,7 +102,7 @@ north-lincolnshire-council-fostering, 2026-11-02, allowances page blocked by bot
 foster-wales-cardiff, 2026-11-02, page gives only an allowance range with no age bands and no year
 foster-wales-anglesey, 2026-11-02, page gives only allowance and fee ranges with no age bands and no year
 foster-wales-vale-of-glamorgan, 2026-11-02, page gives only allowance and fee ranges with no age bands and no year
-foster-wales-merthyr-tydfil, 2026-11-02, page gives only an allowance range with no age bands and no year
+foster-wales-merthyr-tydfil, 2026-12-09, Foster Wales Merthyr page (modified 2 Jun 2026) gives only a child allowance range of £208 to £260 a week by age and an enhanced fee of £250 per child per week, no age bands and no year; council release of 3 Dec 2025 gives no figures
 foster-wales-pembrokeshire, 2026-11-02, page gives only an allowance range and a starting fee, no age bands and no year
 foster-wales-rhondda-cynon-taf, 2026-11-02, page gives only an allowance range with no age bands and no year
 foster-wales-torfaen, 2026-11-02, page gives only an allowance range with no age bands and no year
