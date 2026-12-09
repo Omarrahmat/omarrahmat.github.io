@@ -255,3 +255,6 @@ foster-wales-newport, 2026-12-06, re-check (hand-off 936): support page (modifie
 hounslow-council-fostering, 2026-12-06, re-check (hand-off 937): only "up to £1,130 per fortnight" and "£408 to £848 a week" (news, 11 May 2026); no scale or year found
 wandsworth-council-fostering, 2026-12-06, re-check (hand-off 935): search found no 2026-27 scale; why-choose-us page still states no year and scheme PDF is April 2022
 hackney-fostering, 2026-12-08, re-check: fostering-hackney page now shows weekly allowances by age (Inside London 0-2 £191 to 16-17 £289) and fee Levels 1-3 (£183.50, £220.50, £262.50) but states no year or effective date
+foster-with-gateshead, 2026-12-09, re-check: payments pages still give amounts "from 1 April 2024"; no 2026-27 scale
+fostering-southampton, 2026-12-09, re-check: allowances and skills level fees page still headed "From August 2024" (extras on 2024/2025 basis); no 2026-27 scale
+foster-wales-gwynedd, 2026-12-09, re-check: support page (modified 24 Mar 2026) gives only ranges (allowance £229-£261 a week by age, fee £109-£438), no age bands or year; full breakdown in an information pack
