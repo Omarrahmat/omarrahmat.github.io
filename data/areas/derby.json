@@ -1,21 +1,69 @@
 {
   "slug": "derby",
-  "updatedOn": "2026-11-27",
+  "updatedOn": "2026-12-09",
   "paragraphs": [
-    "If you live in Derby, you can foster for Derby City Council or for one of the independent agencies shown above. The council recruits through Foster for East Midlands Councils, a regional hub it set up with neighbouring councils in March 2024. In May 2026 the council said the hub had received nearly 2,700 enquiries and more than 200 applications, and that up to 75 new fostering households had come forward across the region. During Foster Care Fortnight that month it said more carers were still urgently needed so that every child could be matched with the right home.",
-    "The council's plan for children in care for 2025 to 2028 explains why local homes matter. At 31 March 2024 Derby had 598 children in care, 426 of them living in foster care. Only 382 of the 598 were living within 20 miles of home, and the council wants at least three in four to be placed within 20 miles of the city centre. It names fewer households fostering for the council as one of its challenges, and its plan is to attract and keep more of its own carers. The homes it finds hardest to secure locally are for teenagers whose behaviour is complex or challenging, for large groups of brothers and sisters, and for young people who need specialist care.",
-    "One answer is Fostering Plus, which the council created for young people moving from a children's home into family life, who are likely to need a higher level of care. It is a full-time, self-employed role with a supervising social worker, therapy built around the child and carer, help in the evenings and at weekends, training in attachment and therapeutic parenting, and 28 days of paid respite.",
-    "The hub says you need to be at least 21 and live permanently in the UK, and usually to have a spare bedroom, although people without one may still foster children up to the age of two. You can be single or in a couple, rent or own, and be in work or not, and LGBTQ+ applicants are welcome. Pets are fine if they are safe around children.",
-    "Fostering for the council means caring for Derby's own children with its social workers behind you; an agency approves and supports its own carers and looks after children for councils across the region. Ask the council and two or three of the services above about pay, training and support. Our Derbyshire, Leicester and Staffordshire pages list more services nearby."
+    "If you live in Derby, you can foster for Derby City Council or for one of the independent agencies shown above. The council recruits through Foster for East Midlands Councils, a regional hub set up with neighbouring councils in March 2024, which by May 2026 had received nearly 2,700 enquiries and more than 200 applications, with up to 75 new fostering households across the region. Under the government's fostering reforms the hub is due to bring recruitment, assessment and approval together, and in September 2026 the council announced the Room Makers programme, which pays to adapt carers' homes, for example turning a loft or garage into an extra bedroom.",
+    "Ofsted rated Derby's children's services outstanding in July 2025, the second time running. The council's market position statement counted 512 children in care at 31 March 2026, down from 545 a year earlier, and 320 of them were living within 20 miles of the city centre; its sufficiency strategy aims for at least 75%. The statement says plainly that Derby faces a shortage of foster care and needs more local homes. The strategy names fewer households fostering for the council as a challenge, and says the hardest homes to find are for teenagers with complex needs, large groups of brothers and sisters and young people needing specialist care.",
+    "For young people moving from a children's home into family life, the council created Fostering Plus: a full-time, self-employed role with a supervising social worker, therapy built around the child and carer, help in the evenings and at weekends, training in therapeutic parenting and 28 days of paid respite.",
+    "To foster for the council you need to be at least 21, live permanently in the UK and usually have a spare bedroom, though people without one may foster children up to two. You can be single or in a couple, rent or own, and be in work or not; there is no upper age limit, and smokers, pet owners and people who do not drive are not ruled out. Carers get their own social worker, out-of-hours help, a buddy, paid respite and ongoing training.",
+    "Our Derby pay page explains that we could not find a current published rate table, so ask the council and two or three of the services above about pay, training and support. Our Derbyshire, Leicester and Staffordshire pages list more services nearby."
   ],
   "sources": [
-    { "title": "Children in care placements commissioning and sufficiency strategy 2025-2028 (Derby City Council)", "url": "https://www.derby.gov.uk/media/derbycitycouncil/content/documents/healthandsocialcare/childrens/cic-sufficiency-strategy2025-28-.pdf" },
-    { "title": "Local authorities celebrate regional fostering partnership working (Derby City Council, 27 May 2026)", "url": "https://derby.gov.uk/news/2026/may/local-authorities-celebrated-regional-fostering-partnership-working/" },
-    { "title": "Celebrating Foster Care Fortnight 2026: This is Fostering (Derby City Council, 11 May 2026)", "url": "https://derby.gov.uk/news/2026/may/celebrating-foster-care-fortnight-2026-this-is-fostering/" },
-    { "title": "Can I foster? (Derby City Council, 31 October 2025)", "url": "https://derby.gov.uk/news/2025/october/can-i-foster" },
-    { "title": "A career through Fostering Plus could change lives (Derby City Council, July 2023)", "url": "https://www.derby.gov.uk/news/2023/july/a-career-through-fostering-plus-could-change-lives" },
-    { "title": "Fostering Today: fostering agencies in Derbyshire", "url": "https://fosteringtoday.com/fostering-agencies/derbyshire/" },
-    { "title": "Fostering Today: fostering agencies in Leicester", "url": "https://fosteringtoday.com/fostering-agencies/leicester/" },
-    { "title": "Fostering Today: fostering agencies in Staffordshire", "url": "https://fosteringtoday.com/fostering-agencies/staffordshire/" }
+    {
+      "title": "Local authorities celebrated regional fostering partnership working (Derby City Council, 27 May 2026)",
+      "url": "https://derby.gov.uk/news/2026/may/local-authorities-celebrated-regional-fostering-partnership-working/"
+    },
+    {
+      "title": "Regional fostering partnership to be strengthened under national reforms (Derby City Council, 6 May 2026)",
+      "url": "https://derby.gov.uk/news/2026/may/regional-fostering-partnership-to-be-strengthened-under-national-reforms/"
+    },
+    {
+      "title": "New investment to create more foster home places across the East Midlands (Derby City Council, September 2026)",
+      "url": "https://derby.gov.uk/news/2026/september/new-investment-to-create-more-foster-home-places-across-the-east-midlands/"
+    },
+    {
+      "title": "Derby City Council's children's services rated outstanding by Ofsted (Derby City Council, 8 July 2025)",
+      "url": "https://derby.gov.uk/news/2025/july/derby-city-councils-childrens-services-rated-outstanding-by-ofsted"
+    },
+    {
+      "title": "Children in care market position statement 2025-26 (Derby City Council)",
+      "url": "https://www.derby.gov.uk/media/derbycitycouncil/content/documents/healthandsocialcare/childrens/children-in-care-market-position-statement2025-26.pdf"
+    },
+    {
+      "title": "Children in care placements commissioning and sufficiency strategy 2025-2028 (Derby City Council)",
+      "url": "https://www.derby.gov.uk/media/derbycitycouncil/content/documents/healthandsocialcare/childrens/cic-sufficiency-strategy2025-28-.pdf"
+    },
+    {
+      "title": "A career through Fostering Plus could change lives (Derby City Council)",
+      "url": "https://www.derby.gov.uk/news/2023/july/a-career-through-fostering-plus-could-change-lives"
+    },
+    {
+      "title": "Can I foster? (Derby City Council, 31 October 2025)",
+      "url": "https://derby.gov.uk/news/2025/october/can-i-foster"
+    },
+    {
+      "title": "Breaking fostering myths: count yourself in, not out (Derby City Council, 26 February 2026)",
+      "url": "https://www.derby.gov.uk/news/2026/february/breaking-fostering-myths-count-yourself-in-not-out"
+    },
+    {
+      "title": "Support for foster carers: you're not on your own (Derby City Council, 27 August 2026)",
+      "url": "https://derby.gov.uk/news/2026/august/support-for-foster-carers-youre-not-on-your-own/"
+    },
+    {
+      "title": "Derby foster carer allowance (Fostering Today)",
+      "url": "https://fosteringtoday.com/fostering-allowance/derby/"
+    },
+    {
+      "title": "Fostering Today: fostering agencies in Derbyshire",
+      "url": "https://fosteringtoday.com/fostering-agencies/derbyshire/"
+    },
+    {
+      "title": "Fostering Today: fostering agencies in Leicester",
+      "url": "https://fosteringtoday.com/fostering-agencies/leicester/"
+    },
+    {
+      "title": "Fostering Today: fostering agencies in Staffordshire",
+      "url": "https://fosteringtoday.com/fostering-agencies/staffordshire/"
+    }
   ]
 }
