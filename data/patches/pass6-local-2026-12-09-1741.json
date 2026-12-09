@@ -1,0 +1,26 @@
+[
+  {
+    "id": "foster-care-group-wales",
+    "areasServed": ["Caerphilly", "Vale of Glamorgan", "Monmouthshire"],
+    "sources": [
+      {"url": "https://www.fcgw.co.uk/wp-content/uploads/2026/04/SOP-April-2026.pdf", "retrievedOn": "2026-12-09", "supports": ["areasServed"]}
+    ],
+    "notes": "Statement of Purpose, April 2026, section 1 (Introduction): fostering services for looked-after children across South/West Wales, list includes Caerphilly, Vale of Glamorgan, Monmouthshire and Blaenau Gwent. Added Caerphilly, Vale of Glamorgan and Monmouthshire this run."
+  },
+  {
+    "id": "pathway-care-calon-cymru",
+    "areasServed": ["Caerphilly", "Monmouthshire"],
+    "sources": [
+      {"url": "https://www.caloncymrufostering.co.uk/office-locations", "retrievedOn": "2026-12-09", "supports": ["areasServed"]}
+    ],
+    "notes": "Own Office locations page, 'Primary areas covered' list names Caerphilly, Monmouthshire, Vale of Glamorgan and Blaenau Gwent among others. Vale of Glamorgan already listed; added Caerphilly and Monmouthshire this run."
+  },
+  {
+    "id": "tlc-wales",
+    "areasServed": ["Caerphilly", "Monmouthshire"],
+    "sources": [
+      {"url": "https://tlcwales.org.uk/about-tlc/locations/", "retrievedOn": "2026-12-09", "supports": ["areasServed"]}
+    ],
+    "notes": "Own Fostering Locations page: 'The placing authorities that we work with include' Caerphilly and Monmouthshire among others. 'Vale' alone on the page not used for Vale of Glamorgan."
+  }
+]
