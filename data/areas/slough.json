@@ -1,29 +1,21 @@
 {
   "slug": "slough",
-  "updatedOn": "2026-11-29",
+  "updatedOn": "2026-12-10",
   "paragraphs": [
-    "Fostering for Slough Borough Council is provided by Slough Children First, which runs the local service as Foster with Slough. The council says there are very few barriers to becoming a foster carer and that Slough Children First welcomes enquiries from anyone who may be interested. The independent agencies shown above also list Slough as an area they cover, so people in the town can compare the council's service with agencies before choosing.",
-    "Foster with Slough describes itself as not-for-profit and says its aim is for Slough children to stay in Slough, living with Slough foster families; it recruits particularly within 20 miles of the town. The council's placement sufficiency strategy for 2023 to 2026, approved in November 2023, puts recruiting and keeping foster carers among its priorities, along with helping children move from residential care into a family home where possible. Foster with Slough is also part of Local Authority Fostering South East, a regional partnership of councils whose fostering hub launched on 8 July 2024 under a Department for Education pilot.",
-    "The service's statement of purpose lists short and long-term fostering, care by family and friends, bridging, respite, parent and child, sibling groups, emergency care, children seeking asylum, disabled children and those with complex needs, and staying put. It has been looking in particular for emergency carers, for resilience carers who care long-term for one young person moving out of residential care, and for families to join a second Mockingbird group, in which a hub home supports up to ten fostering households. You need at least one spare bedroom, unless you are caring for a child under two who can share yours, and each carer has a named supervising social worker.",
-    "Our Slough allowance page sets out what Slough Children First pays from 1 April 2026: a weekly allowance for each child from £195 for a child under three to £298 for a young person aged 16 or 17, a weekly payment of £200, £230 or £300 depending on the carer's tier, and an extra £50 or £100 a week when a child has more complex needs, plus a £200 thank-you payment after each successful annual review.",
-    "Speak to the council and two or three of the services above, and ask each about training, out-of-hours support and what they pay for the age of child you hope to care for. The Windsor and Maidenhead, Berkshire, Buckinghamshire and Hillingdon pages list more services nearby."
+    "Fostering for Slough Borough Council is run by Slough Children First under the name Foster with Slough, and the independent agencies shown above also list Slough among the places they cover. The council's service cares for the town's own children; an agency approves and supports its own carers and takes children placed by councils. Comparing the two before you apply costs nothing.",
+    "Foster with Slough calls itself not-for-profit, and its statement of purpose for 2025 to 2026 sets the aim plainly: Slough children stay in Slough. It recruits mainly from the town and within about 20 miles of it. Ofsted inspected the service in March 2025 and rated it good, as it had in 2021; inspectors found that carers know the children well and that trust between staff and carers was clear. The council's placement sufficiency strategy, approved in November 2023, names recruiting and keeping foster carers as one of its five priorities, alongside helping children move from residential care into family homes.",
+    "That second aim explains one of Slough's distinctive roles. Resilience foster carers, introduced in February 2024, offer therapeutic homes to children aged 5 to 16 who are living in, or at risk of entering, residential care, with intensive wraparound support. The service looks for people with fostering or childcare experience or a background in youth work, social care, teaching, probation or the police. It also takes short and long-term, emergency, respite, parent and child, sibling and staying put arrangements, and homes for children seeking asylum and disabled children. A separate kinship team assesses and supports family and friends who care for Slough children.",
+    "Every carer has a supervising social worker who visits every four to six weeks, there is a training catalogue and access to clinicians, and the service runs one Mockingbird hub, where an experienced carer supports a small group of fostering households, with a second in development. You need at least one spare bedroom, unless you care for a child under two who can share yours. Since 8 July 2024 enquiries can also come through Local Authority Fostering South East, the councils' regional fostering hub.",
+    "Our Slough allowance page sets out the rates Slough Children First pays from 1 April 2026: a weekly allowance for each child from £195 for the youngest to £298 at 16 or 17, a weekly payment of £200, £230 or £300 by tier, up to £100 a week more for a child with complex needs, and £200 after each successful annual review. Ask each agency above for its own figures, and see the Windsor and Maidenhead, Berkshire, Buckinghamshire and Hillingdon pages for more services nearby."
   ],
   "sources": [
-    {
-      "title": "Foster with Slough (Slough Borough Council)",
-      "url": "https://www.slough.gov.uk/children-young-people-families/foster-slough-1"
-    },
-    {
-      "title": "Children and Young People's Placement Sufficiency Strategy approved at cabinet (Slough Borough Council, 21 November 2023)",
-      "url": "https://www.slough.gov.uk/news/article/340/children-and-young-people-s-placement-sufficiency-strategy-approved-at-cabinet"
-    },
-    {
-      "title": "Statement of Purpose 2024-2025, Foster with Slough (Slough Children First)",
-      "url": "https://www.sloughchildrenfirst.co.uk/wp-content/uploads/Slough-Children-First-as-an-IFA-Statement-of-Purpose-Final-2024-2025_Slough-Children-First-IFA-URN-1183495.pdf"
-    },
-    {
-      "title": "Fostering allowance in Slough 2026-27 (Fostering Today)",
-      "url": "https://fosteringtoday.com/fostering-allowance/slough/"
-    }
+    { "title": "Statement of Purpose 2025-2026, Foster with Slough (Slough Children First)", "url": "https://www.sloughchildrenfirst.co.uk/wp-content/uploads/Final-Statement-of-Purpose-2025-2026-Slough-Children-First-IFA-URN-1183495-March-25.docx" },
+    { "title": "Foster with Slough celebrates 'good' following Ofsted report (Slough Borough Council, 16 April 2025)", "url": "https://www.slough.gov.uk/news/article/502/foster-with-slough-celebrates-good-following-ofsted-report" },
+    { "title": "Slough Children First fostering agency (Ofsted)", "url": "https://reports.ofsted.gov.uk/provider/4/1183495" },
+    { "title": "Children and Young People's Placement Sufficiency Strategy approved at cabinet (Slough Borough Council, 21 November 2023)", "url": "https://www.slough.gov.uk/news/article/340/children-and-young-people-s-placement-sufficiency-strategy-approved-at-cabinet" },
+    { "title": "Slough Resilience Foster Care launch (Slough Borough Council)", "url": "https://thelink.slough.gov.uk/news/slough-resilience-foster-care-launch" },
+    { "title": "South East local authorities join forces to recruit more foster carers (Slough Borough Council, 8 July 2024)", "url": "https://www.slough.gov.uk/news/article/397/south-east-local-authorities-join-forces-to-recruit-more-foster-carers" },
+    { "title": "Kinship Team Statement of Purpose 2026-2027 (Slough Children First)", "url": "https://www.sloughchildrenfirst.co.uk/wp-content/uploads/Kinship-Team-Statement-of-Purpose-2026-2027_Slough-Children-First.pdf" },
+    { "title": "Fostering allowance in Slough 2026-27 (Fostering Today)", "url": "https://fosteringtoday.com/fostering-allowance/slough/" }
   ]
 }

@@ -1,16 +1,45 @@
 {
   "slug": "portsmouth",
-  "updatedOn": "2026-11-30",
+  "updatedOn": "2026-12-10",
   "paragraphs": [
-    "The services shown above all take enquiries from people in Portsmouth: the city council's own service, Foster Portsmouth, and independent agencies. With the council you care for the city's own children, with its social workers alongside you; an agency assesses, approves and supports its own carers and takes children that councils ask it to place. It is worth talking to both before you choose.",
-    "In its June 2025 newsletter Foster Portsmouth set out the children it most needed homes for. It said it needed more carers for children seeking safety and asylum, some arriving as young as 12, and for children with additional needs, including physical or learning disabilities or the effects of trauma. It ran a campaign on keeping brothers and sisters together, appealed to the armed forces community around Armed Forces Day, and recognised the relatives and friends who bring up children as kinship carers.",
-    "The same newsletter describes the support council carers receive: help around the clock from specialist social workers close to home, a mentoring scheme, and the Mockingbird programme, in which fostering households form a small community around one experienced carer. Carers are paid an allowance for each child, and those caring for children with more complex needs receive a skills fee; one carer quoted in it describes three levels. Our Portsmouth pay page does not yet show 2026-27 rates, because we could not find a current published scale, so ask the council and each agency what they pay now.",
-    "The council says fostering locally helps young people stay close to their schools, friends and communities. More than 100 of its carers came together at its annual Foscars evening in Southsea, where it said it is always looking for more people to consider fostering.",
-    "Portsmouth borders Hampshire, which has its own council fostering service, so the Hampshire page lists more services nearby, as do the Southampton, Isle of Wight and West Sussex pages."
+    "People in Portsmouth can foster with the city council's own service, Foster Portsmouth, or with one of the independent agencies shown above. With the council you care for the city's own children, with its social workers alongside you; an agency assesses, approves and supports its own carers and takes children that councils ask it to place. Talking to both before you choose is the best way to find the right fit.",
+    "In July 2026 Ofsted inspected the council's children's services and judged all four areas outstanding, including the experiences and progress of children in care. Inspectors wrote that local, long-term foster carers give children consistent, nurturing care, and that carers receive support tailored to their role. Cllr Nick Dorrington, the cabinet member for children, families and education, thanked the city's foster carers among those who made the difference.",
+    "The News reported in September 2026 that about 400 children are in care in the city, and that 232 fostering households were working with Foster Portsmouth on 31 March 2025. The same month the council launched Belong, a therapeutic fostering role paid as a professional post, for people whose work has involved caring for children or adults, such as teachers, social workers, counsellors or the emergency services. Belong carers do not need to be trained therapists: the council gives specialist training and ongoing support, and current carers can apply to transfer. For any kind of fostering you need to be at least 21 and have a spare bedroom.",
+    "Foster Portsmouth has been taking its message to where people already are, with stalls at the S.A.L.T Festival in Victoria Park and the Pompey Games at the Mountbatten Centre. Its carers meet each year at the Foscars, held at the Queens Hotel in Southsea, where more than 100 attended and the council said it is always looking for more people to consider fostering. The city was one of four partner councils, with Hampshire, Southampton and the Isle of Wight, that launched the South East Regional Fostering Hub in August 2024, and in February 2022 it marked the first year of its Mockingbird hub, which links fostering households around one experienced carer.",
+    "Our Portsmouth pay page says we could not find a current published scale for the council, so ask Foster Portsmouth and each agency what they pay for the age of child you hope to care for. The Hampshire, Southampton, Isle of Wight and West Sussex pages list more services nearby."
   ],
   "sources": [
-    { "title": "Foster Portsmouth newsletter, June 2025 (Portsmouth City Council)", "url": "https://content.govdelivery.com/accounts/UKPORTSMOUTH/bulletins/3e76055" },
-    { "title": "'Foscars' celebrates our amazing Portsmouth foster carers (Portsmouth City Council)", "url": "https://www.portsmouth.gov.uk/news/2026/foscars-celebrates-our-amazing-portsmouth-foster-carers" },
-    { "title": "Portsmouth foster carer allowances (Fostering Today)", "url": "https://fosteringtoday.com/fostering-allowance/portsmouth/" }
+    {
+      "title": "Inspection of Portsmouth City local authority children's services, July 2026 (Ofsted)",
+      "url": "https://files.ofsted.gov.uk/v1/file/50309432"
+    },
+    {
+      "title": "Portsmouth children's services rated outstanding in all areas by Ofsted (V2 Radio)",
+      "url": "https://www.v2radio.co.uk/news/west-sussex/portsmouth-childrens-services-rated-outstanding-in-all-areas-by-ofsted/"
+    },
+    {
+      "title": "'Belong' initiative launched to recruit foster carers (The News, Portsmouth, 22 September 2026)",
+      "url": "https://www.portsmouth.co.uk/news/belong-initiative-launched-to-recruit-foster-carers-9056485"
+    },
+    {
+      "title": "'Every child needs love': Foster Portsmouth recruitment drive (The News, Portsmouth, 15 September 2026)",
+      "url": "https://www.portsmouth.co.uk/news/every-child-needs-love-foster-portsmouth-pushes-forward-with-recruitment-drive-through-continued-pop-ups-9012043"
+    },
+    {
+      "title": "'Foscars' celebrates our amazing Portsmouth foster carers (Portsmouth City Council)",
+      "url": "https://www.portsmouth.gov.uk/news/2026/foscars-celebrates-our-amazing-portsmouth-foster-carers"
+    },
+    {
+      "title": "Hampshire County Council joins forces with Portsmouth, Isle of Wight and Southampton councils to celebrate fostering (Hampshire County Council, 19 August 2024)",
+      "url": "https://www.hants.gov.uk/socialcareandhealth/fostering/storiesandevents/news/celebrate-fostering-190824"
+    },
+    {
+      "title": "Your Foster Portsmouth Newsletter, February 2022 (Portsmouth City Council)",
+      "url": "https://content.govdelivery.com/accounts/UKPORTSMOUTH/bulletins/30a9755"
+    },
+    {
+      "title": "Portsmouth foster carer allowances (Fostering Today)",
+      "url": "https://fosteringtoday.com/fostering-allowance/portsmouth/"
+    }
   ]
 }
