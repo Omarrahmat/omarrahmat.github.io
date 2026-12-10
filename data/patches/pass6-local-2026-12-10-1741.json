@@ -1,0 +1,26 @@
+[
+  {
+    "id": "foster-care-group-wales",
+    "areasServed": ["Blaenau Gwent"],
+    "sources": [
+      {"url": "https://www.fcgw.co.uk/wp-content/uploads/2026/04/SOP-April-2026.pdf", "retrievedOn": "2026-12-10", "supports": ["areasServed"]}
+    ],
+    "notes": "Statement of Purpose, April 2026, section 1 (Introduction): fostering services for looked-after children across South/West Wales; the list names Blaenau Gwent. Added Blaenau Gwent this run. 'RCT' on the same list not used (abbreviation)."
+  },
+  {
+    "id": "pathway-care-calon-cymru",
+    "areasServed": ["Blaenau Gwent", "Rhondda Cynon Taf"],
+    "sources": [
+      {"url": "https://www.caloncymrufostering.co.uk/office-locations", "retrievedOn": "2026-12-10", "supports": ["areasServed"]}
+    ],
+    "notes": "Own Office locations page, 'Primary areas covered' list names 'Rhondda Cynon Taff' and 'Blaenau Gwent' among others. 'Neath, Port Talbot' (written as two towns) and 'Carmarthen' (town) not used for the county boroughs."
+  },
+  {
+    "id": "tlc-wales",
+    "areasServed": ["Blaenau Gwent", "Rhondda Cynon Taf", "Neath Port Talbot"],
+    "sources": [
+      {"url": "https://tlcwales.org.uk/about-tlc/locations/", "retrievedOn": "2026-12-10", "supports": ["areasServed"]}
+    ],
+    "notes": "Own Fostering Locations page: 'The placing authorities that we work with include' Blaenau-Gwent, Rhondda-Cynon-Taff and Neath Port Talbot among others. 'Vale' alone not used."
+  }
+]
