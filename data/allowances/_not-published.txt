@@ -258,3 +258,5 @@ hackney-fostering, 2026-12-08, re-check: fostering-hackney page now shows weekly
 foster-with-gateshead, 2026-12-09, re-check: payments pages still give amounts "from 1 April 2024"; no 2026-27 scale
 fostering-southampton, 2026-12-09, re-check: allowances and skills level fees page still headed "From August 2024" (extras on 2024/2025 basis); no 2026-27 scale
 foster-wales-gwynedd, 2026-12-09, re-check: support page (modified 24 Mar 2026) gives only ranges (allowance £229-£261 a week by age, fee £109-£438), no age bands or year; full breakdown in an information pack
+renfrewshire-council-fostering, 2026-12-11, re-check (hand-off 1059): allowances page still dated 17 April 2026 (fostering payment £330.46, allowances £178.56-£284.75) and still names no year; no council source confirming 2026-27 found
+hertfordshire-county-council-fostering-service, 2026-12-11, re-check (hand-off 1070): fostering-payments page shows allowances £203-£298 and skills payments £212.50/£305.17 but no year or date; search found only 2020 decision papers, nothing confirming 2026-27
