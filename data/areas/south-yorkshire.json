@@ -1,53 +1,25 @@
 {
   "slug": "south-yorkshire",
-  "updatedOn": "2026-11-24",
+  "updatedOn": "2026-12-11",
   "paragraphs": [
-    "South Yorkshire is a region rather than a single council. Fostering for children in care here is run by four councils, Barnsley, Doncaster, Rotherham and Sheffield, each with its own fostering service, and independent agencies that cover the county are shown above. Each council area has its own page on this site: Fostering agencies in Barnsley, Doncaster, Rotherham and Sheffield.",
-    "Fostering Barnsley offers mentoring for every carer, Mockingbird hubs, a foster carers' association, and a pilot scheme for specialist carers who give full-time therapeutic care to children with complex emotional needs. Foster for Doncaster runs five Mockingbird hubs, support groups from babies to teenagers, a group for new carers and support around the clock, and approved carers moving from another service can transfer without a full new assessment. Fostering Rotherham describes itself as a not-for-profit council service with a dedicated social worker, a buddy system, three Mockingbird hubs with respite and free specialist support groups.",
-    "Sheffield's fostering service was rated good by Ofsted in September 2023, with the experiences and progress of children in its care judged outstanding. Sheffield asks that carers are at least 21 with a spare bedroom and live in the UK full time. It says there is no upper age limit, you do not need to own your home, drive or hold qualifications, and single people can foster with a support network around them.",
-    "Every service in England must pay at least the national minimum allowance. For 2026-27, outside London and the South East, that is £176 a week for a child aged 0 to 2, £182 for ages 3 to 4, £201 for ages 5 to 10, £227 for ages 11 to 15 and £267 for ages 16 to 17. Many services pay more, including a fee for the carer, so compare what each offers.",
-    "Wherever you live in South Yorkshire, speak to two or three of the services above, ask about training, support and the children they most need homes for, and go to an information session before you decide."
+    "South Yorkshire is a region rather than a single council. Children in care here are the responsibility of four councils, Barnsley, Doncaster, Rotherham and Sheffield, each running its own fostering service, and independent agencies that cover the county are shown above. Each council area also has its own page on this site: fostering agencies in Barnsley, Doncaster, Rotherham and Sheffield.",
+    "Sheffield says it urgently needs more foster carers. Its children's services were inspected by Ofsted in September 2023 and rated good overall, with children in care's experiences and progress judged outstanding. Carers there get their own supervising social worker, a 24-hour support line, monthly support groups, mentoring, planned breaks between placements and access to a fostering psychologist and a speech and language therapist, after a three-day course before approval.",
+    "Rotherham's fostering service, part of the council, is home to three Mockingbird hubs that give carers regular respite, with a buddy system and free support groups. Foster for Doncaster groups up to ten fostering families around each of its Mockingbird hubs and offers advice at any hour, every day of the year. Fostering Barnsley used Foster Care Fortnight in May 2026 to say that many more carers are urgently needed, and runs its Mockingbird programme with The Fostering Network.",
+    "Sheffield's own guidance gives a good picture of who can apply: you need to be at least 21, live in the UK full time and have the time to care. You can be single, rent your home, work, receive benefits or have a disability, and there is no upper age limit.",
+    "Every service in England must pay at least the national minimum allowance. For the year from 6 April 2026, outside London and the South East, that is £176 a week for a child aged 0 to 2, £182 for 3 to 4, £201 for 5 to 10, £227 for 11 to 15 and £267 for 16 to 17. Many services pay more, so ask two or three of the services above what they pay and how they support carers."
   ],
   "sources": [
-    {
-      "title": "Barnsley Council: Fostering Barnsley",
-      "url": "https://barnsley.gov.uk/services/children-families-and-education/fostering/support-for-foster-carers"
-    },
-    {
-      "title": "Doncaster Council: transfer to Foster for Doncaster",
-      "url": "https://www.doncaster.gov.uk/services/fostering/transfer-to-foster-for-doncaster"
-    },
-    {
-      "title": "Rotherham Council: fostering",
-      "url": "https://www.rotherham.gov.uk/fostering"
-    },
-    {
-      "title": "Sheffield Fostering Service: welcome",
-      "url": "https://fostering.sheffield.gov.uk/welcome-sheffield-fostering-service"
-    },
-    {
-      "title": "Sheffield Fostering Service: who can foster",
-      "url": "https://fostering.sheffield.gov.uk/who-can-foster"
-    },
-    {
-      "title": "GOV.UK: help with the cost of fostering",
-      "url": "https://www.gov.uk/support-for-foster-carers/help-with-the-cost-of-fostering"
-    },
-    {
-      "title": "Fostering Today: fostering agencies in Barnsley",
-      "url": "https://fosteringtoday.com/fostering-agencies/barnsley/"
-    },
-    {
-      "title": "Fostering Today: fostering agencies in Doncaster",
-      "url": "https://fosteringtoday.com/fostering-agencies/doncaster/"
-    },
-    {
-      "title": "Fostering Today: fostering agencies in Rotherham",
-      "url": "https://fosteringtoday.com/fostering-agencies/rotherham/"
-    },
-    {
-      "title": "Fostering Today: fostering agencies in Sheffield",
-      "url": "https://fosteringtoday.com/fostering-agencies/sheffield/"
-    }
+    { "title": "Sheffield Fostering Service: welcome", "url": "https://fostering.sheffield.gov.uk/welcome-sheffield-fostering-service" },
+    { "title": "Sheffield Fostering Service: who can foster", "url": "https://fostering.sheffield.gov.uk/who-can-foster" },
+    { "title": "Sheffield Fostering Service: training and support", "url": "https://fostering.sheffield.gov.uk/fostering-training-and-support" },
+    { "title": "Rotherham Council: fostering", "url": "https://www.rotherham.gov.uk/fostering" },
+    { "title": "Doncaster Council: why foster for Doncaster", "url": "https://www.doncaster.gov.uk/services/fostering/why-foster-for-doncaster" },
+    { "title": "Barnsley Council: Foster Care Fortnight 2026", "url": "https://www.barnsley.gov.uk/news/foster-care-fortnight-2026-this-is-fostering/" },
+    { "title": "Barnsley Council: Mockingbird programme", "url": "https://barnsley.gov.uk/services/children-families-and-education/fostering/mockingbird-programme" },
+    { "title": "GOV.UK: help with the cost of fostering", "url": "https://www.gov.uk/support-for-foster-carers/help-with-the-cost-of-fostering" },
+    { "title": "Fostering Today: fostering agencies in Barnsley", "url": "https://fosteringtoday.com/fostering-agencies/barnsley/" },
+    { "title": "Fostering Today: fostering agencies in Doncaster", "url": "https://fosteringtoday.com/fostering-agencies/doncaster/" },
+    { "title": "Fostering Today: fostering agencies in Rotherham", "url": "https://fosteringtoday.com/fostering-agencies/rotherham/" },
+    { "title": "Fostering Today: fostering agencies in Sheffield", "url": "https://fosteringtoday.com/fostering-agencies/sheffield/" }
   ]
 }
