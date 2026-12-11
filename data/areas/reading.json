@@ -1,33 +1,41 @@
 {
   "slug": "reading",
-  "updatedOn": "2026-11-30",
+  "updatedOn": "2026-12-11",
   "paragraphs": [
-    "Fostering in Reading can mean caring for the town's own children through the council, or joining one of the independent agencies shown above, which assess, train and support their own carers and take children whom councils, Reading among them, ask them to place.",
-    "Who runs the council's service has changed. From December 2018 Reading's children's services were run by Brighter Futures for Children on the council's behalf, and its not-for-profit fostering agency looked after the town's in-house carers. In January 2025 councillors agreed to bring children's services back in-house, with the fostering agency closing and its work moving to a council fostering service. Ofsted now lists the Brighter Futures fostering service as closed, and in November 2025 Reading Borough Council itself hosted the annual awards for the town's foster and kinship carers and invited people to get in touch about fostering.",
-    "The sufficiency strategy written for 2024 to 2026 sets out the local need. The number of Reading children in foster care fell from 206 in 2017/18 to 176 in 2022/23, and 63% of children in foster care were living within 20 miles of Reading. The aim was for 70% of children to be cared for locally, by the council's own carers or by agencies, which depends on more people in and around Reading coming forward. The town is one of 20 councils that recruit carers together through Local Authority Fostering South East.",
-    "Becoming a carer with any service follows the same broad path: a preparation course, an assessment with checks and references, a report to a fostering panel and a final decision, then a yearly review of your approval. You can talk to several services at once, but you can only be approved by one at a time, so compare what the council's service and the agencies listed here offer in pay, training and local support before you settle on one. Our Reading pay page does not yet show 2026-27 rates, because the scale we found was not complete. The Berkshire, Wokingham, Slough and Thames Valley pages list more services nearby."
+    "Fostering in Reading can mean caring for the town's own children through Reading Borough Council's fostering service, or joining one of the independent agencies shown above, which take on, train and back their own carers and provide homes for children that councils, Reading included, ask them to look after.",
+    "The council's service has changed shape recently. From December 2018 the town's children's services were run for the council by Brighter Futures for Children, which also ran a separate fostering agency for Reading's carers. In January 2025 councillors of all parties agreed to bring the work back in-house, a decision that included closing that agency and moving to a council fostering service, and around 600 staff moved back to the council on 1 October 2025. The Brighter Futures name is still used outside the council, so you may see both names on local fostering material. At the council's awards evening for foster and kinship carers in November 2025, the lead councillor for children said she hoped more people would consider fostering, and the council invited anyone curious to get in touch for an informal chat.",
+    "The sufficiency strategy for 2024 to 2026 explains why carers living in and around the town matter. The number of Reading children in foster care fell from 206 in 2017/18 to 176 in 2022/23. Of those in foster care, 63% were living within 20 miles of Reading, and children placed through independent agencies were more likely to live further away. The strategy set a goal of a 70/30 split between the council's own carers and agency carers.",
+    "Support for carers has grown too. In July 2025 the service launched the Mockingbird programme in Reading, an evidence-based model that links six to ten fostering households into a small 'constellation' meant to work like an extended family, so carers are less isolated. A year earlier Reading joined 19 other councils in a Department for Education-funded project to recruit foster carers across the region, with a shared place to enquire and an ambassador scheme for experienced carers, and the council's service is part of Local Authority Fostering South East.",
+    "We have not yet found a complete 2026-27 pay scale for Reading, so our Reading pay page explains that rather than showing rates. Before choosing, it is worth asking the council and a couple of the agencies listed here how their weekly payments compare, what training comes in the first year, and how near the town their children tend to live. Services covering the neighbouring areas appear on the Berkshire, Wokingham, Slough and Thames Valley pages."
   ],
   "sources": [
     {
       "title": "Council agrees to bring children's services back in-house (Reading Borough Council, January 2025)",
-      "url": "https://www.reading.gov.uk/news/council-agrees-to-bring-children-s-services-back-in-house"
+      "url": "https://media.reading.gov.uk/news/council-agrees-to-bring-childrens-services-back-in-house"
+    },
+    {
+      "title": "Reading children's services moves back in-house (Reading Borough Council, 1 October 2025)",
+      "url": "https://media.reading.gov.uk/news/reading-childrens-services-moves-back-in-house"
     },
     {
       "title": "Reading foster carers celebrated at annual awards ceremony (Reading Borough Council, 9 December 2025)",
       "url": "https://media.reading.gov.uk/news/reading-foster-carers-celebrated-at-annual-awards-ceremony"
     },
     {
-      "title": "Brighter Futures For Children: Fostering Service, ratings and reports (Ofsted)",
-      "url": "https://reports.ofsted.gov.uk/provider/4/2502331"
-    },
-    {
       "title": "Children in Care Sufficiency Strategy 2024-2026 (Brighter Futures for Children, February 2024)",
       "url": "https://democracy.reading.gov.uk/documents/s32314/BFfC%20Children%20in%20Care%20Sufficiency%20Strategy%202024-2026%20final%20v2.pdf"
     },
     {
-      "title": "Becoming a foster carer (Brighter Futures for Children, November 2023)",
-      "url": "https://trixcms.trixonline.co.uk/api/assets/brighterfuturesfch/42495ffb-72a8-4849-991d-555d4bce63e3/becoming-a-foster-carer.pdf"
+      "title": "Brighter Futures for Children launches Mockingbird programme in Reading (Reading Today, 8 July 2025)",
+      "url": "https://rdg.today/brighter-futures-for-children-launches-mockingbird-programme-in-reading/"
     },
-    { "title": "Reading foster carer allowances (Fostering Today)", "url": "https://fosteringtoday.com/fostering-allowance/reading/" }
+    {
+      "title": "Reading joins 19 other local authorities in government-funded fostering partnership (Reading Today, 11 July 2024)",
+      "url": "https://rdg.today/reading-joins-19-other-local-authorities-in-government-funded-fostering-partnership/"
+    },
+    {
+      "title": "Reading foster carer allowances (Fostering Today)",
+      "url": "https://fosteringtoday.com/fostering-allowance/reading/"
+    }
   ]
 }
