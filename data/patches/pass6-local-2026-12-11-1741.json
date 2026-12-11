@@ -1,0 +1,5 @@
+[
+  {"id": "foster-care-group-wales", "areasServed": ["Bridgend"], "sources": [{"url": "https://www.fcgw.co.uk/wp-content/uploads/2026/04/SOP-April-2026.pdf", "retrievedOn": "2026-12-11", "supports": ["areasServed"]}], "notes": "Own Statement of Purpose (April 2026), section 1: fostering services for looked-after children across South/West Wales, listing Bridgend among the local authorities."},
+  {"id": "pathway-care-calon-cymru", "areasServed": ["Bridgend"], "sources": [{"url": "https://www.caloncymrufostering.co.uk/office-locations", "retrievedOn": "2026-12-11", "supports": ["areasServed"]}], "notes": "Own Office locations page, 'Primary areas covered' list names Bridgend."},
+  {"id": "tlc-wales", "areasServed": ["Bridgend", "Powys"], "sources": [{"url": "https://tlcwales.org.uk/about-tlc/locations/", "retrievedOn": "2026-12-11", "supports": ["areasServed"]}], "notes": "Own Locations page, 'The placing authorities that we work with include' list names Bridgend and Powys. 'Camarthenshire' (misspelt) not used."}
+]
