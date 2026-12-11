@@ -1,28 +1,37 @@
 {
   "slug": "watford",
-  "updatedOn": "2026-11-30",
+  "updatedOn": "2026-12-11",
   "paragraphs": [
-    "Children in care in Watford are the responsibility of Hertfordshire County Council, whose own fostering service works county-wide and recruits alongside ten other East of England councils under the Foster East name. The independent agencies shown above also list Watford as an area they cover. With the council you care for Hertfordshire's own children; an agency trains and approves carers of its own and offers them homes for children referred by councils, Hertfordshire included. The council's south and west fostering teams work from Apsley, near Hemel Hempstead, where most of its training is also held.",
-    "The council's sufficiency summary for 2025 shows why carers are needed. It looked after 996 children at 31 March 2025, up from 971 a year earlier, and more than half of them were aged 13 to 17. On the same date 362 children were living outside Hertfordshire's borders. The council says fostering enquiries and assessments had fallen over the previous two years while many carers stepped down, and that independent agencies also find recruiting in the county hard. Its fostering statement of purpose for 2024-25 counted 322 mainstream and 81 family and friends fostering households, caring for 453 children between them.",
-    "Council carers foster short-term, from a weekend up to about two years, and long-term, usually for children aged seven and over. It also has emergency carers who take children for around ten days, sleepover carers who give older children a weekend away at least once a month, carers for separated migrant teenagers, and NEST carers, a small scheme of six households in which one carer must be at home full time. Council carers are visited each month by their own social worker, paired with a more experienced carer when they start, and can use support groups, a trauma support team, Mockingbird hubs and an out-of-hours line, and carers already approved with an agency can move across through a fast-track transfer.",
-    "Our Hertfordshire pay page does not yet show 2026-27 rates, because the payments page we found showed old rates, so a Watford family weighing up fostering would do well to put the same questions about fees, allowances and nearby support to the county and to several of the agencies listed here. The Hertfordshire, St Albans, Harrow and Hillingdon pages list more services nearby."
+    "Children in care in Watford are the responsibility of Hertfordshire County Council, whose fostering service works across the county and is one of the 11 East of England councils that recruit together as Foster East. The independent agencies shown above also name Watford among the places they recruit and place children. Choosing the council means looking after Hertfordshire's own children; an agency approves and supports carers of its own and offers homes to children whom councils, Hertfordshire among them, refer to it.",
+    "Ofsted inspected the county's children's services from 13 to 17 July 2026 and judged the experiences and progress of children in care outstanding. Inspectors found that most children who cannot stay within their family move quickly into long-term foster homes inside Hertfordshire, and that brothers and sisters live together when possible.",
+    "The council's sufficiency summary for 2025 explains why more carers are wanted. It looked after 996 children in 2024-25, up from 971 the year before, and 58.2% of them were aged 13 to 17. At 31 March 2025, 362 children were living outside the county. Over the previous two financial years the council saw a marked fall in fostering enquiries and assessments alongside a high number of carers leaving its register, and it notes that independent agencies face the same difficulty recruiting. Sibling groups are a particular call: the council's campaign to keep brothers and sisters together says more than half of the children in its care are siblings and that 56% of its sibling groups are split up because there are not enough carers.",
+    "Council carers can foster short-term, from an emergency overnight stay to as long as two years, or long-term, usually for children aged seven and over. There are also emergency carers who take children for about ten days, sleepover carers who give a young person a regular weekend or school-holiday break, carers for teenagers separated from their families, and NEST, a group of six households in which at least one carer is at home full time. Each carer has monthly supervision from their own social worker, a more experienced carer to lean on, local carer groups, the ARC fostering support team, Mockingbird family groups and an out-of-hours service, with most courses at the council's Stevenage or Apsley offices. Carers already approved with an independent agency may be able to move across through a fast-track transfer.",
+    "Our Hertfordshire pay page explains that we have not yet found a current published scale, so put the same questions about fees, allowances and local support to the county and to several of the agencies listed here. The Hertfordshire, St Albans, Harrow and Hillingdon pages list more services nearby."
   ],
   "sources": [
+    {
+      "title": "Inspection of Hertfordshire local authority children's services, 13 to 17 July 2026 (Ofsted)",
+      "url": "https://files.ofsted.gov.uk/v1/file/50309681"
+    },
+    {
+      "title": "Hertfordshire County Council: Ofsted reports (Ofsted)",
+      "url": "https://reports.ofsted.gov.uk/provider/44/919"
+    },
     {
       "title": "Hertfordshire Sufficiency Summary, Annual Update 2025 (Hertfordshire County Council)",
       "url": "https://www.hertfordshire.gov.uk/media-library/documents/about-the-council/data-and-information/cla-sufficiency-statement-2025.pdf"
     },
     {
-      "title": "Statement of Purpose of the Fostering Service 2024-25 (Hertfordshire County Council, April 2024)",
-      "url": "https://www.hertfordshire.gov.uk/media-library/documents/childrens-services/fostering/fostering-statement-of-purpose-2024-25.pdf"
-    },
-    {
-      "title": "Why foster with us? (Hertfordshire County Council)",
-      "url": "https://www.hertfordshire.gov.uk/services/childrens-social-care/fostering/why-foster-with-us.aspx"
+      "title": "Keep us together: fostering siblings (Hertfordshire County Council)",
+      "url": "https://www.hertfordshire.gov.uk/services/childrens-social-care/fostering/campaigns/keep-us-together.aspx"
     },
     {
       "title": "Different types of fostering (Hertfordshire County Council)",
       "url": "https://www.hertfordshire.gov.uk/services/childrens-social-care/fostering/types-of-fostering.aspx"
+    },
+    {
+      "title": "Why foster with us? (Hertfordshire County Council)",
+      "url": "https://www.hertfordshire.gov.uk/services/childrens-social-care/fostering/why-foster-with-us.aspx"
     },
     {
       "title": "Our Foster Carer Support Offer (Hertfordshire County Council, December 2022)",
@@ -32,6 +41,9 @@
       "title": "Fostering: transfer to us (Hertfordshire County Council)",
       "url": "https://www.hertfordshire.gov.uk/services/childrens-social-care/fostering/fostering-transfer-to-us.aspx"
     },
-    { "title": "Hertfordshire foster carer allowances (Fostering Today)", "url": "https://fosteringtoday.com/fostering-allowance/hertfordshire/" }
+    {
+      "title": "Hertfordshire foster carer allowances (Fostering Today)",
+      "url": "https://fosteringtoday.com/fostering-allowance/hertfordshire/"
+    }
   ]
 }
