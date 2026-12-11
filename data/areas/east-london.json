@@ -1,32 +1,29 @@
 {
   "slug": "east-london",
-  "updatedOn": "2026-11-25",
+  "updatedOn": "2026-12-11",
   "paragraphs": [
-    "East London is covered by several borough fostering services rather than one council. Since May 2024 six boroughs in north-east London, Barking and Dagenham, Havering, Newham, Redbridge, Tower Hamlets and Waltham Forest, have recruited together as Local Community Fostering. It acts as a single front door: it takes first enquiries and does the early screening, and your application is then assessed by the borough you choose. Hackney, to the west, works with its north London neighbours instead. The independent agencies shown above also approve and support carers across the area.",
-    "The need is real. When Local Community Fostering launched, Havering said more than 9,700 children in London needed a foster place, while approved fostering households in the capital had fallen from 3,685 in 2014 to 2,560 at the end of March 2023. It also said about seven in ten people who contact a council about fostering drop out before finishing, which the partnership set out to change.",
-    "Support between carers is a strength here. Barking and Dagenham has eight Mockingbird constellations, more than any other London borough, in which a hub carer with spare rooms offers short breaks, mentoring and social events to a group of local foster families. The borough says carers can also take over 60 training courses a year and have a buddy in their first year.",
-    "Every fostering service in London must pay at least the national minimum allowance, which for 2026-27 is £205 a week for a child aged 0 to 2, rising to £309 for a young person of 16 or 17; most services add a fee for the carer. Speak to your own borough and to two or three of the agencies above before you decide."
+    "East London is covered by several borough fostering services rather than one council. Six north-east London boroughs, Barking and Dagenham, Havering, Newham, Redbridge, Tower Hamlets and Waltham Forest, joined together in 2024 as Local Community Fostering to recruit and support new carers across the area. The independent agencies shown above also approve and support carers here, and each borough has its own page on this site.",
+    "The need is plain. When the partnership launched, Havering said more than 9,700 children in London needed a foster home, while approved fostering households in the capital had fallen from 3,685 in 2014 to 2,560 by March 2023, and about seven in ten people who contacted a council about fostering dropped out before finishing. In February 2026 Havering said children in care in the borough had risen while fewer people were coming forward to foster.",
+    "In July 2026 Newham asked in particular for carers from Bangladeshi and Black African communities. It needs homes for babies and toddlers, teenagers, brothers and sisters, and children with disabilities or who have been through trauma, as well as parent and child placements, and it offers a 24-hour advice line. Newham's children's services were judged Outstanding by Ofsted in January 2026.",
+    "You do not need to own your home or be married to foster: Havering points out that single people, part-time workers and renters can all apply. Every service in London must pay at least the national minimum allowance, which for 2026-27 runs from £205 a week for a child aged 0 to 2 to £309 for a young person of 16 or 17; most add a fee for the carer.",
+    "Speak to your own borough and to two or three of the agencies above, and compare their training, support and pay before you decide."
   ],
   "sources": [
     {
-      "title": "Havering Council: fostering change",
+      "title": "Havering Council: Fostering change (29 May 2024)",
       "url": "https://www.havering.gov.uk/news/article/1365/fostering-change"
     },
     {
-      "title": "Waltham Forest Council: Local Community Fostering privacy notice",
-      "url": "https://www.walthamforest.gov.uk/node/5510"
+      "title": "Havering Council: Havering welcomes government plans for more foster carers (5 February 2026)",
+      "url": "https://www.havering.gov.uk/news/article/1696/havering-welcomes-government-plans-for-more-foster-carers"
     },
     {
-      "title": "Barking and Dagenham Council: most in London as Barking and Dagenham Fostering launches its 8th Mockingbird cluster",
-      "url": "https://www.lbbd.gov.uk/news/2025/most-london-barking-and-dagenham-fostering-launches-its-8th-mockingbird-cluster"
+      "title": "Newham Council: Be the missing piece, foster in Newham (16 July 2026)",
+      "url": "https://www.newham.gov.uk/news/article/1567/be-the-missing-piece-foster-in-newham-"
     },
     {
-      "title": "Barking and Dagenham Council: why foster with us",
-      "url": "https://www.lbbd.gov.uk/fostering/why-foster-us"
-    },
-    {
-      "title": "Hackney Council: fostering with Hackney",
-      "url": "https://www.hackney.gov.uk/health-and-social-care/children-and-families/fostering/fostering-hackney"
+      "title": "Newham Council: why foster for Newham",
+      "url": "https://www.newham.gov.uk/children-families/fostering-newham-council/2"
     },
     {
       "title": "GOV.UK: help with the cost of fostering",
@@ -55,10 +52,6 @@
     {
       "title": "Fostering Today: fostering agencies in Waltham Forest",
       "url": "https://fosteringtoday.com/fostering-agencies/waltham-forest/"
-    },
-    {
-      "title": "Fostering Today: fostering agencies in Hackney",
-      "url": "https://fosteringtoday.com/fostering-agencies/hackney/"
     },
     {
       "title": "Fostering Today: fostering agencies in London",
