@@ -1,56 +1,26 @@
 {
   "slug": "north-west-england",
-  "updatedOn": "2026-11-25",
+  "updatedOn": "2026-12-12",
   "paragraphs": [
-    "North West England is a region made up of many councils, from Cumbria and Lancashire down through Merseyside and Cheshire to Greater Manchester, each with its own fostering service, alongside the independent agencies shown above. Our North West page describes the recruitment hubs in Lancashire and Cumbria and in Cheshire and Merseyside; this page adds Greater Manchester, home to the largest group of councils in the region.",
-    "All ten Greater Manchester councils recruit together as Foster for Greater Manchester. Anyone who enquires is promised a reply within one working day and a guide through each step, and every area offers local training, support groups and specialist social workers who match children with carers. To apply you need to be over 21, have your own home or a secure tenancy with room for a child, and good spoken and written English. In October 2023 the ten councils' lead members for children signed a Fostering Promise committing them to honest communication with carers and to respecting their professional role.",
-    "The city region says it has nearly 1,500 foster carers. Its Room Makers scheme followed a 2021 survey that found more than 100 carers had a room they could not yet use for fostering; the first round funded work that created 26 new bedrooms.",
-    "Every fostering service in the North West must pay at least the national minimum allowance for the rest of England, which for 2026-27 is £176 a week for a child aged 0 to 2, £182 for 3 to 4, £201 for 5 to 10, £227 for 11 to 15 and £267 for 16 to 17. Many services add a fee for the carer. Look at the page for your own town, then speak to your council and to two or three of the agencies above."
+    "North West England is a region, not a single council. It runs from Cumbria and Lancashire through Merseyside and Cheshire to Greater Manchester, and each council has its own fostering service, alongside the independent agencies shown above. The pages for each county and city, linked below, list the services that cover that place.",
+    "Greater Manchester is home to the largest group of councils in the region, and all ten recruit together as Foster for Greater Manchester. Anyone who enquires is promised a call back within one working day. The basic requirements are to be over 21, to have your own home or a secure tenancy with a suitable space for a child, good spoken and written English, and to tell the service about any criminal record. On 18 October 2023 the ten lead councillors for children's services signed a Fostering Promise to the carers who work with them.",
+    "The city region has about 1,500 foster families and, in March 2024, around 6,105 children in care. That month it reported that applications to its council fostering services had fallen by about 14% in 2022-23 compared with the year before. Its Room Makers grants followed a 2021 survey in which more than 100 carers said they had a room that could be used for fostering with some work; the first round made 26 bedrooms ready.",
+    "Pay differs by council. Our Rochdale page shows 2026-27 weekly allowances of £182 to £267 a child by age, plus a weekly carer fee of £176.16 at level 2 or £330.31 at level 3, and our Wigan page gives its own scale. No service in the region may pay less than the national minimum for England outside London and the South East: for 2026-27, £176 a week for a child aged 0 to 2, £182 for 3 to 4, £201 for 5 to 10, £227 for 11 to 15 and £267 for 16 to 17.",
+    "Start with the page for your own town, then speak to your council and to two or three of the agencies above about training, support and pay."
   ],
   "sources": [
-    {
-      "title": "Greater Manchester Combined Authority: Foster for Greater Manchester",
-      "url": "https://greatermanchester-ca.gov.uk/what-we-do/children-and-young-people/foster-for-greater-manchester"
-    },
-    {
-      "title": "Greater Manchester Combined Authority: GM Fostering Programme",
-      "url": "https://greatermanchester-ca.gov.uk/what-we-do/children-and-young-people/children-s-sufficiency-observatory/gm-fostering-programme"
-    },
-    {
-      "title": "Greater Manchester Combined Authority: Fostering Promise launches first ever Greater Manchester Fostering Fortnight",
-      "url": "https://greatermanchester-ca.gov.uk/news/fostering-promise-launches-first-ever-greater-manchester-fostering-fortnight"
-    },
-    {
-      "title": "GOV.UK: help with the cost of fostering",
-      "url": "https://www.gov.uk/support-for-foster-carers/help-with-the-cost-of-fostering"
-    },
-    {
-      "title": "Fostering Today: fostering agencies in the North West",
-      "url": "https://fosteringtoday.com/fostering-agencies/north-west/"
-    },
-    {
-      "title": "Fostering Today: fostering agencies in Greater Manchester",
-      "url": "https://fosteringtoday.com/fostering-agencies/greater-manchester/"
-    },
-    {
-      "title": "Fostering Today: fostering agencies in Manchester",
-      "url": "https://fosteringtoday.com/fostering-agencies/manchester/"
-    },
-    {
-      "title": "Fostering Today: fostering agencies in Lancashire",
-      "url": "https://fosteringtoday.com/fostering-agencies/lancashire/"
-    },
-    {
-      "title": "Fostering Today: fostering agencies in Merseyside",
-      "url": "https://fosteringtoday.com/fostering-agencies/merseyside/"
-    },
-    {
-      "title": "Fostering Today: fostering agencies in Cheshire",
-      "url": "https://fosteringtoday.com/fostering-agencies/cheshire/"
-    },
-    {
-      "title": "Fostering Today: fostering agencies in Cumbria",
-      "url": "https://fosteringtoday.com/fostering-agencies/cumbria/"
-    }
+    { "title": "Greater Manchester Combined Authority: Foster for Greater Manchester", "url": "https://greatermanchester-ca.gov.uk/what-we-do/children-and-young-people/foster-for-greater-manchester" },
+    { "title": "Greater Manchester Combined Authority: GM Fostering Programme", "url": "https://greatermanchester-ca.gov.uk/what-we-do/children-and-young-people/children-s-sufficiency-observatory/gm-fostering-programme" },
+    { "title": "Greater Manchester Combined Authority: call for more LGBTQ+ foster carers as fostering applications fall 14% (5 March 2024)", "url": "https://greatermanchester-ca.gov.uk/news/call-for-more-foster-carers-from-lgbtq-community-as-fostering-applications-fall-14-in-greater-manchester" },
+    { "title": "GOV.UK: help with the cost of fostering", "url": "https://www.gov.uk/support-for-foster-carers/help-with-the-cost-of-fostering" },
+    { "title": "Fostering Today: Rochdale Borough Council fostering allowances", "url": "https://fosteringtoday.com/fostering-allowance/rochdale/" },
+    { "title": "Fostering Today: Wigan Council fostering allowances", "url": "https://fosteringtoday.com/fostering-allowance/wigan/" },
+    { "title": "Fostering Today: fostering agencies in the North West", "url": "https://fosteringtoday.com/fostering-agencies/north-west/" },
+    { "title": "Fostering Today: fostering agencies in Greater Manchester", "url": "https://fosteringtoday.com/fostering-agencies/greater-manchester/" },
+    { "title": "Fostering Today: fostering agencies in Manchester", "url": "https://fosteringtoday.com/fostering-agencies/manchester/" },
+    { "title": "Fostering Today: fostering agencies in Lancashire", "url": "https://fosteringtoday.com/fostering-agencies/lancashire/" },
+    { "title": "Fostering Today: fostering agencies in Merseyside", "url": "https://fosteringtoday.com/fostering-agencies/merseyside/" },
+    { "title": "Fostering Today: fostering agencies in Cheshire", "url": "https://fosteringtoday.com/fostering-agencies/cheshire/" },
+    { "title": "Fostering Today: fostering agencies in Cumbria", "url": "https://fosteringtoday.com/fostering-agencies/cumbria/" }
   ]
 }
