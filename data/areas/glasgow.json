@@ -1,18 +1,41 @@
 {
   "slug": "glasgow",
-  "updatedOn": "2026-12-01",
+  "updatedOn": "2026-12-12",
   "paragraphs": [
-    "In Glasgow the council's own fostering and adoption service is Families for Children, run by Glasgow City Health and Social Care Partnership, and the independent agencies shown above also look for carers in the city. The partnership says children of every age need a family, from babies and toddlers to primary school children and teenagers.",
-    "The clearest picture of local need is a report on foster carer investment that went to the city's Integration Joint Board in June 2026. It says demand for foster homes is consistently running ahead of supply. The council's own fostering households fell from 421 in 2019-20 to 314 in 2024-25 and 298 in 2025-26, and 89% of its current carers are over 50, so new carers will be needed as others retire. The board agreed to raise the fees paid to foster carers, supported carers and host families from 1 October 2026, to review them every year in line with the Scottish Living Wage, to reward existing carers who refer a friend who is approved, and to pay a week's extra fee after each annual review. Over four years it wants 53 more foster homes of its own, host families to grow from 21 to 30 and supported carers from 66 to 76.",
-    "Our Glasgow City pay page does not yet show the council's rates, because we could not find a full current scale published by the council, so ask Families for Children and two or three of the services above what they would pay you and what support comes with it.",
-    "The council is plain about who can apply. You do not need to be married or own your home, single people and same-sex couples are welcome, couples need to have lived together for at least two years, and you do not always have to give up work. You do need a spare room, and every applicant goes through council, health, employment and PVG checks. Short-break carers look after a child for one or two evenings, or a weekend once a month, and many of them work full time.",
-    "Fostering with Families for Children means caring for Glasgow's own children alongside the council's social workers. An independent agency assesses, trains and supports its carers itself, and its carers may be asked to look after children from more than one council. To start with the council, ring 0345 276 5555 or email families.children@sw.glasgow.gov.uk. Families on the edges of the city can also look at the Renfrewshire, Inverclyde, North Lanarkshire, South Lanarkshire and Scotland pages."
+    "In Glasgow the council's own fostering and adoption service is Families for Children, run by Glasgow City Health and Social Care Partnership; the independent agencies listed on this page recruit in the city too. The partnership said in August 2026 that it was seeking more foster carers and adopters, and that babies, toddlers, primary school children and teenagers all need families.",
+    "The fullest account of local need is a report on foster carer investment that went to the city's Integration Joint Board on 24 June 2026. It describes demand outstripping supply for several years. The council's own fostering households fell from 421 in 2019-20 to 314 in 2024-25 and 298 in 2025-26, and 89% of its carers are over 50. The report says the city has come to rely more on independent agencies and on placements outside Glasgow, and its forecast of new placements needed is rising fastest for the youngest children, under one and from one to four. The board agreed to raise fees for foster carers, supported carers and host families from 1 October 2026, to review them each year in line with the Scottish Living Wage, to reward any carer whose referral of a friend leads to approval, and to pay an extra week's fee after each annual review. Over four years it aims for 53 more council foster homes, host families up from 21 to 30 and supported carers from 66 to 76.",
+    "We have not found a full current Glasgow scale on the council's own site, so our Glasgow City pay page carries no rates for now. In Scotland the Scottish Recommended Allowance, introduced in August 2023, sets a national allowance that councils pay their own foster and kinship carers to cover a child's costs; any fee comes on top. Independent agencies set both their allowance and their fee themselves, so it is worth asking Families for Children and a couple of the agencies here to put their offer in writing.",
+    "The council's rules are open. You do not need to be married or to own your home, single people are welcome, couples need two years of living together behind them, and you do not always have to stop working. A spare room is essential, and every applicant has council, health, employment and PVG checks. Short-break carers might have a child with them for an evening or two, or one weekend in each month. Council carers are offered full training, a named social worker, 24-hour help and carers' groups.",
+    "To start with the council, ring 0345 276 5555 or email families.children@sw.glasgow.gov.uk. Families on the edges of the city can also look at the Renfrewshire, Inverclyde, North Lanarkshire, South Lanarkshire and Scotland pages."
   ],
   "sources": [
-    { "title": "Foster Carer Investment, Glasgow City Integration Joint Board, 24 June 2026 (Glasgow City HSCP)", "url": "https://glasgowcity.hscp.scot/sites/default/files/publications/Item No 09 - Foster Carer Investment.pdf" },
-    { "title": "Interested in fostering or adoption? (Glasgow City HSCP, August 2026)", "url": "https://glasgowcity.hscp.scot/node/9978" },
-    { "title": "Foster a child (Glasgow City Council)", "url": "https://glasgow.gov.uk/article/17270/Foster-a-child" },
-    { "title": "Do you have a spare bedroom? (Glasgow City Council, May 2025)", "url": "https://glasgow.gov.uk/article/12976/Do-you-have-a-spare-bedroom" },
-    { "title": "Glasgow City foster carer allowance (Fostering Today)", "url": "https://fosteringtoday.com/fostering-allowance/glasgow-city/" }
+    {
+      "title": "Foster Carer Investment, Glasgow City Integration Joint Board, 24 June 2026 (Glasgow City HSCP)",
+      "url": "https://glasgowcity.hscp.scot/sites/default/files/publications/Item No 09 - Foster Carer Investment.pdf"
+    },
+    {
+      "title": "Interested in fostering or adoption? (Glasgow City HSCP, 26 August 2026)",
+      "url": "https://glasgowcity.hscp.scot/node/9978"
+    },
+    {
+      "title": "Call for Foster Carers: Glasgow needs more people like you (Glasgow City HSCP, 16 December 2025)",
+      "url": "https://glasgowcity.hscp.scot/node/9139"
+    },
+    {
+      "title": "Foster a child (Glasgow City Council)",
+      "url": "https://glasgow.gov.uk/article/17270/Foster-a-child"
+    },
+    {
+      "title": "Do you have a spare bedroom? (Glasgow City Council, May 2025)",
+      "url": "https://glasgow.gov.uk/article/12976/Do-you-have-a-spare-bedroom"
+    },
+    {
+      "title": "Scottish Recommended Allowance: information for carers and professionals (Scottish Government, updated 2 November 2026)",
+      "url": "https://www.gov.scot/publications/scottish-recommended-allowance-for-foster-and-kinship-carers-information-for-carers-and-professionals/"
+    },
+    {
+      "title": "Glasgow City foster carer allowance (Fostering Today)",
+      "url": "https://fosteringtoday.com/fostering-allowance/glasgow-city/"
+    }
   ]
 }
