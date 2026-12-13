@@ -889,9 +889,7 @@
     "name": "Dean & Cauvin Young People's Trust Fostering Service",
     "providerType": "independent_agency",
     "nation": "Scotland",
-    "areasServed": [
-      "East-Central Scotland (within 40 miles of Edinburgh city centre)"
-    ],
+    "areasServed": [],
     "address": {
       "line1": "68 St John's Road",
       "town": "Edinburgh",
