@@ -1,45 +1,23 @@
 {
   "slug": "dudley",
-  "updatedOn": "2026-12-02",
+  "updatedOn": "2026-12-14",
   "paragraphs": [
-    "Dudley Council runs its own fostering service, Fostering in Dudley, and children from the borough also live with independent agencies such as those shown above. During Foster Care Fortnight in May 2026 the council said more than 500 children were in care across the borough and that it had nearly 80 foster carers. It asked for at least 60 more people to come forward, to meet growing demand and so that children can stay in their own communities, close to their schools, friends and support networks.",
-    "In March 2026 the borough's mayor and mayoress, who began fostering in 2012 and have looked after more than 20 children, including teenagers and brothers and sisters they kept together, said they were going through assessment again to foster for the council. Their advice was to start with a conversation with the fostering team and a drop-in session, and to treat the assessment as an important part of the process even when it feels testing.",
-    "The council is clear that you do not need to own your home or live in a traditional family to foster. Its carers receive full training, financial support and ongoing guidance, and Fostering in Dudley offers support 24 hours a day, 365 days a year. You can reach the team through fosteringindudley.org.uk or on 01384 815833. Our Dudley pay page does not yet show 2026-27 rates, because we could not find a current published scale, so ask each service what it pays.",
-    "Dudley also works with its neighbours. With Sandwell, Walsall and Wolverhampton it formed Black Country Fostering, a regional partnership that gives people thinking about fostering one place for information and advice, runs an ambassador scheme so you can talk to experienced carers before you apply, and offers training and support to existing carers (blackcountryfostering.org.uk, 0800 923 3706). It is part of a national ambition for 10,000 more fostering places.",
-    "Fostering for Dudley means working with the team responsible for the borough's children, usually close to home. An agency recruits, trains and supports its own carers and takes referrals from councils, Dudley among them. Ask the council and two or three of the agencies above the same questions: what they pay, what training comes before and after approval, and who answers the phone at night. Our Sandwell, Walsall, Wolverhampton and West Midlands pages list more services nearby."
+    "Dudley Council runs its own fostering service, Fostering in Dudley, and the agencies listed above approve carers who look after children from the borough too. In May 2026, during Foster Care Fortnight, the council said more than 500 children were in care across the borough and that it had nearly 80 foster carers. It asked for at least 60 more people to come forward so that more of its children can grow up near their schools, friends and the people who support them.",
+    "That gap shows up elsewhere too. Ofsted's July 2026 inspection of Dudley's children's services noted that many children live outside Dudley because there are not enough homes for them locally, and that the council has a renewed focus on recruiting more foster carers and keeping the ones it has.",
+    "Since November 2026, people thinking about fostering in the borough can also start with Black Country Fostering, a partnership of Dudley, Sandwell, Walsall and Wolverhampton councils. It is one of the regional fostering hubs in the Department for Education's reform programme and part of a national aim of 10,000 more fostering places. The hub gives one point of contact for information and advice, an ambassador scheme so you can talk to experienced foster carers before applying, and training and support for carers once approved (blackcountryfostering.org.uk, 0800 923 3706).",
+    "Renters can apply, the council says, and so can people whose household is not a traditional family. Its carers get full training, financial support and guidance, with help available 24 hours a day, every day of the year. The borough's mayor and mayoress, who first fostered in 2012 and have cared for more than 20 children since, said in March 2026 that they were being assessed again to foster for the council. Their advice: begin with a chat with the fostering team or a drop-in session, and treat the assessment as important even when it feels testing. Fostering in Dudley is at fosteringindudley.org.uk or on 01384 815833.",
+    "Fostering for the council means looking after Dudley's own children, usually nearby. Agency carers are recruited and backed by the agency itself, which takes children from a number of councils, Dudley among them. Our Dudley pay page has no current council scale to show yet, so put the same questions to each service: the weekly payment, what training comes before and after approval, and who picks up the phone at night. Our Sandwell, Walsall, Wolverhampton and West Midlands pages list more services nearby."
   ],
   "sources": [
-    {
-      "title": "Dudley calls for 60 more foster carers as local heroes celebrated during Foster Care Fortnight (Dudley Council News, 22 May 2026)",
-      "url": "https://councilnews.dudley.gov.uk/news/dudley-calls-for-60-more-foster-carers-as-local-heroes-celebrated-during-foster-care-fortnight"
-    },
-    {
-      "title": "Dudley's mayor and mayoress encourage people to consider fostering (Dudley Council News, 24 March 2026)",
-      "url": "https://councilnews.dudley.gov.uk/news/dudleys-mayor-and-mayoress-encourage-people-to-consider-fostering"
-    },
-    {
-      "title": "Black Country councils join forces to recruit more foster carers (Express & Star)",
-      "url": "https://www.expressandstar.com/your-world/black-country-recruit-foster-carers-9348682"
-    },
-    {
-      "title": "Dudley foster carer pay (Fostering Today)",
-      "url": "https://fosteringtoday.com/fostering-allowance/dudley/"
-    },
-    {
-      "title": "Fostering Today: fostering agencies in Sandwell",
-      "url": "https://fosteringtoday.com/fostering-agencies/sandwell/"
-    },
-    {
-      "title": "Fostering Today: fostering agencies in Walsall",
-      "url": "https://fosteringtoday.com/fostering-agencies/walsall/"
-    },
-    {
-      "title": "Fostering Today: fostering agencies in Wolverhampton",
-      "url": "https://fosteringtoday.com/fostering-agencies/wolverhampton/"
-    },
-    {
-      "title": "Fostering Today: fostering agencies in West Midlands",
-      "url": "https://fosteringtoday.com/fostering-agencies/west-midlands/"
-    }
+    {"title": "Dudley calls for 60 more foster carers as local heroes celebrated during Foster Care Fortnight (Dudley Council News, 22 May 2026)", "url": "https://councilnews.dudley.gov.uk/news/dudley-calls-for-60-more-foster-carers-as-local-heroes-celebrated-during-foster-care-fortnight"},
+    {"title": "Inspection of Dudley local authority children's services, 6 to 17 July 2026 (Ofsted)", "url": "https://files.ofsted.gov.uk/v1/file/50309682"},
+    {"title": "Black Country councils join forces to recruit more foster carers (Express & Star, 13 November 2026)", "url": "https://www.expressandstar.com/your-world/black-country-recruit-foster-carers-9348682"},
+    {"title": "Black Country councils unite to establish regional fostering hub (Sandwell Children's Trust)", "url": "https://www.sandwellchildrenstrust.org/?p=64391"},
+    {"title": "Dudley's mayor and mayoress encourage people to consider fostering (Dudley Council News, 24 March 2026)", "url": "https://councilnews.dudley.gov.uk/news/dudleys-mayor-and-mayoress-encourage-people-to-consider-fostering"},
+    {"title": "Dudley foster carer pay (Fostering Today)", "url": "https://fosteringtoday.com/fostering-allowance/dudley/"},
+    {"title": "Fostering Today: fostering agencies in Sandwell", "url": "https://fosteringtoday.com/fostering-agencies/sandwell/"},
+    {"title": "Fostering Today: fostering agencies in Walsall", "url": "https://fosteringtoday.com/fostering-agencies/walsall/"},
+    {"title": "Fostering Today: fostering agencies in Wolverhampton", "url": "https://fosteringtoday.com/fostering-agencies/wolverhampton/"},
+    {"title": "Fostering Today: fostering agencies in West Midlands", "url": "https://fosteringtoday.com/fostering-agencies/west-midlands/"}
   ]
 }
