@@ -1,40 +1,52 @@
 {
   "slug": "lancaster",
-  "updatedOn": "2026-11-28",
+  "updatedOn": "2026-12-14",
   "paragraphs": [
-    "Lancaster sits within Lancashire County Council's area, so children in care from the city and the surrounding district are looked after by the council's own service, Foster for Lancashire, and by the independent agencies shown above. The council describes its service as local and not for profit, and says its children's services are rated good by Ofsted.",
-    "To foster with the council you need to be over 21 by the end of your assessment, to have a spare room for a child's sole use or plans for one, and to have lived in the UK for the last six months. It also asks for fluent spoken and written English, or a willingness to build it. Single, married, LGBT+ and retired applicants are all welcome. Smokers can only care for children over five and may not smoke indoors, and anyone working full time needs to be able to manage school runs and holidays.",
-    "Everyone takes the Skills to Foster course, and training groups begin before approval. The council's Fostering Academy gives an induction and resources before and after approval, and its mentoring scheme pairs each new carer with an experienced foster carer. Carers also have their own supervising social worker, help at any hour and an in-house therapeutic support team. Foster carers' own children are invited to a training programme of their own. The council pays extra for brothers and sisters placed together, children with additional needs and parent and child placements, and welcomes carers transferring from agencies or other councils.",
-    "Our Lancashire page covers the whole county, and our Morecambe, Preston and Blackpool pages cover nearby towns. Talk to the council and to two or three of the services above, and ask each what it pays, which children it most needs homes for and how it supports carers in the north of the county."
+    "Lancaster is in Lancashire County Council's area. Children in care from the city and its district can live with carers approved by Foster for Lancashire, the county's own service, or by one of the independent agencies listed here. The council calls its service local and not for profit, with local offices and a dedicated supervising social worker for each carer, and it says its children's services are rated good by Ofsted. Council carers look after Lancashire's children directly. Agency carers are assessed and guided by their agency, which takes on children at a council's request.",
+    "In its sufficiency strategy, updated in April 2023, the council counted 1,875 children in its care in March 2023. Of these, 1,211 were living in foster homes and 257 of them were with relatives or friends. Of the children with foster carers, 73% were living inside the county's boundaries. Homes were getting harder to find: the share of searches marked hard to find rose from 24% in 2019-20 to 39% in 2022-23. Children aged 11 and over made up 65% of those hard searches and brothers and sisters 16%. A new plan, agreed by Lancashire's cabinet on 10 July 2025, covers 2025 to 2028; one aim is to get more children into foster homes, including homes with the council's own carers.",
+    "To apply to the council you must be over 21 by the end of your assessment. You need a spare bedroom that only the child will use, to have lived in the UK for the past six months, and to speak fluent English or be willing to work on it. New carers join the Foster Carer Academy and have a mentor. Through the council's Fostering Communities Project, small groups of carers support each other locally, and face-to-face and online support groups run across the county. Each month, carers with a free room hear about two children waiting for a family at the council's New Beginnings sessions.",
+    "Extra payments are made for sibling groups, for a child with additional needs and for parent and child care. If you transfer from an agency with a Lancashire child already in your care, the council matches your current payment until that child turns 18 or moves on. We have not found Lancashire's current scale yet (our pay page for the county says so), so get weekly figures from each service on paper. The Morecambe, Lancashire, Preston, Blackpool, Cumbria and Westmorland and Furness pages cover nearby places."
   ],
   "sources": [
     {
-      "title": "Lancashire County Council: Foster for Lancashire",
+      "title": "Foster for Lancashire (Lancashire County Council)",
       "url": "https://www.lancashire.gov.uk/fostering/foster-for-lancashire"
     },
     {
-      "title": "Lancashire County Council: can I foster?",
-      "url": "https://www.lancashire.gov.uk/fostering/can-i-foster/"
+      "title": "Children Looked After Sufficiency Strategy 2021-2024, April 2023 update (Lancashire County Council)",
+      "url": "https://www.lancashire.gov.uk/council/strategies-policies-plans/children-education-and-families/children-looked-after-sufficiency-strategy"
     },
     {
-      "title": "Lancashire County Council: Fostering Academy and mentoring",
-      "url": "https://www.lancashire.gov.uk/fostering/foster-for-lancashire/benefits-and-support/fostering-mentoring-academy/"
+      "title": "New plan approved for improving homes for children in care in Lancashire (11 July 2025)",
+      "url": "https://news.lancashire.gov.uk/news/new-plan-approved-for-improving-homes-for-children-in-care-in-lancashire"
     },
     {
-      "title": "Fostering Today: fostering agencies in Lancashire",
-      "url": "https://fosteringtoday.com/fostering-agencies/lancashire/"
+      "title": "Foster carers needed in Lancashire for older children and teenagers (Lancashire County Council)",
+      "url": "https://news.lancashire.gov.uk/news/foster-carers-needed-in-lancashire-for-older-children-and-teenagers"
+    },
+    {
+      "title": "Call for more Lancashire foster carers (Lancashire County Council)",
+      "url": "https://news.lancashire.gov.uk/news/call-for-more-lancashire-foster-carers"
+    },
+    {
+      "title": "Transferring from another agency (Lancashire County Council)",
+      "url": "https://www.lancashire.gov.uk/fostering/foster-with-us/transferring-from-another-agency/"
+    },
+    {
+      "title": "Groups and keeping in touch (Lancashire County Council)",
+      "url": "https://lancashire.gov.uk/fostering/foster-for-lancashire/benefits-and-support/groups-and-keeping-in-touch"
+    },
+    {
+      "title": "Matching with foster carers (Lancashire County Council)",
+      "url": "https://www.lancashire.gov.uk/fostering/foster-for-lancashire/benefits-and-support/matching-with-foster-carers"
+    },
+    {
+      "title": "Lancashire foster carer allowance (Fostering Today)",
+      "url": "https://fosteringtoday.com/fostering-allowance/lancashire/"
     },
     {
       "title": "Fostering Today: fostering agencies in Morecambe",
       "url": "https://fosteringtoday.com/fostering-agencies/morecambe/"
-    },
-    {
-      "title": "Fostering Today: fostering agencies in Preston",
-      "url": "https://fosteringtoday.com/fostering-agencies/preston/"
-    },
-    {
-      "title": "Fostering Today: fostering agencies in Blackpool",
-      "url": "https://fosteringtoday.com/fostering-agencies/blackpool/"
     }
   ]
 }
