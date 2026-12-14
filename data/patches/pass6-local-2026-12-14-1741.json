@@ -1,0 +1,14 @@
+[
+  {
+    "id": "alliance-foster-care",
+    "areasServed": ["Bedfordshire", "Cambridgeshire", "Luton", "Peterborough", "Hertfordshire"],
+    "sources": [
+      {
+        "url": "https://assets.ctfassets.net/qgpn44y3rm46/4HGqJV2HkdQk3DPKsIKH3A/3cd849424fdab9e2b73ad8af7a11776b/Alliance_Foster_Care_-_Statement_of_Purpose_-_June_2026.pdf",
+        "retrievedOn": "2026-12-14",
+        "supports": ["areasServed"]
+      }
+    ],
+    "notes": "Alliance Foster Care Statement of Purpose (April 2026), Introduction: provides a service to children and their foster carers 'across parts of the East Midlands and Home Counties. This includes;' Bedfordshire, Buckinghamshire, Cambridgeshire, Luton, Milton Keynes, Northamptonshire, Peterborough, Hertfordshire. Buckinghamshire, Milton Keynes and Northamptonshire held back for now (Where you stand emails booked for those pages; rule C) and kept in a team_log hand-off. Northampton/Collingtree and Oundle are office addresses only and are not added."
+  }
+]
