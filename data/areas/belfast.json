@@ -1,18 +1,41 @@
 {
   "slug": "belfast",
-  "updatedOn": "2026-12-01",
+  "updatedOn": "2026-12-14",
   "paragraphs": [
-    "In Northern Ireland, children in care are the responsibility of the five Health and Social Care Trusts, and in Belfast that is the Belfast Health and Social Care Trust. Foster carers for the Trusts are recruited through HSC NI Adoption and Foster Care, which has teams in each Trust area and offers short-term, long-term, emergency and short break fostering, short breaks for disabled children and supported lodgings. The Trust's service is shown above with the independent agencies that list Belfast as an area they cover. Fostering with the Trust means caring for local children with Trust social workers supporting you; an agency recruits, trains and supports its own carers for children the Trusts ask it to place.",
-    "The need is rising. Department of Health figures show 4,188 children and young people in care in Northern Ireland at 31 March 2025, the highest number since the Children (Northern Ireland) Order 1995 came in, and 84% of them lived with foster carers. At that date there were 2,868 carers recruited by the Trusts and 261 with independent services. During 2024/25 the Trusts completed 422 fostering assessments, while 336 of their carers were de-registered. The Fostering Network says Northern Ireland needs 300 more foster carers.",
-    "According to nidirect there is no maximum age for fostering, and you can apply whether you are single or in a couple, have children of your own or not, are working or not, own or rent, and whatever your race, religion or sexuality. The assessment starts with training and a written application, then a GP medical, AccessNI and social services checks, references and a social worker's assessment of you and your family, before a fostering panel makes its recommendation. You can withdraw at any stage.",
-    "Trust carers are paid an allowance for each child every 28 days, with extra for birthdays and Christmas and an additional payment where a child has additional needs. Each carer has a supervising social worker, out-of-hours help comes from the Regional Emergency Social Work Service, and the Trust pays for membership of The Fostering Network, which includes legal insurance, and Fosterline NI offers advice on weekdays. Belfast carers have their own learning and development programme for September 2026 to June 2027, a monthly support and development group and a monthly group for kinship carers.",
-    "Speak to the Trust and to two or three of the services above, and ask each how it trains and supports carers before you choose. The Northern Ireland page lists services that cover the rest of the country."
+    "In Northern Ireland, children in care are the responsibility of the five Health and Social Care Trusts, and in Belfast that is the Belfast Health and Social Care Trust. Its carers are recruited, assessed and trained through HSC NI Adoption and Foster Care, with a local fostering team in each Trust area, for short-term, long-term and emergency fostering, short breaks (including for disabled children) and supported lodgings. You will find the Trust's service on this page next to the independent agencies that work in the city. Fostering with the Trust means caring for local children with Trust social workers beside you; agency carers are recruited and supervised by the agency and take children the Trusts refer.",
+    "The need has grown. The Department of Health's figures for 31 March 2025 show 4,188 children and young people in care in Northern Ireland, the most since the Children (Northern Ireland) Order 1995 came in, with 84% in foster care. That day the Trusts had 2,868 carers and independent services 261. During 2024/25 the Trusts made 947 initial home visits and completed 422 assessments, while 336 of their carers de-registered. The Fostering Network says 300 more carers are needed, that carer numbers have fallen overall since 2021, and that the number of children in care has risen by 46% in ten years.",
+    "According to nidirect nobody is too old to foster, and you can apply whether you are single or in a couple, with or without children of your own, working or not, owning or renting, whatever your race, religion or sexuality. After some training you apply, have a GP medical, AccessNI and social services checks and give references, and a social worker assesses you and your family before a fostering panel considers the application. You can withdraw at any point.",
+    "Trust carers receive allowances every 28 days, with extra for birthdays and Christmas. Each has a supervising social worker, out-of-hours help comes from the Regional Emergency Social Work Service, membership of The Fostering Network is paid for them, and Fosterline NI gives advice on weekday mornings. In Belfast there is a monthly support and development group, a monthly kinship carers' group, and a development programme with courses such as Foundations for Attachment, Therapeutic Crisis Intervention in Families and online evenings for men who foster.",
+    "To start, call HSC NI Adoption and Foster Care on 0800 0720 137 and compare a few of the services listed here on the training and support each gives. The Northern Ireland page lists services across the rest of the country."
   ],
   "sources": [
-    { "title": "Foster care (Belfast Health and Social Care Trust)", "url": "https://belfasttrust.hscni.net/service/foster-care/" },
-    { "title": "Becoming a foster or kinship foster carer (nidirect)", "url": "https://www.nidirect.gov.uk/articles/becoming-foster-kinship-foster-carer" },
-    { "title": "Foster carer support (HSC NI Adoption and Foster Care)", "url": "https://adoptionandfostercare.hscni.net/fostercare/foster-carer-support/" },
-    { "title": "Publication of Children's Social Care Statistics for Northern Ireland 2024/25 (Department of Health, 16 October 2025)", "url": "https://www.health-ni.gov.uk/news/publication-childrens-social-care-statistics-northern-ireland-202425" },
-    { "title": "Children facing growing instability as hundreds more foster carers needed in Northern Ireland (The Fostering Network)", "url": "https://www.thefosteringnetwork.org.uk/news/fcf26-ni-press-release/" }
+    {
+      "title": "Foster care (Belfast Health and Social Care Trust)",
+      "url": "https://belfasttrust.hscni.net/service/foster-care/"
+    },
+    {
+      "title": "Becoming a foster or kinship foster carer (nidirect)",
+      "url": "https://www.nidirect.gov.uk/articles/becoming-foster-kinship-foster-carer"
+    },
+    {
+      "title": "Foster carer support (HSC NI Adoption and Foster Care)",
+      "url": "https://adoptionandfostercare.hscni.net/fostercare/foster-carer-support/"
+    },
+    {
+      "title": "Belfast Trust foster carer development programme (HSC NI Adoption and Foster Care)",
+      "url": "https://adoptionandfostercare.hscni.net/wp-content/uploads/2026/08/BHSCT-Training-Programme-2026-27.pdf"
+    },
+    {
+      "title": "Publication of Children's Social Care Statistics for Northern Ireland 2024/25 (Department of Health, 16 October 2025)",
+      "url": "https://www.health-ni.gov.uk/news/publication-childrens-social-care-statistics-northern-ireland-202425"
+    },
+    {
+      "title": "Children facing growing instability as hundreds more foster carers needed in Northern Ireland (The Fostering Network)",
+      "url": "https://www.thefosteringnetwork.org.uk/news/fcf26-ni-press-release/"
+    },
+    {
+      "title": "Annual Foster Care Fortnight launched (HSC NI Adoption and Foster Care)",
+      "url": "https://adoptionandfostercare.hscni.net/annual-foster-care-fortnight-launched/"
+    }
   ]
 }
