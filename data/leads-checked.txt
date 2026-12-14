@@ -763,3 +763,10 @@ recheck bespoke-fostering-agency, 2026-12-14 am, not confirmed (bespokefostering
 recheck nfa-wales, 2026-12-14 am, not confirmed (no NFA Cymru page on its own domain came up in search)
 recheck national-fostering-agency-london-south, 2026-12-14 am, not confirmed (no London South office page came up; London North page redirect could not be opened)
 recheck integrated-services-programme-isp-chesham, 2026-12-14 am, not confirmed (enquiries@ispfostering.org.uk not on home, Southampton, FAQ pages or Sussex SoP)
+recheck kent-county-council-fostering, 2026-12-14 pm, confirmed kentfostering@kent.gov.uk on news.kent.gov.uk "Urgent need for foster carers in Kent" (13 May 2025); kent.gov.uk adoption-and-fostering page: no address
+recheck fostering-solutions-oundle, 2026-12-14 pm, confirmed admineast@fosteringsolutions.com on nationalfosteringgroup.co.uk/fostering-solutions/oundle/ contact section (nfa.co.uk office page redirects there)
+recheck active-care-solutions, 2026-12-14 pm, not confirmed (activecaresolutions.co.uk home and FAQ pages: phone and enquiry form only; info@ not seen)
+recheck fitzgerald-fostering-and-consultancy, 2026-12-14 pm, not confirmed as enquiry address (enquiries@fitzgeraldfostering.co.uk only on privacy policy as Data Protection Officer contact, page dated Jan 2024; contact and home pages: phone and form only)
+recheck barnardos-cymru-fostering, 2026-12-14 pm, confirmed bcafs@barnardos.org.uk as service contact email in Barnardo's Cymru Annual Return 2025/2026 PDF on barnardos.org.uk; Wales SoP Sept 2025: phone only
+recheck isp-southampton, 2026-12-14 pm, sussex@ispfostering.org.uk is the address given for ISP Hampshire & Dorset (Ashurst, Southampton) in the ISP Sussex SoP reviewed April 2025 on ispfostering.org.uk; no separate Southampton address published; enquiries@ not in it
+recheck foster-with-gateshead, 2026-12-14 pm, fosteringteam@gateshead.gov.uk confirmed on fostering privacy notice (article 8459); recruitment page (article 14089) address is hidden by email protection and could not be read this run, so fostering@ not confirmed today; queue row left unchanged
