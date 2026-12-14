@@ -1,44 +1,20 @@
 {
   "slug": "flintshire",
-  "updatedOn": "2026-11-27",
+  "updatedOn": "2026-12-14",
   "paragraphs": [
-    "Flintshire's council fostering service is Foster Wales Flintshire, based at the county offices on Chapel Street in Flint. It is the council's own not-for-profit service and one of the 22 council teams in the Foster Wales network. Children across the county are looked after by its carers and by the services shown above.",
-    "The council says there are children of every age in Flintshire who need a family, and that it wants children to stay in their own communities and keep their cultural backgrounds. Fostering can last a few nights, a few weeks or much longer. It also looks for Next Steps carers, who help a child or young person move from a children's home into family life, and carers who work full time can offer short breaks instead. Flintshire runs the Mockingbird model, in which a group of fostering households supports one another like an extended family, and it has done so for six years.",
-    "Foster Wales Flintshire says there is no upper age limit. You can rent or own your home, be single or married, be in work or not, and your ethnicity and sexual orientation make no difference. Pets are considered as part of the assessment, and if you smoke you will not be able to foster younger children but can still foster. You will need a spare room. The first step is an enquiry or an information pack, followed if you want by an informal call.",
-    "The council has not published current rates for Flintshire carers that we could check, so ask each service for its allowance, fee and extras in writing. Our North Wales, Wrexham and Conwy pages cover nearby areas; talk to Foster Wales Flintshire and one or two of the services above before you decide."
+    "Foster Wales Flintshire is Flintshire County Council's own fostering service, based at the County Offices on Chapel Street in Flint. It is one of the 22 council fostering services in Wales that make up the Foster Wales network, all of them not for profit, and children across the county are cared for by its carers and by the services shown above.",
+    "Flintshire publishes its pay. The child's weekly allowance is £213 to £265.52, depending on the child's age, and a payment for skills of £65 to £461 a week is added according to your experience, how long you have fostered and the kind of fostering you do. There are also payments for the child's birthday, religious holidays and mileage, and the service provides equipment such as baby or bedroom furniture when it is needed. The page gives no year for these figures, so ask for the current rates when you enquire. For comparison, Foster Wales says the child's allowance paid by councils across Wales averages £208 to £260 a week.",
+    "Carers have a supervising social worker or support worker, support around the clock, training, peer support and social events, and their respite entitlement is paid. Flintshire offers a 50% reduction in council tax, a Blue Light Card and, for council employees, five extra days of annual leave. Every Welsh council has also signed the Foster Wales National Commitment, a shared package of training, support and rewards.",
+    "Alongside everyday fostering, the service looks for Next Steps carers, who help a child move from a children's home into family life. If you would like to talk to someone who already fosters, it runs informal Cuppa with a Carer sessions.",
+    "Our North Wales, Wrexham and Conwy pages cover nearby areas. Talk to Foster Wales Flintshire and one or two of the services above, and compare training, support and pay before you decide."
   ],
   "sources": [
-    {
-      "title": "Foster Wales Flintshire",
-      "url": "https://flintshire.fosterwales.gov.wales/"
-    },
-    {
-      "title": "Foster Wales Flintshire: how fostering works",
-      "url": "https://flintshire.fosterwales.gov.wales/how-it-works/"
-    },
-    {
-      "title": "Foster Wales Flintshire: why foster with us",
-      "url": "https://flintshire.fosterwales.gov.wales/why-choose-us"
-    },
-    {
-      "title": "Foster Wales Flintshire: who can foster",
-      "url": "https://flintshire.fosterwales.gov.wales/en/who-can-foster/"
-    },
-    {
-      "title": "Flintshire County Council: fostering",
-      "url": "https://www.flintshire.gov.uk/en/Resident/Social-Services/Childrens-Social-Services/Fostering/Fostering.aspx"
-    },
-    {
-      "title": "Fostering Today: fostering agencies in North Wales",
-      "url": "https://fosteringtoday.com/fostering-agencies/north-wales/"
-    },
-    {
-      "title": "Fostering Today: fostering agencies in Wrexham",
-      "url": "https://fosteringtoday.com/fostering-agencies/wrexham/"
-    },
-    {
-      "title": "Fostering Today: fostering agencies in Conwy",
-      "url": "https://fosteringtoday.com/fostering-agencies/conwy/"
-    }
+    {"title": "Foster Wales Flintshire: how we support you", "url": "https://flintshire.fosterwales.gov.wales/support-and-fostering-allowance-in-flintshire/"},
+    {"title": "Foster Wales Flintshire", "url": "https://flintshire.fosterwales.gov.wales/"},
+    {"title": "Foster Wales Flintshire: how fostering works", "url": "https://flintshire.fosterwales.gov.wales/how-it-works/"},
+    {"title": "Foster Wales: fostering allowances and support in Wales", "url": "https://fosterwales.gov.wales/fostering-allowances-and-support-in-wales/"},
+    {"title": "Fostering Today: fostering agencies in North Wales", "url": "https://fosteringtoday.com/fostering-agencies/north-wales/"},
+    {"title": "Fostering Today: fostering agencies in Wrexham", "url": "https://fosteringtoday.com/fostering-agencies/wrexham/"},
+    {"title": "Fostering Today: fostering agencies in Conwy", "url": "https://fosteringtoday.com/fostering-agencies/conwy/"}
   ]
 }
