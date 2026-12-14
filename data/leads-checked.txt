@@ -748,3 +748,18 @@ recheck capstone-foster-care-south-west, 2026-12-08 pm, none found (as above)
 recheck capstone-foster-care-uk-london, 2026-12-08 pm, none found (as above)
 recheck outset-fostering-agency, 2026-12-08 pm, none found (search returned only ICO, Ofsted and directories)
 recheck 1st-affinity-fostering-services, 2026-12-08 pm, none found (search returned only directories and a 2023 Care Inspectorate Wales return, not own site)
+recheck brighter-futures-for-children-reading, 2026-12-14 am, confirmed foster@reading.gov.uk on readingfostering.co.uk (run by Reading Borough Council; home, FAQ and how-does-it-work footers) but labelled "Existing enquiries"/"Already fostering with us"; new enquiries go to info@lafosteringse.org.uk (regional hub, not own domain; not added)
+recheck isp-southampton, 2026-12-14 am, confirmed sussex@ispfostering.org.uk only in ISP Sussex statement of purpose PDF on ispfostering.org.uk (reviewed June 2023; lists ISP Hampshire & Dorset with it); site pages: phone and form only
+recheck foster-with-bucks, 2026-12-14 am, confirmed fostering@buckinghamshire.gov.uk in Foster with Bucks information pack v.2 PDF (media.buckinghamshire.gov.uk); web pages: form and phone only
+recheck foster-with-gateshead, 2026-12-14 am, confirmed fosteringteam@gateshead.gov.uk on gateshead.gov.uk fostering privacy notice (article 8459); recruitment page (article 14089) gives fostering@gateshead.gov.uk instead (not added: provider already queued)
+recheck brighton-and-hove-city-council-fostering, 2026-12-14 am, confirmed fosteringrecruitment@brighton-hove.gov.uk in council fostering booklet PDF (update Dec 2025); contact page: no address
+recheck stockport-council-fostering, 2026-12-14 am, confirmed fosteringstockport@stockport.gov.uk on stockport.gov.uk/transferring-to-us
+recheck foster-care-associates-eastern, 2026-12-14 am, confirmed contactus@thefca.co.uk only in FCA Eastern statement of purpose PDF (April 2024) on thefca.co.uk; home page: phone and form only
+recheck quarriers-fostering, 2026-12-14 am, confirmed fostering@quarriers.org.uk on quarriers fostering page (main.carers.quarriers.org.uk/how-we-help/fostering)
+recheck sparks-fostering, 2026-12-14 am, confirmed apply@sparksfostering.org on sparksfostering.org home page
+recheck national-fostering-agency-north-west, 2026-12-14 am, confirmed nfanwadmin@nfa.co.uk on nationalfosteringgroup.co.uk NFA North West page
+recheck clifford-house-fostering, 2026-12-14 am, not confirmed (site now cliffordhousefostering.com; contact page: phone, form, chat; no email; info@cliffordhousefostering.co.uk not seen)
+recheck bespoke-fostering-agency, 2026-12-14 am, not confirmed (bespokefostering.co.uk home and why-bespoke pages: phone and form; info@ not seen; only a marketing contractor's named address, not used)
+recheck nfa-wales, 2026-12-14 am, not confirmed (no NFA Cymru page on its own domain came up in search)
+recheck national-fostering-agency-london-south, 2026-12-14 am, not confirmed (no London South office page came up; London North page redirect could not be opened)
+recheck integrated-services-programme-isp-chesham, 2026-12-14 am, not confirmed (enquiries@ispfostering.org.uk not on home, Southampton, FAQ pages or Sussex SoP)
