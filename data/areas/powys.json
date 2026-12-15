@@ -1,11 +1,12 @@
 {
   "slug": "powys",
-  "updatedOn": "2026-11-27",
+  "updatedOn": "2026-12-15",
   "paragraphs": [
-    "Powys covers a large rural area in the middle of Wales, and its council fostering service, Foster Wales Powys, is run from County Hall in Llandrindod Wells with offices in Newtown and Brecon. It is one of the 22 not-for-profit council fostering services in the Foster Wales network. Children from Welshpool, Newtown, Brecon, Llandrindod Wells and the villages in between are looked after by its carers and by the services shown above.",
-    "The council says anyone with a spare bedroom can apply. There is no upper age limit, you can be single, married or in a civil partnership, and renting or working full time does not rule you out. Care ranges from a few hours a week or a weekend to a year or longer, and new carers can be paired with a mentor in their first months after approval.",
-    "Foster Wales Powys publishes its pay in detail. It describes a child's allowance of £250 a week, depending on age, and a carer's fee of between £250 and £1,164 a week, depending on experience and the type of fostering, with extra payments for birthdays, religious festivals, mileage and equipment. It also offers retainer payments between placements, a family leisure pass, free parking in council car parks, Cadw membership, paid membership of The Fostering Network, and five days' extra leave for council staff who foster. A full-time team member gives carers financial advice, and two more support carers' own children.",
-    "The Welsh minimum allowance for 2026-27 runs from £208 to £260 a week depending on the child's age, so ask every service what it pays above that. Our Wales page explains the national picture, and our Wrexham, Monmouthshire and Carmarthenshire pages cover nearby areas. Talk to Foster Wales Powys and one or two of the services above before you decide."
+    "Powys covers a large rural stretch of mid Wales, so where a foster home is matters a great deal: it can decide whether a child keeps the same school and friends. The council's own service is Foster Wales Powys, one of the 22 not-for-profit council services in the Foster Wales network, with fostering offices in Newtown and Brecon. The services shown above also look for carers here.",
+    "The council is trying to keep more children close to home. In October 2026 it reported that the share of its fostering placements made with its own carers had risen from 54% to 63% in a year. It also runs five children's homes with 13 beds between them, and is renovating a home in Brecon to offer two specialist places for disabled children.",
+    "To foster with the council you need to be an adult with a spare bedroom. There is no upper age limit, you can rent or own, and you can be single, married or in a civil partnership. A full-time job does not rule you out, and nor does being out of work. Fostering can mean a few hours a week, a weekend or a much longer stay.",
+    "Foster Wales Powys describes a child's allowance of £250 a week, depending on age, plus a carer's fee of £250 to £1,164 a week that depends on experience and the type of fostering. The page gives no year, so check the current amounts. It also lists payments for birthdays, religious holidays and mileage, a retainer between placements, a family leisure pass and free parking in council car parks. One member of the team gives carers advice on money matters. For comparison, the Welsh minimum allowance for 2026-27 runs from £208 to £260 a week.",
+    "The council's enquiry line is 0800 22 30 627. In such a big county, ask each service how far away its nearest social worker and support group are. Our Shropshire, Herefordshire and Ceredigion pages cover places over the border."
   ],
   "sources": [
     {
@@ -17,36 +18,32 @@
       "url": "https://powys.fosterwales.gov.wales/how-it-works"
     },
     {
-      "title": "Foster Wales Powys: support and allowance",
+      "title": "Foster Wales Powys: support and fostering allowance",
       "url": "https://powys.fosterwales.gov.wales/support-and-fostering-allowance-in-powys/"
-    },
-    {
-      "title": "Foster Wales Powys: support and rewards",
-      "url": "https://powys.fosterwales.gov.wales/support-and-rewards/"
     },
     {
       "title": "Foster Wales Powys: who can foster",
       "url": "https://powys.fosterwales.gov.wales/?p=126"
     },
     {
+      "title": "Powys County Council: more children staying closer to home thanks to expanded care services (14 October 2026)",
+      "url": "https://en.powys.gov.uk/article/23558/More-children-staying-closer-to-home-thanks-to-expanded-Powys-care-services"
+    },
+    {
       "title": "Foster Wales: guide to foster carer pay",
-      "url": "https://fosterwales.gov.wales/?p=1021"
+      "url": "https://fosterwales.gov.wales/guide-to-foster-carer-pay/"
     },
     {
-      "title": "Fostering Today: fostering agencies in Wales",
-      "url": "https://fosteringtoday.com/fostering-agencies/wales/"
+      "title": "Fostering Today: fostering agencies in Shropshire",
+      "url": "https://fosteringtoday.com/fostering-agencies/shropshire/"
     },
     {
-      "title": "Fostering Today: fostering agencies in Wrexham",
-      "url": "https://fosteringtoday.com/fostering-agencies/wrexham/"
+      "title": "Fostering Today: fostering agencies in Herefordshire",
+      "url": "https://fosteringtoday.com/fostering-agencies/herefordshire/"
     },
     {
-      "title": "Fostering Today: fostering agencies in Monmouthshire",
-      "url": "https://fosteringtoday.com/fostering-agencies/monmouthshire/"
-    },
-    {
-      "title": "Fostering Today: fostering agencies in Carmarthenshire",
-      "url": "https://fosteringtoday.com/fostering-agencies/carmarthenshire/"
+      "title": "Fostering Today: fostering agencies in Ceredigion",
+      "url": "https://fosteringtoday.com/fostering-agencies/ceredigion/"
     }
   ]
 }

@@ -1,44 +1,49 @@
 {
   "slug": "chorley",
-  "updatedOn": "2026-12-03",
+  "updatedOn": "2026-12-15",
   "paragraphs": [
-    "In Chorley, the council fostering service is run by Lancashire County Council as Foster for Lancashire, alongside the independent agencies shown above. The county holds talk-to-the-team events in the Chorley and West Lancashire area, and its next online information evening is on Tuesday 15 December 2026.",
-    "For Foster Care Fortnight 2026 the council said its greatest need is for carers who can keep brothers and sisters together and for carers of teenagers. Its statement of purpose also names older children, children with additional needs, children stepping down from residential care, and parents with their babies. It offers short-term, long-term, emergency, short-break, respite and parent and child homes, and aims to finish an assessment within four months of it starting.",
-    "You need to be over 21 and live in or near Lancashire, with a spare room for the child's sole use; you do not need to own your home or have formal qualifications. Smokers can foster children aged five and over. Every applicant takes a three-day Skills to Foster course, and the Fostering Academy pairs new carers with an experienced mentor through assessment and the first year. Approved carers have a supervising social worker, round-the-clock support, local offices and an in-house therapeutic support team.",
-    "The county's allowances page, which does not say which year its rates cover, says newly approved carers can expect between £424.95 and £558.55 a week for each child, with a welcome payment of £1,215.26 after two months and extra payments for groups of three or more brothers and sisters. Our Lancashire allowance page records that we have not found a dated current scale, so confirm the figures with the council. Speak to it and two or three of the services above, and compare support, training and pay."
+    "Chorley has a borough council, but fostering is run by the county. Lancashire County Council's service, Foster for Lancashire, approves and supports its own carers in the town and the villages around it, and the independent agencies shown above recruit here too.",
+    "For Foster Care Fortnight in May 2026 the county said it was looking above all for people who can keep brothers and sisters together and for carers of teenagers. Its figures for agency homes point the same way: more than half of its requests are for children aged 11 and over, and 14% of those made between April 2024 and March 2025 were for sibling groups. If you have room for two or three children, or are drawn to older ones, say so early.",
+    "You need to be over 21, live in or close to Lancashire and have a spare room for the child's sole use. Smokers can foster children aged five and over. Preparation is a three-day Skills to Foster course at County Hall in Preston. The county says an assessment takes at least six visits, some of them online, and it aims to finish within four months of starting. A mentor who already fosters supports you through your first year, and you have a supervising social worker and round-the-clock help.",
+    "From 1 April 2026 newly approved county carers can expect between £424.95 and £558.55 a week for each child, depending on the child's age and needs. There are extra payments for birthdays, religious festivals and holidays, and for taking a sibling group. We have not found a breakdown by age on its website, so ask for one.",
+    "The county holds regular information evenings, usually online from 6.30pm to 8.30pm; its events page has the next date, or you can ring 0300 019 0200. Compare what it offers with two or three of the services above. Our Preston and Lancashire pages cover the wider area."
   ],
   "sources": [
     {
-      "title": "Foster for Lancashire (Lancashire County Council)",
-      "url": "https://www.lancashire.gov.uk/fostering/foster-for-lancashire"
+      "title": "Lancashire County Council: Foster for Lancashire",
+      "url": "https://www.lancashire.gov.uk/fostering/foster-for-lancashire/"
     },
     {
-      "title": "Foster Care Fortnight (Lancashire County Council)",
-      "url": "https://lancashire.gov.uk/fostering/information-and-events/foster-care-fortnight/"
-    },
-    {
-      "title": "Fostering service statement of purpose (Lancashire County Council)",
-      "url": "https://www.lancashire.gov.uk/council/strategies-policies-plans/children-education-and-families/fostering-statement-of-purpose-2023-26"
-    },
-    {
-      "title": "Fostering information pack (Lancashire County Council)",
-      "url": "https://www.lancashire.gov.uk/media/969509/10576-fostering-info-packa4_25.pdf"
-    },
-    {
-      "title": "Foster carer allowances and rewards (Lancashire County Council)",
-      "url": "https://www.lancashire.gov.uk/fostering/foster-for-lancashire/benefits-and-support/money/foster-carer-allowances-and-rewards/"
-    },
-    {
-      "title": "Community events (Lancashire County Council)",
-      "url": "https://www.lancashire.gov.uk/fostering/information-and-events/community-events"
-    },
-    {
-      "title": "Information and events (Lancashire County Council)",
+      "title": "Lancashire County Council: fostering information and events",
       "url": "https://lancashire.gov.uk/fostering/information-and-events/"
     },
     {
-      "title": "Lancashire fostering allowance (Fostering Today)",
-      "url": "https://fosteringtoday.com/fostering-allowance/lancashire/"
+      "title": "Lancashire County Council: Foster Care Fortnight 2026",
+      "url": "https://lancashire.gov.uk/fostering/information-and-events/foster-care-fortnight/"
+    },
+    {
+      "title": "Lancashire County Council: agency foster care market position statement (2025)",
+      "url": "https://www.lancashire.gov.uk/media/963464/lancashire-fostering-market-position-statement-april-2025.pdf"
+    },
+    {
+      "title": "Lancashire County Council: fostering statement of purpose",
+      "url": "https://www.lancashire.gov.uk/council/strategies-policies-plans/children-education-and-families/fostering-statement-of-purpose-2023-26"
+    },
+    {
+      "title": "Lancashire County Council: fostering information pack",
+      "url": "https://www.lancashire.gov.uk/media/969509/10576-fostering-info-packa4_25.pdf"
+    },
+    {
+      "title": "Lancashire County Council: fostering payments",
+      "url": "https://lancashire.gov.uk/fostering/foster-for-lancashire/benefits-and-support/money/"
+    },
+    {
+      "title": "Fostering Today: fostering agencies in Preston",
+      "url": "https://fosteringtoday.com/fostering-agencies/preston/"
+    },
+    {
+      "title": "Fostering Today: fostering agencies in Lancashire",
+      "url": "https://fosteringtoday.com/fostering-agencies/lancashire/"
     }
   ]
 }

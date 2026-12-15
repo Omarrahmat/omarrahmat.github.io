@@ -1,28 +1,29 @@
 {
   "slug": "east-of-england",
-  "updatedOn": "2026-11-27",
+  "updatedOn": "2026-12-15",
   "paragraphs": [
-    "The East of England is a region, not a single council. It takes in Norfolk, Suffolk, Essex, Hertfordshire, Cambridgeshire and Bedfordshire, along with Peterborough, Luton, Southend-on-Sea and Thurrock. Children in care are looked after by each of those councils' fostering services and by independent agencies such as the services shown above, many of which take carers from across the region.",
-    "Eleven councils now recruit together through Foster East, which opened on 29 May 2024 with Department for Education funding: Bedford Borough, Cambridgeshire, Central Bedfordshire, Essex, Hertfordshire, Luton, Norfolk, Peterborough, Southend-on-Sea, Suffolk and Thurrock. Its advisers take calls from 8am to 8pm every day, you can talk to someone who already fosters, and your enquiry is passed to your own council. At the launch the councils said more than 7,000 children were in care across the region, with around 150 more coming into care each month, and Suffolk said it particularly needed carers for children aged 11 and over. Carers already with an agency can also transfer to their council through the hub.",
-    "Every fostering service must pay at least the government's minimum allowance. For 6 April 2026 to 5 April 2027 the rest of England rates run from £176 a week for a baby to £267 for a 16 or 17 year old, and the higher South East rates from £195 to £298; ask your council which applies. Most councils pay more and add a carer's fee. Our pay pages show, for example, that Suffolk's child allowance for 2026-27 runs from £187 to £274 a week before any fee, and we also publish what Luton, Central Bedfordshire and Thurrock pay.",
-    "For local detail, start with the page for your county or town, such as Essex, Norfolk, Suffolk, Hertfordshire, Cambridgeshire, Bedfordshire or Peterborough, then speak to your council and to two or three of the services above."
+    "The East of England is a region rather than one council, so the first thing to settle is which council you live under. Eleven are responsible for children in care here: Norfolk, Suffolk, Essex, Hertfordshire, Cambridgeshire, Peterborough, Luton, Bedford Borough, Central Bedfordshire, Southend-on-Sea and Thurrock. Each has its own foster carers, and independent agencies such as the services shown above also look for carers across the region.",
+    "All eleven recruit together through Foster East, which opened in May 2024 with Department for Education funding. The councils say more than 7,000 children are in care across the region and more than 150 more come into care each month. You can ring 0330 024 1177 from 8am to 8pm on weekdays or 9am to 5pm on Saturdays, and Foster East says approval and a first match usually take around six months. Carers who are with an agency can also use it to ask about moving to their council.",
+    "In the south-west of the region, Bedford Borough, Central Bedfordshire and Luton won government backing in 2026 for a closer partnership that will take people from first enquiry to training and support. They aim for 478 foster places between them by 2028/29.",
+    "Pay varies from one council to the next. The government minimum for 2026-27 runs from £176 to £267 a week in most of England and from £195 to £298 at the South East rate, so ask which applies where you live. Suffolk's child allowance is £187 to £274 a week, with a fee on top from Level 2 of its scheme. Thurrock quotes one combined figure, from £415 to £516 a week at its standard rate. Our pay pages for those two councils, Luton and Central Bedfordshire set out the detail.",
+    "For local need and contacts, go to our page for your area: Essex, Norfolk, Suffolk, Hertfordshire, Cambridgeshire, Bedfordshire, Luton or Peterborough."
   ],
   "sources": [
     {
-      "title": "Suffolk County Council: East of England local authorities collaborate to appeal for more foster families",
-      "url": "https://suffolk.gov.uk/council-and-democracy/council-news/east-of-england-local-authorities-collaborate-to-appeal-for-more-foster-families-to-work-with-their-council"
+      "title": "Foster East",
+      "url": "https://www.fostereast.gov.uk/"
     },
     {
-      "title": "Local Government Lawyer: eleven local authorities join forces in bid to recruit more foster carers (30 May 2024)",
-      "url": "https://www.localgovernmentlawyer.co.uk/child-protection/392-children-protection-news/57535-eleven-local-authorities-join-forces-in-bid-to-recruit-more-foster-carers"
+      "title": "Improvement East: Foster East",
+      "url": "https://improvementeast.org.uk/foster-east/"
     },
     {
-      "title": "Peterborough City Council: East of England local authorities collaborate to appeal for more foster families",
-      "url": "https://www.peterborough.gov.uk/news/east-of-england-local-authorities-collaborate-to-appeal-for-more-foster-families-to-work-with-their-local-council"
+      "title": "Central Bedfordshire Council: East of England local authorities collaborate to appeal for more foster families (29 May 2024)",
+      "url": "https://www.centralbedfordshire.gov.uk/news/2024/east-england-local-authorities-collaborate-appeal-more-foster-families-work-their-council"
     },
     {
-      "title": "Luton Borough Council: Foster East, Luton and Bedfordshire",
-      "url": "https://www.luton.gov.uk/health-social-care/children-young-people-families/adoption-fostering/fostering/foster-east"
+      "title": "Central Bedfordshire Council: councils secure government backing for new fostering hub (2026)",
+      "url": "https://www.centralbedfordshire.gov.uk/news/2026/bedfordshire-councils-secure-government-backing-new-fostering-hub"
     },
     {
       "title": "GOV.UK: help with the cost of fostering",
@@ -33,16 +34,16 @@
       "url": "https://fosteringtoday.com/fostering-allowance/suffolk/"
     },
     {
+      "title": "Fostering Today: what Thurrock Council pays foster carers",
+      "url": "https://fosteringtoday.com/fostering-allowance/thurrock/"
+    },
+    {
       "title": "Fostering Today: what Luton Borough Council pays foster carers",
       "url": "https://fosteringtoday.com/fostering-allowance/luton/"
     },
     {
       "title": "Fostering Today: what Central Bedfordshire Council pays foster carers",
       "url": "https://fosteringtoday.com/fostering-allowance/central-bedfordshire/"
-    },
-    {
-      "title": "Fostering Today: what Thurrock Council pays foster carers",
-      "url": "https://fosteringtoday.com/fostering-allowance/thurrock/"
     },
     {
       "title": "Fostering Today: fostering agencies in Essex",
@@ -67,6 +68,10 @@
     {
       "title": "Fostering Today: fostering agencies in Bedfordshire",
       "url": "https://fosteringtoday.com/fostering-agencies/bedfordshire/"
+    },
+    {
+      "title": "Fostering Today: fostering agencies in Luton",
+      "url": "https://fosteringtoday.com/fostering-agencies/luton/"
     },
     {
       "title": "Fostering Today: fostering agencies in Peterborough",

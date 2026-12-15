@@ -1,32 +1,49 @@
 {
   "slug": "bedfordshire",
-  "updatedOn": "2026-12-02",
+  "updatedOn": "2026-12-15",
   "paragraphs": [
-    "Bedfordshire has no single county fostering service. Bedford Borough Council, Central Bedfordshire Council and Luton Borough Council each approve and support their own foster carers, and the independent agencies shown above also place children across the county. Our pages for Bedford, Central Bedfordshire and Luton list the services in each, and our Central Bedfordshire and Luton allowance pages show what those two councils pay.",
-    "The three councils have secured government backing for a joint fostering hub, Foster East – Bedfordshire and Luton, which is to handle the whole journey from first enquiry through assessment, approval, training and support. It is part of the national aim of 10,000 more foster places by April 2029, and the councils plan to raise foster capacity across their area to 478 places by 2028/29. Until the hub is running, enquiries go to each council's own fostering team.",
-    "Bedford Borough has brought in the Mockingbird model, developed by The Fostering Network and funded by the Department for Education, in which an experienced hub home carer supports a group of satellite families with sleepovers, advice and monthly coffee mornings and outings. It launched its third constellation in February 2026, when the first two were supporting 19 families. Bedford carers also get a supervising social worker, a buddy carer, Skills to Foster training, free membership of The Fostering Network and the Bedfordshire Foster Care Association, and free gym and swimming at BETTER centres for the household. Its carers can look after children up to 18, or from five to 18 if anyone in the home smokes or vapes.",
-    "Bedford Borough's fostering team is at the Christmas Tree Festival at St Paul's Church in Bedford until Sunday 6 December, and holds an online information evening on 15 December; call 01234 718718. Talk to your council and to two or three of the agencies above before you apply."
+    "Bedfordshire has no single county fostering service. Bedford Borough Council, Central Bedfordshire Council and Luton Council each approve and support their own foster carers, and the independent agencies shown above also look after children across the county. Our pages for Bedford, Central Bedfordshire and Luton list the services in each.",
+    "The three councils already bring their recruitment together as Foster East – Luton and Bedfordshire, on 01582 547 633 from 8am to 8pm every day. In 2026 they won government backing to take this further, with a hub covering everything from first enquiry through assessment and approval to training and support. They aim to reach 478 foster places between them by 2028/29. While it is being developed, each council's own fostering page is still the place to start.",
+    "In Bedford Borough you need to be over 21, with a spare bedroom for any child over three. Carers are approved for children up to 18, or from five to 18 if anyone at home smokes or vapes. The council uses the Mockingbird model, in which an experienced carer's home becomes the hub for a group of foster families and offers sleepovers and day care. Its third group launched in February 2026, when the first two were supporting 19 families. Carers also get a buddy who already fosters, free membership of The Fostering Network, and free gym and swimming for the household at BETTER centres.",
+    "Pay differs between neighbours. Central Bedfordshire lists a child allowance of £189 to £278 a week plus a fee of £100, rising to £175 after two years. Luton lists £189 to £288 plus a fee of £145.90 in the first year, rising to £259.13 after five. Neither council's page names the year, so confirm the figures. Bedford Borough pays both an allowance and a fee, and can tell you its current rates on 01234 718718.",
+    "Bedford has held an online information session on most last Tuesdays of the month in 2026, from 7pm to 8pm; ring for the next date."
   ],
   "sources": [
     {
-      "title": "Bedfordshire councils secure government backing for new fostering hub (Central Bedfordshire Council)",
+      "title": "Central Bedfordshire Council: councils secure government backing for new fostering hub (2026)",
       "url": "https://www.centralbedfordshire.gov.uk/news/2026/bedfordshire-councils-secure-government-backing-new-fostering-hub"
     },
     {
-      "title": "Bedford Borough celebrates third Mockingbird constellation (Bedford Borough Council, February 2026)",
+      "title": "Luton Council: Foster East, Luton and Bedfordshire",
+      "url": "https://www.luton.gov.uk/health-social-care/children-young-people-families/adoption-fostering/fostering/foster-east"
+    },
+    {
+      "title": "Bedford Borough Council: third Mockingbird constellation (19 February 2026)",
       "url": "https://www.bedford.gov.uk/news/2026/bedford-borough-celebrates-third-mockingbird-constellation"
     },
     {
-      "title": "Foster carer support (Bedford Borough Council)",
+      "title": "Bedford Borough Council: foster carer support",
       "url": "https://www.bedford.gov.uk/social-care-and-health/fostering/foster-carer-support"
     },
     {
-      "title": "Types of fostering (Bedford Borough Council)",
+      "title": "Bedford Borough Council: types of fostering",
       "url": "https://www.bedford.gov.uk/social-care-and-health/fostering/types-fostering"
     },
     {
-      "title": "Fostering information events (Bedford Borough Council)",
+      "title": "Bedford Borough Council: who can foster",
+      "url": "https://www.bedford.gov.uk/social-care-and-health/fostering/who-can-foster"
+    },
+    {
+      "title": "Bedford Borough Council: fostering information events",
       "url": "https://www.bedford.gov.uk/social-care-and-health/fostering/fostering-information-events"
+    },
+    {
+      "title": "Fostering Today: what Central Bedfordshire Council pays foster carers",
+      "url": "https://fosteringtoday.com/fostering-allowance/central-bedfordshire/"
+    },
+    {
+      "title": "Fostering Today: what Luton Borough Council pays foster carers",
+      "url": "https://fosteringtoday.com/fostering-allowance/luton/"
     }
   ]
 }
