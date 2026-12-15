@@ -1,28 +1,57 @@
 {
   "slug": "cornwall",
-  "updatedOn": "2026-12-01",
+  "updatedOn": "2026-12-15",
   "paragraphs": [
-    "Cornwall Council runs its own fostering service for Cornwall and the Isles of Scilly, and children in care here may also live with the independent agencies shown above. The council says it has a real shortage of foster carers: at any one time around 30 children and young people in Cornwall need a place to call home. It has asked in particular for carers for babies and younger children, teenagers and brothers and sisters who need to stay together, as well as short-break carers for disabled children.",
-    "First enquiries go through Fostering South West, the regional recruitment hub, which answers early questions and then puts you in touch with the council's own team. To foster for the council you need to be over 21 and have your own home, rented or owned. You can be single, live in a flat or be LGBTQ+, and the council says you need flexibility in your life to fit around a child's needs. Carers receive training, financial allowances and support around the clock.",
-    "Cornwall has been building Mockingbird support networks, in which a group of local foster families is linked to an experienced carer in a hub home. The fourth network was launched in the east of the county around Liskeard, joining three already running, and the council has said two more are planned for 2026 with a dedicated Mockingbird team.",
-    "Pay, training and support differ between services, so compare what the council offers with two or three of the agencies above, and ask each how they support carers in your part of Cornwall, from the Tamar to Penwith."
+    "Around 665 children were in care in Cornwall in August 2026, the council's cabinet member for children wrote that month, and about two-thirds of them lived with foster carers, many within their wider family. Up to 40 children and young people may need a foster home at any one time. Ofsted's figures, reported by the Cornish Times, put the number of mainstream fostering households approved by the council at 175 at the end of March 2025, with 10 newly approved during the year.",
+    "The council says plainly that it is short of carers. Its appeals have asked for homes for brothers and sisters, teenagers, babies and younger children, for short-break carers for disabled children, and for a smaller number of families for children who arrive in the country alone. On 31 March 2025 Cornwall was caring for 47 of those unaccompanied children.",
+    "The council fosters for the Isles of Scilly as well, and planned a fostering event on the islands in March 2026. Enquiries start with Fostering South West, a partnership of 15 councils, on 0300 456 0120, which then links you with Cornwall's own team. The council asks that you are over 21 and have a spare room; a rented home or a flat is fine. To foster a child under five you must have been smoke-free and vape-free for at least six months.",
+    "Distance matters in a long county, and one answer has been Mockingbird, where six to ten fostering families gather round an experienced carer's hub home. Cornwall's first group began in November 2024. The fourth, for seven families and 16 children in the east, was launched near Liskeard, and the council said two more would follow.",
+    "Foster for Cornwall Council and the council's social workers assess you, support you and place Cornish children with you. Join one of the agencies shown above and its staff do the assessing and supporting, while councils, Cornwall's included, ask it to find homes for their children. We looked for the council's current pay scale and did not find one published, as our Cornwall pay page explains. Ask each service for its weekly figures in writing, how often someone would visit you, and how far you would travel for training. If you live near the Tamar, look at the Plymouth and Devon pages too."
   ],
   "sources": [
     {
-      "title": "Foster (Cornwall Council)",
+      "title": "Foster (Cornwall Council, updated 20 November 2026)",
       "url": "https://www.cornwall.gov.uk/fostering"
+    },
+    {
+      "title": "Are you ready to foster? (Cornwall Council, updated 11 August 2026)",
+      "url": "https://www.cornwall.gov.uk/health-and-social-care/childrens-services/adoption-and-fostering-in-cornwall-and-the-isles-of-scilly/foster/are-you-ready-to-foster"
+    },
+    {
+      "title": "Cllr Hilary Frank, cabinet member for children, on Mockingbird and children in care (Cornish Times, 23 August 2026)",
+      "url": "https://www.cornish-times.co.uk/opinion/councillor-for-saltash-essa-hilary-frank-speaks-on-the-importance-of-a-cup-in-the-cupboard-for-a-child-in-care-in-this-weeks-in-my-view-column-939640"
+    },
+    {
+      "title": "Fostering households in Cornwall, Ofsted figures (Cornish Times, 4 December 2025)",
+      "url": "https://www.cornish-times.co.uk/news/more-than-a-dozen-households-cease-fostering-in-cornwall-858252"
+    },
+    {
+      "title": "Unaccompanied children cared for in Cornwall, Department for Education figures (The Voice, 28 November 2025)",
+      "url": "https://www.voicenewspapers.co.uk/news/more-lone-asylum-seeking-children-being-cared-for-in-cornwall-856186"
+    },
+    {
+      "title": "Launch of Cornwall's fourth Mockingbird support network (Cornwall Council)",
+      "url": "https://www.cornwall.gov.uk/council-news/together-for-families/launch-of-cornwall-s-fourth-mockingbird-support-network-for-foster-families/"
     },
     {
       "title": "Appeal for more foster carers in Cornwall (Cornwall Council)",
       "url": "https://www.cornwall.gov.uk/council-news/together-for-families/more-together-for-families-news-stories/appeal-for-more-foster-carers-in-cornwall/"
     },
     {
-      "title": "Launch of Cornwall's fourth Mockingbird support network for foster families (Cornwall Council)",
-      "url": "https://www.cornwall.gov.uk/council-news/together-for-families/launch-of-cornwall-s-fourth-mockingbird-support-network-for-foster-families/"
+      "title": "Could you foster in Cornwall? (CornishStuff, 14 October 2026)",
+      "url": "https://cornishstuff.com/children-schools-families/could-you-foster-in-cornwall-the-myths-ruling-people-out/"
     },
     {
-      "title": "Can you help give a child a place to call home? (Cornwall Council)",
-      "url": "https://www.cornwall.gov.uk/council-news/together-for-families/more-together-for-families-news-stories/can-you-help-give-a-child-a-place-to-call-home/"
+      "title": "Fostering event on 17 March 2026 (Council of the Isles of Scilly)",
+      "url": "https://scilly.gov.uk/node/5863"
+    },
+    {
+      "title": "Fostering services in Cornwall, market engagement notice (Find a Tender, September 2025)",
+      "url": "https://www.find-tender.service.gov.uk/Notice/060061-2025"
+    },
+    {
+      "title": "Cornwall foster carer allowance (Fostering Today)",
+      "url": "https://fosteringtoday.com/fostering-allowance/cornwall/"
     }
   ]
 }
