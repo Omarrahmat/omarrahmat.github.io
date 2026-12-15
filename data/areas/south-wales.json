@@ -1,29 +1,41 @@
 {
   "slug": "south-wales",
-  "updatedOn": "2026-11-27",
+  "updatedOn": "2026-12-15",
   "paragraphs": [
-    "South Wales is not one council area. It takes in Cardiff, Newport, Swansea and the Valleys, from Monmouthshire and Torfaen in the east to Neath Port Talbot in the west. Each council runs its own fostering team under the Foster Wales name, such as Foster Wales Cardiff, Foster Wales Caerphilly or Foster Wales Rhondda Cynon Taff, and independent agencies such as the services shown above also take carers here.",
-    "Foster Wales is the national network of the 22 local authority fostering teams in Wales, all of them not for profit. When it launched, the councils said Wales needed around 550 new foster carers every year. In June 2026 the Welsh Government said all 22 teams were working to a shared plan for 2026 to 2028.",
-    "Wales is also changing who can provide foster care. Since 1 April 2026 no new profit-making fostering provider can register in Wales; new services must be run by a council or by a not-for-profit body approved by the Welsh Government. Existing profit-making providers may carry on, but from 1 April 2027 they cannot approve new foster carers unless they have become not for profit. If you are looking at an agency, ask how it is set up and what this means for its carers.",
-    "Foster Wales's own guide to pay puts the weekly allowance in Wales for 2026-27 at usually around £229 for children under four, rising to £260 for young people over 16. Services can pay more, and most add a fee for the carer, so ask each one for its full figures.",
-    "For local detail, see our pages for Cardiff, Newport, Swansea, Bridgend, Caerphilly, Rhondda Cynon Taf and Monmouthshire, and our Wales page, then talk to your council's Foster Wales team and to two or three of the services above."
+    "South Wales is not one council area. It runs from Monmouthshire and Torfaen in the east, through Newport, Cardiff and the Valleys, to Neath Port Talbot and Swansea in the west. Each council has its own fostering team working under the Foster Wales name, and the independent agencies shown above also take carers in the region.",
+    "Welsh Government figures for 31 March 2026 show how fostering is shared out. Rhondda Cynon Taf had 241 fostering households with its council, Swansea 216 and Cardiff 214, counting relatives and friends who foster a child they already know. Cardiff also had 124 households with independent agencies, while Merthyr Tydfil, a much smaller area, had 40 with the council and 14 with agencies.",
+    "What councils pay differs from one to the next. Cardiff's team lists a child's allowance of £208 to £260 a week by age and a carer's fee of £200. The Vale of Glamorgan lists the same allowance with a fee of £176 to £308. Swansea gives an allowance of £246 to £298 and adds half off council tax. None of these pages says which year its figures cover, so ask for the current rates. Bridgend announced in February 2026 that its carers would receive a payment worth half their council tax bill, along with free leisure centre membership.",
+    "The rules for agencies are changing too. Since 1 April 2026 no new profit-making fostering provider can register in Wales. From 1 April 2027 existing ones will not be able to approve new foster carers unless they have become not for profit, though they can go on running their current services. If you are thinking of joining an agency, ask how it is set up and what it plans to do.",
+    "Our pages for Cardiff, Newport, Swansea, Bridgend, the Vale of Glamorgan, Caerphilly, Rhondda Cynon Taf and Merthyr Tydfil have more local detail, and our Wales page covers the whole country."
   ],
   "sources": [
     {
-      "title": "Foster Wales: find the Foster Wales team in your local area",
-      "url": "https://fosterwales.gov.wales/your-local-authority/"
+      "title": "Welsh Government: removing profit from the care of children who are looked after, third report (July 2026)",
+      "url": "https://www.gov.wales/sites/default/files/publications/2026-07/removing-profit-from-care-for-looked-after-children-third-report_0.pdf"
     },
     {
-      "title": "Foster Wales: local authorities come together to boost number of foster carers in Wales",
-      "url": "https://fosterwales.gov.wales/local-authorities-come-together-to-boost-number-of-foster-carers-in-wales/"
+      "title": "Welsh Government: removing profit newsletter, November 2026",
+      "url": "https://gov.wales/removing-profit-care-children-looked-after-newsletter-november-2026-html"
     },
     {
-      "title": "Foster Wales: guide to foster carer pay",
-      "url": "https://fosterwales.gov.wales/?p=1021"
-    },
-    {
-      "title": "Welsh Government: removing profit from the care of children looked after, newsletter June 2026",
+      "title": "Welsh Government: removing profit newsletter, June 2026",
       "url": "https://www.gov.wales/node/76959"
+    },
+    {
+      "title": "Foster Wales Cardiff: support and fostering allowance",
+      "url": "https://cardiff.fosterwales.gov.wales/support-and-fostering-allowance-in-cardiff/"
+    },
+    {
+      "title": "Foster Wales Vale of Glamorgan: how we support you",
+      "url": "https://valeofglamorgan.fosterwales.gov.wales/?p=936"
+    },
+    {
+      "title": "Foster Wales Swansea: support and fostering allowance",
+      "url": "https://swansea.fosterwales.gov.wales/support-and-fostering-allowance-in-swansea/"
+    },
+    {
+      "title": "Bridgend County Borough Council: package of benefits for foster carers (February 2026)",
+      "url": "https://bridgend.gov.uk/news/local-authority-foster-carers-offered-unique-package-of-benefits-in-new-retention-and-recruitment-drive/"
     },
     {
       "title": "Fostering Today: fostering agencies in Cardiff",
@@ -42,6 +54,10 @@
       "url": "https://fosteringtoday.com/fostering-agencies/bridgend/"
     },
     {
+      "title": "Fostering Today: fostering agencies in the Vale of Glamorgan",
+      "url": "https://fosteringtoday.com/fostering-agencies/vale-of-glamorgan/"
+    },
+    {
       "title": "Fostering Today: fostering agencies in Caerphilly",
       "url": "https://fosteringtoday.com/fostering-agencies/caerphilly/"
     },
@@ -50,8 +66,8 @@
       "url": "https://fosteringtoday.com/fostering-agencies/rhondda-cynon-taf/"
     },
     {
-      "title": "Fostering Today: fostering agencies in Monmouthshire",
-      "url": "https://fosteringtoday.com/fostering-agencies/monmouthshire/"
+      "title": "Fostering Today: fostering agencies in Merthyr Tydfil",
+      "url": "https://fosteringtoday.com/fostering-agencies/merthyr-tydfil/"
     },
     {
       "title": "Fostering Today: fostering agencies in Wales",
