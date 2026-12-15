@@ -1,0 +1,126 @@
+[
+  {
+    "id": "foster-care-values",
+    "areasServed": [
+      "Conwy",
+      "Denbighshire",
+      "Flintshire",
+      "Wrexham",
+      "Gwynedd"
+    ],
+    "sources": [
+      {
+        "url": "https://www.fostercarevalues.com/",
+        "retrievedOn": "2026-12-15",
+        "supports": [
+          "areasServed"
+        ]
+      },
+      {
+        "url": "https://www.fostercarevalues.com/about-us",
+        "retrievedOn": "2026-12-15",
+        "supports": [
+          "areasServed"
+        ]
+      }
+    ],
+    "notes": "Foster Care Values' own website describes itself (page description on its home and About us pages) as an independent foster care agency covering Conwy, Denbighshire, Flintshire, Wrexham and Gwynedd. Kinmel Bay is its office address only."
+  },
+  {
+    "id": "orange-grove-fostercare-yorkshire",
+    "areasServed": [
+      "South Yorkshire",
+      "Doncaster",
+      "Sheffield",
+      "Rotherham",
+      "Barnsley",
+      "Scunthorpe",
+      "West Yorkshire",
+      "Leeds",
+      "Kirklees",
+      "York",
+      "Harrogate",
+      "Bradford",
+      "Huddersfield",
+      "Halifax",
+      "Wakefield",
+      "East Riding of Yorkshire",
+      "North Lincolnshire",
+      "Hull",
+      "Grimsby"
+    ],
+    "sources": [
+      {
+        "url": "https://www.orangegrovefostercare.co.uk/regions/doncaster/",
+        "retrievedOn": "2026-12-15",
+        "supports": [
+          "areasServed"
+        ]
+      },
+      {
+        "url": "https://www.orangegrovefostercare.co.uk/regions/leeds/",
+        "retrievedOn": "2026-12-15",
+        "supports": [
+          "areasServed"
+        ]
+      },
+      {
+        "url": "https://www.orangegrovefostercare.co.uk/regions/beverley/",
+        "retrievedOn": "2026-12-15",
+        "supports": [
+          "areasServed"
+        ]
+      }
+    ],
+    "notes": "Orange Grove's own Doncaster, Leeds and Beverley team pages (its Yorkshire service): the Doncaster page says it supports foster families across South Yorkshire including Doncaster, Sheffield, Rotherham, Scunthorpe and Barnsley; the Leeds page names West Yorkshire, Leeds, Kirklees, York, Harrogate, Bradford, Huddersfield, Halifax, Wakefield and Barnsley; the Beverley page names the East Riding, North Lincolnshire, Hull and Grimsby. Only places in the body sentences are used, not the list repeated on all three pages."
+  },
+  {
+    "id": "orange-grove-fostercare-three-shires",
+    "areasServed": [
+      "Bedfordshire",
+      "Oxfordshire",
+      "Cambridgeshire",
+      "Bedford",
+      "Northampton",
+      "Oxford",
+      "High Wycombe",
+      "Watford",
+      "Stevenage",
+      "Cambridge",
+      "Norwich",
+      "Peterborough",
+      "St Albans",
+      "Aylesbury",
+      "Corby",
+      "Norfolk"
+    ],
+    "sources": [
+      {
+        "url": "https://www.orangegrovefostercare.co.uk/regions/milton-keynes/",
+        "retrievedOn": "2026-12-15",
+        "supports": [
+          "areasServed"
+        ]
+      }
+    ],
+    "notes": "Orange Grove's own Milton Keynes page, which links the Three Shires (SC485761) Ofsted report and statement of purpose: supports foster families across Milton Keynes, Bedford, Northampton, Oxford, High Wycombe, Watford, Stevenage, Cambridge, Norwich, Peterborough; opening line names Bedfordshire, Buckinghamshire, Northamptonshire, Oxfordshire, Cambridgeshire and Lincolnshire; Areas we cover list adds Aylesbury, Corby, Norfolk and St Albans. Milton Keynes, Buckinghamshire, Northamptonshire and Lincolnshire held back (Where you stand emails booked; rule C)."
+  },
+  {
+    "id": "orange-grove-fostercare-southern-counties",
+    "areasServed": [
+      "Aldershot",
+      "Windsor",
+      "Maidenhead"
+    ],
+    "sources": [
+      {
+        "url": "https://www.orangegrovefostercare.co.uk/regions/bracknell-forest/",
+        "retrievedOn": "2026-12-15",
+        "supports": [
+          "areasServed"
+        ]
+      }
+    ],
+    "notes": "Orange Grove's own Bracknell Forest page, led by its Southern Counties team: supports families across Berkshire including Slough, Maidenhead, Woodley and Reading, and families fostering in Wokingham, Windsor, Aldershot, Basingstoke, Farnborough and Woking. Bracknell Forest is named only as a training centre and is not added."
+  }
+]
