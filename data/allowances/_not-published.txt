@@ -109,7 +109,7 @@ foster-wales-torfaen, 2026-11-02, page gives only an allowance range with no age
 foster-with-bucks, 2026-11-02, financial support page states no year and its new-carer ranges do not match its own tables
 rutland-county-council-fostering, 2026-11-02, support-payments page states no year and its allowances are below the 2026-27 national minimum
 middlesbrough-council-fostering, 2026-11-02, Foster with North East page gives only annual examples, no scale or year
-south-tyneside-council-fostering, 2026-11-02, how-much-you-will-get-paid page states no year and its allowances are below the 2026-27 national minimum
+south-tyneside-council-fostering, 2026-12-15, re-check (hand-off 1171): pay page now shows allowances £176/£182/£201/£227/£267 (equal to the 2026-27 England minimum) and skills fees £250/£350/£450 at Levels 2-4, but the council names no year or effective date; not published
 st-helens-borough-council-fostering, 2026-11-02, only payments guide found is dated February 2021
 wokingham-borough-council-fostering, 2026-11-02, foster-carer page gives fee levels dated 2023 and no allowance figures
 city-of-edinburgh-council-fostering, 2026-11-02, May 2026 news gives 2026-27 fees but not the council's own allowance figures
