@@ -1,31 +1,40 @@
 {
   "slug": "north-of-england",
-  "updatedOn": "2026-11-26",
+  "updatedOn": "2026-12-16",
   "paragraphs": [
-    "The North of England is not one council area. It covers three English regions, the North East, the North West, and Yorkshire and the Humber, and children in care there are looked after by dozens of county, city and borough councils as well as by the independent agencies shown above, which take carers from across the north.",
-    "Several northern councils now recruit together. Foster with North East brings together twelve councils: Darlington, Durham, Gateshead, Hartlepool, Middlesbrough, Newcastle, Northumberland, North Tyneside, Redcar and Cleveland, South Tyneside, Stockton-on-Tees and Sunderland. It was the government's first pilot for regional recruitment, running since the end of 2023, and acts as the first stop for anyone thinking of fostering, passing them to their local council and supporting them through the application. After its first year, Sunderland reported more than 850 enquiries and an average of 4.8 months from application to approval. In the North West, Foster with Us does the same for Blackburn with Darwen, Blackpool, Lancashire, Cumberland, and Westmorland and Furness.",
-    "Every fostering service in the north must pay at least the national minimum allowance for the rest of England. For April 2026 to April 2027 that is £176 a week for a child aged 0 to 2, £182 for 3 to 4, £201 for 5 to 10, £227 for 11 to 15 and £267 for 16 to 17.",
-    "For local detail, start with the page for your own area: our North East England, North West England and Yorkshire pages, and town and county pages such as Newcastle, Sunderland, Greater Manchester and Lancashire. Then speak to your council and to two or three of the services above."
+    "Across the North of England, who you ring first about fostering for a council depends on where you live, because many councils now share one enquiry service. Independent agencies, including those shown above, take enquiries directly and often cover several council areas.",
+    "In the North East, all twelve councils from Northumberland to Redcar and Cleveland use Foster with North East. In its first year, to October 2024, it heard from more than 850 people and said it took an average of 4.8 months from application to approval. In Lancashire and Cumbria, Foster with Us covers Lancashire, Blackpool, Blackburn with Darwen, Cumberland, and Westmorland and Furness (0300 019 0200). Foster for Greater Manchester covers all ten councils there (0300 303 0321). Foster4 covers eight in Cheshire and Merseyside, including Liverpool, Wirral and Warrington (0345 646 0098). In Yorkshire, start with your own council.",
+    "Ofsted's latest figures show the two sides of fostering moving differently. In the year to 31 March 2026, the number of mainstream fostering households with independent agencies rose by 7% in the North West, and by 7% in the North East, Yorkshire and the Humber taken together. With councils it fell by 3% in the North East, Yorkshire and the Humber, and by less than 1% in the North West. Mainstream means carers who are not the child's relatives or friends, and agencies are counted by where their head office is.",
+    "Councils are also starting to plan homes for children together. Regional care cooperatives have been set up or approved for the North East, Greater Manchester, and Cheshire and Merseyside. The government's list shows none yet for Yorkshire.",
+    "The national minimum allowance is the same across the North. For 2026-27 it is £176 a week for a child under three, £182 at three or four, £201 from five to ten, £227 from 11 to 15 and £267 at 16 or 17. Many services add a fee for the carer, so compare totals. For local detail, see our North East England, North West England and Yorkshire pages, or go straight to Newcastle, Sunderland, Greater Manchester, Lancashire or Leeds."
   ],
   "sources": [
     {
-      "title": "Sunderland City Council: trailblazing fostering hub celebrates its first birthday",
+      "title": "Ofsted: fostering in England, 1 April 2025 to 31 March 2026, main findings",
+      "url": "https://www.gov.uk/government/statistics/fostering-in-england-1-april-2025-to-31-march-2026/main-findings-fostering-in-england-1-april-2025-to-31-march-2026"
+    },
+    {
+      "title": "Sunderland City Council: fostering hub celebrates its first birthday (15 October 2024)",
       "url": "https://icm.sunderland.gov.uk/article/33059/Trailblazing-fostering-hub-celebrates-its-first-birthday"
     },
     {
-      "title": "Durham County Council: a new fostering name for the region, Foster with North East",
-      "url": "https://durham.gov.uk/article/30283/A-new-fostering-name-for-the-region-Foster-with-North-East"
+      "title": "Lancashire County Council: new hub launches to recruit foster carers (15 July 2024)",
+      "url": "https://news.lancashire.gov.uk/news/new-hub-launches-to-recruit-foster-carers"
     },
     {
-      "title": "Department for Education: Foster with North East pathfinder hub evaluation reports",
-      "url": "https://www.gov.uk/government/publications/foster-with-north-east-pathfinder-hub-evaluation-reports"
+      "title": "Greater Manchester Combined Authority: Foster for Greater Manchester",
+      "url": "https://greatermanchester-ca.gov.uk/what-we-do/children-and-young-people/foster-for-greater-manchester"
     },
     {
-      "title": "Foster with Us: Blackburn with Darwen, Blackpool, Cumberland, Lancashire County, Westmorland and Furness",
-      "url": "https://www.astronautjobs.com/company/4372/foster-with-us-blackburn-with-darwen-blackpool-cumberland-lancashire-county-westmorland-and-furness"
+      "title": "Foster4: fostering in Halton",
+      "url": "https://www.foster4.co.uk/halton/"
     },
     {
-      "title": "GOV.UK: help with the cost of fostering",
+      "title": "Department for Education: regional care cooperatives (August 2026)",
+      "url": "https://www.gov.uk/government/publications/regional-care-cooperatives/regional-care-cooperatives"
+    },
+    {
+      "title": "GOV.UK: help with the cost of fostering (weekly allowances 2026 to 2027)",
       "url": "https://www.gov.uk/support-for-foster-carers/help-with-the-cost-of-fostering"
     },
     {
@@ -55,6 +64,10 @@
     {
       "title": "Fostering Today: fostering agencies in Lancashire",
       "url": "https://fosteringtoday.com/fostering-agencies/lancashire/"
+    },
+    {
+      "title": "Fostering Today: fostering agencies in Leeds",
+      "url": "https://fosteringtoday.com/fostering-agencies/leeds/"
     }
   ]
 }

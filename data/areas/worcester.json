@@ -1,16 +1,21 @@
 {
   "slug": "worcester",
-  "updatedOn": "2026-11-28",
+  "updatedOn": "2026-12-16",
   "paragraphs": [
-    "Children in care from Worcester are looked after by Worcestershire County Council's fostering service, Worcestershire Children First Fostering, which covers the whole county including the city, and by the independent agencies shown above.",
-    "The council asks that carers are at least 21, the legal minimum, with no upper age limit as long as a medical shows you are fit to foster. You should have a spare bedroom, although a baby can share your room until the age of two, and a good level of spoken and written English. Renting is fine with the owner's permission, and applicants can be single or in any relationship, working, out of work or retired, of any faith or none, and disabled. Minor convictions can be considered. Full-time work needs a flexible employer, though buddy fostering, which gives regular breaks to other foster families, can fit around a full-time job. The council says the assessment takes four to six months.",
-    "Alongside short-term, long-term and respite care, the council offers parent and child placements and specialist fostering for children currently living in residential homes. Carers are paid fees and allowances, with retainer payments between children, 14 days' paid holiday a year and half pay for a further 14 days where needed. They also get 24-hour emergency support, a dedicated fostering social worker, monthly support groups and family activities, Fostertalk membership, a year's free leisure access and then half-price passes at the county's nine Freedom Leisure sites.",
-    "Our Worcestershire page covers the whole county, and our Kidderminster and Herefordshire pages cover nearby areas. Speak to the council and to two or three of the services above, and ask each what it pays, which children it most needs homes for and how it supports carers once a child arrives."
+    "The easiest way to ask about fostering in Worcester is in person. The county council's team, Worcestershire Fostering, holds a drop-in at St Helen's Church on Fish Street, from 10am to 2pm, with a foster carer there to talk to. The 2027 dates are 22 January, 26 February, 19 March, 16 April, 14 May, 11 June and 9 July. The church has no parking, but there are public car parks nearby. You can also ring 0800 028 2158.",
+    "Worcester is one of five places in the county with a regular support group for the council's carers. The council is a not-for-profit service and tries to match a child with one of its own carers first. It turns to independent agencies, such as those shown above, when none of its carers is right for that child.",
+    "You must be at least 21, and there is no upper age limit. A spare bedroom is needed unless you are caring for a baby under two. Tenants can foster with the owner's permission. Children under five, and those with conditions such as asthma, are not matched with carers who smoke or vape. Minor convictions do not rule you out, but they need to be discussed.",
+    "If you work full time, look at buddy fostering. You would care for a child who lives with another foster family, usually for at least one weekend a month and a week in the summer holidays. The council also has carers for short stays, long-term homes, parents with babies, and children ready to move out of a children's home.",
+    "Preparation training takes about 20 hours over four sessions. Once approved, carers have emergency support day and night, 14 days' paid holiday, monthly family activities and half-price entry at nine leisure centres run by Freedom Leisure. Ask the council and the agencies what they pay now, and how often their carers in Worcester meet. Our Worcestershire, Kidderminster, Herefordshire and Gloucestershire pages cover the surrounding area."
   ],
   "sources": [
     {
-      "title": "Worcestershire County Council: could I foster?",
-      "url": "https://www.worcestershire.gov.uk/worcestershire-children-first-fostering/could-i-foster"
+      "title": "Worcestershire County Council: fostering drop-in events",
+      "url": "https://www.worcestershire.gov.uk/council-services/childrens-social-care/worcestershire-fostering/fostering-drop-events"
+    },
+    {
+      "title": "Worcestershire County Council: who we are at Worcestershire Fostering",
+      "url": "https://cms.worcestershire.gov.uk/council-services/childrens-social-care/worcestershire-fostering/who-are-we-worcestershire-fostering"
     },
     {
       "title": "Worcestershire County Council: fostering questions and answers",
@@ -18,11 +23,19 @@
     },
     {
       "title": "Worcestershire County Council: types of fostering",
-      "url": "https://worcestershire.gov.uk/worcestershire-children-first-fostering/types-fostering"
+      "url": "https://worcestershire.gov.uk/council-services/childrens-social-care/worcestershire-fostering/types-fostering"
+    },
+    {
+      "title": "Worcestershire County Council: buddy fostering",
+      "url": "https://cms.worcestershire.gov.uk/council-services/childrens-social-care/worcestershire-fostering/types-fostering/buddy-fostering"
     },
     {
       "title": "Worcestershire County Council: benefits of fostering with us",
-      "url": "https://www.worcestershire.gov.uk/council-services/childrens-social-care/worcestershire-fostering/benefits-fostering-us"
+      "url": "https://www.worcestershire.gov.uk/BenefitsOfFostering"
+    },
+    {
+      "title": "Worcestershire County Council: foster carers training and development",
+      "url": "https://www.worcestershire.gov.uk/council-services/childrens-social-care/worcestershire-fostering/foster-carers-training-and-development"
     },
     {
       "title": "Fostering Today: fostering agencies in Worcestershire",
@@ -35,6 +48,10 @@
     {
       "title": "Fostering Today: fostering agencies in Herefordshire",
       "url": "https://fosteringtoday.com/fostering-agencies/herefordshire/"
+    },
+    {
+      "title": "Fostering Today: fostering agencies in Gloucestershire",
+      "url": "https://fosteringtoday.com/fostering-agencies/gloucestershire/"
     }
   ]
 }
