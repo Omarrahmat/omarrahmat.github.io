@@ -1,33 +1,41 @@
 {
   "slug": "west-sussex",
-  "updatedOn": "2026-12-02",
+  "updatedOn": "2026-12-16",
   "paragraphs": [
-    "West Sussex County Council runs its own not-for-profit fostering service, Fostering West Sussex, and children are also cared for by the independent agencies shown above. The council says there are over 850 children in its care and that 64% of them are aged 11 to 17, so homes for teenagers are a priority. In its Foster Care Fortnight appeal in May 2026 it added that siblings make up the majority of its emergency requests for carers, and it is especially keen to hear from people who could keep two or more brothers and sisters together. Its service listing also covers short and long-term fostering for local and asylum-seeking children, short breaks for children with additional needs and, after extra training, parent and child fostering.",
-    "The council says there is no upper age limit as long as you are in reasonable health. You can be single or in a same-sex relationship, rent or own your home, and have children of your own or pets. You do not need to have fostered before, but you do need a spare room.",
-    "Carers are supported by a supervising social worker with regular one-to-one supervision, out-of-hours help, a training programme that includes secure base training, counselling, support groups, membership of The Fostering Network and a local foster carers' association. The council's May 2026 appeal describes a financial package of up to £32,347 per year for foster carers, with fees depending on experience, the child's age and how long the child stays. It also recruits Supported Lodgings hosts, who offer a room and support to young people aged 16 or over.",
-    "In June 2026 the service was shortlisted in two categories at the Sussex Chamber Business Awards, recognising its peer support, trauma-informed training and therapeutic support for carers. West Sussex is also one of 20 councils in Local Authority Fostering South East, a regional recruitment partnership.",
-    "To start, you can call Fostering West Sussex on 0330 222 7775 or enquire online. It is worth speaking to two or three of the services shown above as well, and asking each about training, support and allowances near you."
+    "West Sussex County Council has its own service, Fostering West Sussex, and you can also foster there through any of the independent agencies shown above. The council was responsible for 975 placements of children in care in March 2025. Its campaign for teenage foster homes puts the share aged 11 to 17 at 64%.",
+    "Ofsted inspected the county's children's services from 14 to 25 September 2026 and judged them good in every area, including for children in care. Inspectors said foster carers benefit from effective assessment, training and support, and that children in long-term foster homes have a strong sense of belonging. The first improvement they asked for is more choice of suitable homes: several children aged 12 and under were living in children's homes because the right foster carers had not been available.",
+    "Brothers and sisters are the other pressing need. In May 2026 the council said siblings make up most of its emergency requests for carers, that there are many more children needing homes than foster carers, and that some live further from their schools and friends. It also looks for short and long-term carers for local and asylum-seeking children, short breaks for children with additional needs, and parent and child fostering. Supported Lodgings is a different route, offering a room and guidance to older teenagers.",
+    "On pay, the council's May 2026 appeal quotes up to £32,347 a year for foster carers, with the fee depending on experience, the child's age and how long the child stays. That is a maximum, not a starting rate. We could not find a full current scale, and our West Sussex allowance page says so, so ask for the weekly figure for the age of child you have in mind. Agencies set their own payments, so put the same question to them.",
+    "You need a spare room and reasonable health, but you can rent, be single, have pets or have no children of your own. There is no upper age limit. The council offers one-to-one supervision, out-of-hours support, counselling, training based on the secure base model and a local foster carers' association. Anyone already fostering elsewhere can ask about transferring. Ring Fostering West Sussex on 0330 222 7775, then ask the same questions of some of the agencies on the list. Near the county border, our Brighton and Hove, East Sussex, Surrey and Hampshire pages show other services."
   ],
   "sources": [
     {
+      "title": "Inspection of West Sussex local authority children's services, 14 to 25 September 2026 (Ofsted)",
+      "url": "https://files.ofsted.gov.uk/v1/file/50316680"
+    },
+    {
+      "title": "Annual report 2024 to 2025 (West Sussex County Council, PDF)",
+      "url": "https://www.westsussex.gov.uk/media/bidctos3/annual_report_2024_to_2025.pdf"
+    },
+    {
       "title": "They need a chance to shine: foster a teenager (West Sussex County Council)",
       "url": "https://www.westsussex.gov.uk/campaigns/they-need-a-chance-to-shine-foster-a-teenager"
+    },
+    {
+      "title": "Could you provide a loving home for siblings in West Sussex? (West Sussex County Council, May 2026)",
+      "url": "https://www.westsussex.gov.uk/news/fostering-is-about-so-much-more-than-providing-a-bed-could-you-provide-a-loving-home-for-siblings-in-west-sussex/"
     },
     {
       "title": "WSCC Fostering Service (West Sussex Local Offer)",
       "url": "https://www.westsussex.gov.uk/local-offer/services/details/api/type/localoffers/view/wscc-fostering-service"
     },
     {
-      "title": "Fostering is about so much more than providing a bed: could you provide a loving home for siblings in West Sussex? (West Sussex County Council)",
-      "url": "https://www.westsussex.gov.uk/news/fostering-is-about-so-much-more-than-providing-a-bed-could-you-provide-a-loving-home-for-siblings-in-west-sussex/"
+      "title": "Fostering partnership with Chichester College Group and Supported Lodgings (West Sussex County Council, November 2025)",
+      "url": "https://www.westsussex.gov.uk/news/west-sussex-county-council-fostering-partnership-with-chichester-college-group-gets-national-praise"
     },
     {
-      "title": "West Sussex fostering service shortlisted for two prestigious business awards (West Sussex County Council)",
-      "url": "https://www.westsussex.gov.uk/news/west-sussex-fostering-service-shortlisted-for-two-prestigious-business-awards/"
-    },
-    {
-      "title": "West Sussex joins regional partnership to recruit more foster carers (West Sussex County Council)",
-      "url": "https://www.westsussex.gov.uk/news/west-sussex-joins-regional-partnership-to-recruit-more-foster-carers"
+      "title": "West Sussex foster carer allowance (Fostering Today)",
+      "url": "https://fosteringtoday.com/fostering-allowance/west-sussex/"
     }
   ]
 }
