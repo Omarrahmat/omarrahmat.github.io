@@ -1,28 +1,33 @@
 {
   "slug": "kidderminster",
-  "updatedOn": "2026-11-28",
+  "updatedOn": "2026-12-16",
   "paragraphs": [
-    "Kidderminster is in Worcestershire, so children in care from the town are looked after by carers approved through Worcestershire Fostering, the county council's own not-for-profit service, and by the independent agencies shown above. The council says it tries first to place children with its own carers and to keep them close to home, and that it turns to an agency when none of its carers is free. Its carers meet at regular support groups in Kidderminster as well as in Worcester, Evesham, Malvern and Redditch.",
-    "The council aims to complete its assessment in four to six months. After you register interest and receive an information pack, a social worker visits you at home and you join a preparation course, which runs every month on a mix of weekday, evening and weekend dates. Checks follow, including a DBS check, references and a medical with your GP, and then a social worker gets to know your family, work and experience of children. Their report goes to the Worcestershire Fostering Panel, which you attend, and a senior manager makes the final decision.",
-    "Worcestershire Fostering lists fees and allowances, retainer payments between placements, 14 days' paid holiday plus a further 14 at half pay where needed, 24-hour emergency support, a dedicated social worker, monthly support groups and family activities, Fostertalk membership and specialist help with education and health. Carers also get half-price membership at Freedom Leisure centres across the county. The council does not give its rates on these pages, so ask for current figures.",
-    "Our Worcestershire page covers the whole county, and our Worcester, Birmingham and Dudley pages cover nearby places. Talk to the council and to two or three of the services above, and ask each about the children they most need carers for in Wyre Forest."
+    "Kidderminster has no council fostering service of its own: the county council's not-for-profit team, Worcestershire Fostering, covers the town and the rest of Wyre Forest. It looks first for a match with one of its own carers and approaches an independent agency when it has nobody suitable. The agencies shown above also take enquiries from the Kidderminster area.",
+    "Kidderminster is one of five places in the county where the council's carers have a regular support group, so you would not have to travel to Worcester to meet others doing the same job. Ask when and where the group meets, and whether you could talk to a local carer before you decide.",
+    "The council wants people for short-term, long-term, respite, parent and child and specialist fostering. It also has buddy carers, who give another fostering family regular breaks and become a familiar face to the child, which may suit you if you cannot foster full time.",
+    "After you register, you get an information pack, a call and a home visit. Preparation training comes to about 20 hours over four sessions, and courses run monthly, alternating between weekdays, evenings and weekends. Checks, references and a GP medical follow, then a social worker writes a report that you can read and comment on before panel. The council tries to finish in four to six months.",
+    "No Kidderminster date is on the council's current list of information events. The nearest are at St Helen's Church in Worcester, from 10am to 2pm on 22 January, 26 February and 19 March 2027, where you can meet a foster carer. There are mornings at Waitrose in Malvern and online sessions too. Book on 0800 028 2158. Our Worcestershire, Worcester, Dudley and Birmingham pages show services nearby; ask each one how far from Kidderminster its carers and support groups are."
   ],
   "sources": [
     {
+      "title": "Worcestershire County Council: Worcestershire Fostering",
+      "url": "https://www.worcestershire.gov.uk/council-services/childrens-social-care/worcestershire-fostering"
+    },
+    {
       "title": "Worcestershire County Council: who we are at Worcestershire Fostering",
-      "url": "https://cms.worcestershire.gov.uk/council-services/childrens-social-care/worcestershire-fostering/who-are-we-worcestershire-fostering"
+      "url": "https://www.worcestershire.gov.uk/council-services/childrens-social-care/worcestershire-fostering/who-are-we-worcestershire-fostering"
+    },
+    {
+      "title": "Worcestershire County Council: fostering drop-in events",
+      "url": "https://www.worcestershire.gov.uk/council-services/childrens-social-care/worcestershire-fostering/fostering-drop-events"
     },
     {
       "title": "Worcestershire County Council: fostering assessment process",
       "url": "https://www.worcestershire.gov.uk/council-services/childrens-social-care/worcestershire-fostering/fostering-assessment-process"
     },
     {
-      "title": "Worcestershire County Council: benefits of fostering with us",
-      "url": "https://www.worcestershire.gov.uk/BenefitsOfFostering"
-    },
-    {
-      "title": "Worcestershire County Council: about fostering",
-      "url": "https://worcestershire.gov.uk/council-services/childrens-social-care/worcestershire-fostering/about-fostering"
+      "title": "Worcestershire County Council: foster carers training and development",
+      "url": "https://www.worcestershire.gov.uk/council-services/childrens-social-care/worcestershire-fostering/foster-carers-training-and-development"
     },
     {
       "title": "Fostering Today: fostering agencies in Worcestershire",
@@ -33,12 +38,12 @@
       "url": "https://fosteringtoday.com/fostering-agencies/worcester/"
     },
     {
-      "title": "Fostering Today: fostering agencies in Birmingham",
-      "url": "https://fosteringtoday.com/fostering-agencies/birmingham/"
-    },
-    {
       "title": "Fostering Today: fostering agencies in Dudley",
       "url": "https://fosteringtoday.com/fostering-agencies/dudley/"
+    },
+    {
+      "title": "Fostering Today: fostering agencies in Birmingham",
+      "url": "https://fosteringtoday.com/fostering-agencies/birmingham/"
     }
   ]
 }
