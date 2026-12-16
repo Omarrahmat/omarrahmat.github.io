@@ -1,12 +1,12 @@
 {
   "slug": "gloucestershire",
-  "updatedOn": "2026-12-01",
+  "updatedOn": "2026-12-16",
   "paragraphs": [
-    "Gloucestershire County Council runs its own fostering service, Fostering Gloucestershire, and the independent agencies shown above also approve carers here. When a child in the council's care needs a foster home it looks to its own carers first and asks agencies when it has none free. Enquiries to the council now come through the South West Fostering Hub, which takes first calls for 15 councils in the region.",
-    "The council's sufficiency strategy for 2025 to 2028 says it had around 800 children in its care in September 2024. Fostering is how most of them are looked after, at 68%, and of the children living with foster carers about seven in ten are with the council's own carers and three in ten with agency carers. The council wants more children to grow up in the county, close to home: it records that around a quarter of those placed outside Gloucestershire live more than 20 miles away, and it aims for a net gain of ten foster places a year and to grow its Mockingbird groups, in which an experienced hub carer supports a cluster of nearby families, from two to one in each district.",
-    "The strategy names teenagers, children with complex physical, emotional or behavioural needs, and unaccompanied young people as the main pressures. The council's vacancies page says it most needs long-term homes for children over five, carers who can keep brothers and sisters together, homes for over-tens and teenagers, short breaks of at least two weekends a month for children over 10, and carers for disabled children.",
-    "To apply to the council you need to be over 21 with a spare room, have experience of caring for children (your own children must be over two), hold a driving licence and have basic IT skills. You can be single, married, divorced or living together for at least two years. Council carers have a supervising social worker who visits at least every eight weeks, training and development workshops, support groups and consultations with a child therapist in their first year. Our Gloucestershire pay page does not yet show the council's 2026-27 rates, because we could not find a current scale, so ask the council and each agency for its current fees and allowances.",
-    "Speak to the council and two or three of the services above before you decide. The Gloucester page covers the city itself, and the South Gloucestershire, Wiltshire, Worcestershire, Herefordshire and Oxfordshire pages list services nearby."
+    "Gloucestershire County Council runs its own fostering service, Fostering Gloucestershire. The independent agencies shown above recruit and approve carers in the county too. First enquiries to the council come through Fostering South West, a regional hub that 15 councils share, but you would be assessed, approved and supported by Gloucestershire itself.",
+    "The council's sufficiency strategy for 2025 to 2028 counted around 800 children in its care in September 2024. Fostering is how 68% of them are looked after: about seven in ten of those children live with the council's own carers and three in ten with agency carers, and the council's long-term aim is eight in ten with its own. It had about 200 mainstream fostering households at the end of March 2025, according to Ofsted figures reported by The Forester. When Ofsted inspected in June 2025 it judged the experiences of children in care outstanding and said foster carers feel well supported and appreciated.",
+    "The strategy names teenagers, children with complex emotional needs and unaccompanied young people as growing pressures. The council's vacancies page asks for long-term homes for children over five, carers with room for brothers and sisters, homes for over-tens and teenagers, short breaks of at least two weekends a month for over-tens, and carers for disabled children. It also plans to grow from two Mockingbird groups, where an experienced carer supports a cluster of nearby fostering families, to six, one in each district.",
+    "The council asks that its carers are over 21 and, in most cases, have a spare room (a child under three can have a cot in your room), along with experience of caring for children, a driving licence and basic IT skills. Tenants can apply with their landlord's approval, and working full-time need not rule you out. Assessment takes about six months. New carers get an experienced carer as a mentor and closer support from their social worker for the first three months, and there is out-of-hours help in an emergency. Our Gloucestershire pay page has no rates for 2026-27: we found no up-to-date scale published. Ask the fostering team for its current figures, and put the same question to each agency.",
+    "The council holds online information evenings roughly once a month; call 01242 532654 for the next one. Talk to two or three agencies as well, and ask each how many of its carers live near you. Our Gloucester and Cheltenham pages cover the two largest places, and the South Gloucestershire, Wiltshire, Worcestershire, Herefordshire, Oxfordshire and Warwickshire pages cover the county's neighbours."
   ],
   "sources": [
     {
@@ -14,8 +14,12 @@
       "url": "https://gloucestershire.gov.uk/media/njbhqoy4/302a-sufficiency-strategy-2025.pdf"
     },
     {
-      "title": "Home@theHeart: Sufficiency Strategy 2025-2028 (Gloucestershire County Council)",
-      "url": "https://gloucestershire.gov.uk/health-and-social-care/children-young-people-and-families/home-theheart-sufficiency-strategy-2025-2028"
+      "title": "Inspection of Gloucestershire local authority children's services, 9 to 20 June 2025 (Ofsted)",
+      "url": "https://files.ofsted.gov.uk/v1/file/50283717"
+    },
+    {
+      "title": "More households cease fostering in Gloucestershire (The Forester, 4 December 2025, Ofsted figures)",
+      "url": "https://www.theforester.co.uk/news/more-households-cease-fostering-in-gloucestershire-858254"
     },
     {
       "title": "Fostering Service Statement of Purpose 2025/26 (Gloucestershire County Council)",
@@ -26,8 +30,24 @@
       "url": "https://www.gloucestershire.gov.uk/recruitment/parent-and-child-foster-carers"
     },
     {
-      "title": "Children first - not profit (Fostering Gloucestershire)",
-      "url": "https://www.gloucestershire.gov.uk/fostering/foster-with-us/why-foster-with-gcc/children-first-not-profit"
+      "title": "Fostering FAQs (Gloucestershire County Council)",
+      "url": "https://www.gloucestershire.gov.uk/fostering/faqs"
+    },
+    {
+      "title": "5 steps to fostering (Gloucestershire County Council)",
+      "url": "https://www.gloucestershire.gov.uk/fostering/foster-with-us/5-steps-to-fostering"
+    },
+    {
+      "title": "24/7 local support (Gloucestershire County Council)",
+      "url": "https://www.gloucestershire.gov.uk/fostering/foster-with-us/why-foster-with-gcc/247-local-support"
+    },
+    {
+      "title": "Regional fostering hub: Fostering South West (Gloucestershire County Council)",
+      "url": "https://www.gloucestershire.gov.uk/fostering/foster-with-us/why-foster-with-gcc/regional-fostering-hub-fostering-south-west"
+    },
+    {
+      "title": "Fostering events (Gloucestershire County Council)",
+      "url": "https://www.gloucestershire.gov.uk/fostering/events"
     },
     {
       "title": "Gloucestershire foster carer allowance (Fostering Today)",

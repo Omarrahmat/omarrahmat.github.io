@@ -1,28 +1,57 @@
 {
   "slug": "warwickshire",
-  "updatedOn": "2026-12-01",
+  "updatedOn": "2026-12-16",
   "paragraphs": [
-    "Warwickshire County Council recruits and supports its own foster carers through Fostering in Warwickshire, and independent agencies such as those shown above also approve carers across the county.",
-    "Beyond mainstream fostering, the council runs specialist schemes that pay a regular fee at a higher rate. Breathing Space carers take children from birth to 18 who need a home straight away, for up to 28 days while their needs are assessed and a longer plan is made; at least one carer needs to be free during the day. Treehouse carers act as a hub for a group of six to nine other foster families, offering their children daytime breaks or short sleepovers, usually one to three nights, and offering mentoring and support. Solo and Parent and Child are the other specialist schemes. Each comes with enhanced training, a dedicated supervising social worker, therapeutic advice and planned time off.",
-    "For mainstream carers, the council pays a basic weekly allowance for each child, a clothing and personal allowance that depends on the child's age, and, for carers who meet the required standards, an extra skill-level payment. There are also birthday, holiday and festival payments, and carers transferring from another service with relevant experience may be considered for the skill-level scheme. Payments are made fortnightly in arrears, and the full rates are in the council's 2026/27 guide.",
-    "In March 2026 the council published Hey, We've Got You, a short film in which its fostering staff explain the network of support around each carer. The council's fostering enquiry line is 0800 408 1556, and it holds free online information events. Compare its offer with two or three of the services above, and ask each about training, support and pay."
+    "There are two routes into fostering in Warwickshire: the county council's own service, Fostering in Warwickshire, and the independent agencies shown above. The council looks to its own approved carers first and turns to agencies after that, so it is worth asking any agency how often it is asked to find homes for Warwickshire children.",
+    "The council had 797 children in its care in November 2025 and said around 800 in May 2026. Nearly 250 of them were living more than 20 miles from their schools, friends and support networks, which its recruitment manager put down to there not being enough local carers. It particularly wants people who can take teenagers or keep brothers and sisters together.",
+    "In November 2026 the council began a new campaign, Written Together, for its specialist schemes, which bring extra training, dedicated support and, for most of them, a regular fee at a higher rate. Breathing Space carers take children from birth to 18 who need a home straight away, for up to 28 days. Parent and Child carers have a parent and child to live with them, usually for a 12-week assessment, and one carer must be at home full-time. Treehouse carers support a group of six to nine other fostering families with sleepovers and planned breaks. Solo and Emergency Duty are the other two.",
+    "Mainstream carers receive a basic weekly allowance for each child, a clothing and personal allowance that depends on age, and a skill-level payment if they meet the required standards, with extra for birthdays, holidays and festivals. The council has a 2026/27 finance guide, which we have not yet been able to read, so our Warwickshire pay page does not show its rates; ask the fostering team for a copy on 0800 408 1556.",
+    "The council aims to finish an assessment within four to six months of your application. It involves eight to ten sessions at home, a two-day course called Journey to Foster, references and health checks, and then the fostering panel. If you already foster for an agency, it says a move usually takes three to four months, and you would need to give notice unless a child is moving with you. Ofsted's report on the council's children's services from June 2025 is linked below, and every agency has its own report too, so read them before you choose. Our Coventry, Solihull, Leicestershire, Northamptonshire, Oxfordshire, Gloucestershire and Worcestershire pages cover the places next door."
   ],
   "sources": [
+    {
+      "title": "Warwickshire launches \"This is Fostering\" campaign to bring local children home (Warwickshire County Council, 5 May 2026)",
+      "url": "https://www.warwickshire.gov.uk/news/article/7610/warwickshire-launches-this-is-fostering-campaign-to-bring-local-children-home"
+    },
+    {
+      "title": "Warwickshire celebrates the extraordinary dedication of its foster carers (Warwickshire County Council, 19 November 2025)",
+      "url": "https://www.warwickshire.gov.uk/news/article/7206/warwickshire-celebrates-the-extraordinary-dedication-of-its-foster-carers"
+    },
+    {
+      "title": "Help write the next chapter for Warwickshire's children in care (Warwickshire County Council, 11 November 2026)",
+      "url": "https://www.warwickshire.gov.uk/news/article/8284/help-write-the-next-chapter-for-warwickshire-s-children-in-care"
+    },
     {
       "title": "Fostering: financial support (Fostering in Warwickshire)",
       "url": "https://fostering.warwickshire.gov.uk/fostering-warwickshire/financial-information"
     },
     {
+      "title": "How do I foster? (Fostering in Warwickshire)",
+      "url": "https://fostering.warwickshire.gov.uk/fostering-warwickshire/i-foster/1"
+    },
+    {
+      "title": "Transfer to us (Fostering in Warwickshire)",
+      "url": "https://fostering.warwickshire.gov.uk/fostering-warwickshire/transfer-us"
+    },
+    {
       "title": "Breathing Space (Fostering in Warwickshire)",
-      "url": "https://warwickshire.gov.uk/fosteringinwarwickshire/types-fostering/breathing-space"
+      "url": "https://fostering.warwickshire.gov.uk/types-fostering/breathing-space"
+    },
+    {
+      "title": "Parent and child foster care (Fostering in Warwickshire)",
+      "url": "https://fostering.warwickshire.gov.uk/types-fostering/parent-child-fostering"
     },
     {
       "title": "Treehouse foster carer (Fostering in Warwickshire)",
-      "url": "https://www.warwickshire.gov.uk/fosteringinwarwickshire/types-fostering/treehouse-foster-carer"
+      "url": "https://fostering.warwickshire.gov.uk/types-fostering/treehouse-foster-carer"
     },
     {
-      "title": "Hey, We've Got You: Warwickshire Fostering's project supports foster carers (Warwickshire County Council, March 2026)",
-      "url": "https://www.warwickshire.gov.uk/news/article/7488/hey-we-ve-got-you-warwickshire-fostering-s-heartfelt-project-supports-foster-carers-"
+      "title": "Inspection of Warwickshire local authority children's services, 2 to 6 June 2025 (Ofsted)",
+      "url": "https://files.ofsted.gov.uk/v1/file/50289041"
+    },
+    {
+      "title": "Warwickshire foster carer allowance (Fostering Today)",
+      "url": "https://fosteringtoday.com/fostering-allowance/warwickshire/"
     }
   ]
 }
