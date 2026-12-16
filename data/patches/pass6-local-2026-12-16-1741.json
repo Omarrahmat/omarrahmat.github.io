@@ -1,0 +1,153 @@
+[
+  {
+    "id": "action-for-children-fostering-scotland",
+    "areasServed": [
+      "Scottish Borders"
+    ],
+    "sources": [
+      {
+        "url": "https://www.actionforchildren.org.uk/fostering/your-local-team/fostering-in-scotland/",
+        "retrievedOn": "2026-12-16",
+        "supports": [
+          "areasServed"
+        ]
+      }
+    ],
+    "notes": "Action for Children's own Fostering in Scotland page: 'We support foster families throughout Central Scotland, Scottish Borders, and the Highlands.' Local coverage desk, 16 Dec 2026 17:41."
+  },
+  {
+    "id": "orange-grove-fostercare-southern-counties",
+    "areasServed": [
+      "Basingstoke",
+      "Woking"
+    ],
+    "sources": [
+      {
+        "url": "https://www.orangegrovefostercare.co.uk/regions/bracknell-forest/",
+        "retrievedOn": "2026-12-16",
+        "supports": [
+          "areasServed"
+        ]
+      },
+      {
+        "url": "https://www.orangegrovefostercare.co.uk/locations/basingstoke/",
+        "retrievedOn": "2026-12-16",
+        "supports": [
+          "areasServed"
+        ]
+      },
+      {
+        "url": "https://www.orangegrovefostercare.co.uk/locations/woking/",
+        "retrievedOn": "2026-12-16",
+        "supports": [
+          "areasServed"
+        ]
+      }
+    ],
+    "notes": "Orange Grove's own Bracknell Forest page (Southern Counties team) says it supports families fostering in Basingstoke and Woking; its own Basingstoke and Woking pages invite enquiries from people in each town and link the SC485748 Ofsted report. Local coverage desk, 16 Dec 2026 17:41."
+  },
+  {
+    "id": "compass-fostering-south",
+    "areasServed": [
+      "Basingstoke"
+    ],
+    "sources": [
+      {
+        "url": "https://www.compassfostering.com/locations/fostering-basingstoke/",
+        "retrievedOn": "2026-12-16",
+        "supports": [
+          "areasServed"
+        ]
+      }
+    ],
+    "notes": "Compass's own Basingstoke page (Compass Fostering South) says more foster carers are urgently needed in Basingstoke. Local coverage desk, 16 Dec 2026 17:41."
+  },
+  {
+    "id": "capstone-foster-care-uk-london",
+    "areasServed": [
+      "Basingstoke"
+    ],
+    "sources": [
+      {
+        "url": "https://www.capstonefostercare.co.uk/location/fostering-basingstoke",
+        "retrievedOn": "2026-12-16",
+        "supports": [
+          "areasServed"
+        ]
+      }
+    ],
+    "notes": "Capstone's own Fostering Basingstoke page says it is constantly recruiting new carers and is servicing areas of Basingstoke. Added to the Capstone entry that lists South East, as with its Aldershot page. Local coverage desk, 16 Dec 2026 17:41."
+  },
+  {
+    "id": "isp-southampton",
+    "areasServed": [
+      "Basingstoke"
+    ],
+    "sources": [
+      {
+        "url": "https://ispfostering.org.uk/locations/basingstoke/",
+        "retrievedOn": "2026-12-16",
+        "supports": [
+          "areasServed"
+        ]
+      }
+    ],
+    "notes": "ISP's own Basingstoke page says it is looking for people interested in fostering in Basingstoke and surrounding areas, and gives the Ashurst Lodge, Southampton office address. Local coverage desk, 16 Dec 2026 17:41."
+  },
+  {
+    "id": "sunbeam-fostering-agency",
+    "areasServed": [
+      "Basingstoke",
+      "Woking"
+    ],
+    "sources": [
+      {
+        "url": "https://sunbeamfostering.com/fostering-in-basingstoke/",
+        "retrievedOn": "2026-12-16",
+        "supports": [
+          "areasServed"
+        ]
+      },
+      {
+        "url": "https://sunbeamfostering.com/fostering-in-woking/",
+        "retrievedOn": "2026-12-16",
+        "supports": [
+          "areasServed"
+        ]
+      }
+    ],
+    "notes": "Sunbeam's own Basingstoke and Woking pages invite people living in each town to foster with it, with local staff in Basingstoke and, for Woking, in Camberley. The pages were last modified in 2023 and 2021. Local coverage desk, 16 Dec 2026 17:41."
+  },
+  {
+    "id": "fostering-hampshire-children",
+    "areasServed": [
+      "Basingstoke"
+    ],
+    "sources": [
+      {
+        "url": "https://www.hants.gov.uk/socialcareandhealth/fostering/storiesandevents/events/in-person-fostering-information-session-220525",
+        "retrievedOn": "2026-12-16",
+        "supports": [
+          "areasServed"
+        ]
+      }
+    ],
+    "notes": "Hampshire County Council's own fostering pages list an in-person fostering information session in Basingstoke (22 May 2025). Local coverage desk, 16 Dec 2026 17:41."
+  },
+  {
+    "id": "surrey-county-council-fostering",
+    "areasServed": [
+      "Woking"
+    ],
+    "sources": [
+      {
+        "url": "https://www.surreycc.gov.uk/children/social-care/fostering/contact/events",
+        "retrievedOn": "2026-12-16",
+        "supports": [
+          "areasServed"
+        ]
+      }
+    ],
+    "notes": "Surrey County Council's own fostering events page lists in-person drop-ins at Victoria Gate, Woking (short breaks drop-in, 2 December 2026). Local coverage desk, 16 Dec 2026 17:41."
+  }
+]
