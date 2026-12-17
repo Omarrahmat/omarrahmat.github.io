@@ -1,29 +1,81 @@
 {
   "slug": "south-west-england",
-  "updatedOn": "2026-11-29",
+  "updatedOn": "2026-12-17",
   "paragraphs": [
-    "South West England is a region rather than a single council. It runs from Gloucestershire and Wiltshire down through Bristol, Somerset and Dorset to Devon and Cornwall, and children in care here are looked after by the region's county and unitary councils and by independent agencies such as the services shown above.",
-    "Since April 2024 fourteen of the region's councils have recruited together through Fostering South West, a virtual hub funded by the Department for Education and hosted by Wiltshire Council. It is the largest of the nine regional hubs by area and covers the whole of the peninsula. The hub is a single front door for anyone asking about council fostering: its team answers the first enquiry, then passes you to your own council for information, assessment, training and support. The councils say the aim is to turn more first enquiries into applications and to share good practice between them. Cornwall Council said when it joined that up to 40 children and young people in Cornwall need a home at any one time.",
-    "Every fostering service in the South West must pay at least the government's minimum allowance for this part of England. For 6 April 2026 to 5 April 2027 that is £176 a week for a child aged 0 to 2, £182 for 3 to 4, £201 for 5 to 10, £227 for 11 to 15 and £267 for 16 to 17. Many services pay a fee for the carer on top; our Bristol and Bath and North East Somerset pay pages show what those councils pay their own carers.",
-    "The region is large, so start with the page for where you live: Bristol, Gloucestershire, Wiltshire, Swindon, Somerset, Dorset, Devon, Plymouth, Torbay or Cornwall. Then talk to your council and to two or three of the services above about the children they most need homes for, training and support."
+    "South West England is England's largest region, and no single council runs fostering across it. Fifteen councils are responsible for children in care between them, from Gloucestershire and Wiltshire down to Devon and Cornwall. Independent agencies such as the services shown above approve their own carers and often work across several counties.",
+    "The councils now plan together for the homes children need. Their South West Regional Sufficiency Strategy, written with Oxford Brookes University and published in December 2025, looks at supply and demand across all fifteen. At a webinar on it in February 2026, the researchers said demand for care in the region had grown by 12% since 2021, while places with mainstream foster carers had fallen by 11%. In plain terms, more children need a family and there are fewer to go round.",
+    "If you want to foster for a council, Fostering South West is the shared way in. The hub opened in April 2024, is funded by the Department for Education and hosted by Wiltshire Council, and answers first enquiries on 0300 456 0120. Its role is due to grow. Minutes from Torbay Council say six councils were to move to fuller regional arrangements on 1 September 2026, with Torbay following in March 2027. If you are about to apply, ask who will carry out your assessment and who will support you once you are approved.",
+    "National minimum allowances apply to every service. The South West comes under the rate for England outside London and the South East: for 2026-27, £176 a week for a child aged 0 to 2, £182 at 3 to 4, £201 at 5 to 10, £227 at 11 to 15 and £267 at 16 to 17. Many services add a fee for the carer. Our Bristol and Bath and North East Somerset pay pages show two councils' own rates.",
+    "Distances are long here, so ask any service how far away its children's schools, family visits and training are likely to be. Then read the page for your own area: Bristol, Gloucestershire, Wiltshire, Swindon, Somerset, Dorset, Devon, Plymouth, Torbay or Cornwall."
   ],
   "sources": [
-    { "title": "South Gloucestershire Council: local council fostering partnership launched in the south west", "url": "https://sites.southglos.gov.uk/newsroom/children-and-young-people/local-council-fostering-partnership-launched-in-the-south-west" },
-    { "title": "Dorset Council: local council fostering partnership launched in the South West of England", "url": "https://www.dorsetcouncil.gov.uk/news/local-council-fostering-partnership-launched-in-the-south-west-of-england-1" },
-    { "title": "Gloucestershire County Council: regional fostering hub, Fostering South West", "url": "https://www.gloucestershire.gov.uk/fostering/foster-with-us/why-foster-with-gcc/regional-fostering-hub-fostering-south-west" },
-    { "title": "Cornwall Council: new fostering recruitment hub aims to create more loving homes for vulnerable children in Cornwall", "url": "https://www.cornwall.gov.uk/council-news/together-for-families/more-together-for-families-news-stories/new-fostering-recruitment-hub-aims-to-create-more-loving-homes-for-vulnerable-children-in-cornwall/" },
-    { "title": "GOV.UK: help with the cost of fostering", "url": "https://www.gov.uk/support-for-foster-carers/help-with-the-cost-of-fostering" },
-    { "title": "Fostering Today: what Bristol City Council pays foster carers", "url": "https://fosteringtoday.com/fostering-allowance/bristol/" },
-    { "title": "Fostering Today: what Bath and North East Somerset Council pays foster carers", "url": "https://fosteringtoday.com/fostering-allowance/bath-and-north-east-somerset/" },
-    { "title": "Fostering Today: fostering agencies in Bristol", "url": "https://fosteringtoday.com/fostering-agencies/bristol/" },
-    { "title": "Fostering Today: fostering agencies in Gloucestershire", "url": "https://fosteringtoday.com/fostering-agencies/gloucestershire/" },
-    { "title": "Fostering Today: fostering agencies in Wiltshire", "url": "https://fosteringtoday.com/fostering-agencies/wiltshire/" },
-    { "title": "Fostering Today: fostering agencies in Swindon", "url": "https://fosteringtoday.com/fostering-agencies/swindon/" },
-    { "title": "Fostering Today: fostering agencies in Somerset", "url": "https://fosteringtoday.com/fostering-agencies/somerset/" },
-    { "title": "Fostering Today: fostering agencies in Dorset", "url": "https://fosteringtoday.com/fostering-agencies/dorset/" },
-    { "title": "Fostering Today: fostering agencies in Devon", "url": "https://fosteringtoday.com/fostering-agencies/devon/" },
-    { "title": "Fostering Today: fostering agencies in Plymouth", "url": "https://fosteringtoday.com/fostering-agencies/plymouth/" },
-    { "title": "Fostering Today: fostering agencies in Torbay", "url": "https://fosteringtoday.com/fostering-agencies/torbay/" },
-    { "title": "Fostering Today: fostering agencies in Cornwall", "url": "https://fosteringtoday.com/fostering-agencies/cornwall/" }
+    {
+      "title": "Institute of Public Care, Oxford Brookes University: South West Regional Sufficiency Strategy (December 2025)",
+      "url": "https://ipc.brookes.ac.uk/publications/south-west-regional-sufficiency-strategy/"
+    },
+    {
+      "title": "Institute of Public Care: insights from the South West sufficiency webinar (February 2026)",
+      "url": "https://ipc.brookes.ac.uk/south-west-regional-sufficiency-insights-from-the-webinar/"
+    },
+    {
+      "title": "Torbay Council: Fostering South West, end-to-end regional fostering hub",
+      "url": "https://www.torbay.gov.uk/democraticservices/mgAi.aspx?ID=114398"
+    },
+    {
+      "title": "Dorset Council: local council fostering partnership launched in the South West of England",
+      "url": "https://www.dorsetcouncil.gov.uk/news/local-council-fostering-partnership-launched-in-the-south-west-of-england-1"
+    },
+    {
+      "title": "GOV.UK: help with the cost of fostering",
+      "url": "https://www.gov.uk/support-for-foster-carers/help-with-the-cost-of-fostering"
+    },
+    {
+      "title": "Fostering Today: what Bristol City Council pays foster carers",
+      "url": "https://fosteringtoday.com/fostering-allowance/bristol/"
+    },
+    {
+      "title": "Fostering Today: what Bath and North East Somerset Council pays foster carers",
+      "url": "https://fosteringtoday.com/fostering-allowance/bath-and-north-east-somerset/"
+    },
+    {
+      "title": "Fostering Today: fostering agencies in Bristol",
+      "url": "https://fosteringtoday.com/fostering-agencies/bristol/"
+    },
+    {
+      "title": "Fostering Today: fostering agencies in Gloucestershire",
+      "url": "https://fosteringtoday.com/fostering-agencies/gloucestershire/"
+    },
+    {
+      "title": "Fostering Today: fostering agencies in Wiltshire",
+      "url": "https://fosteringtoday.com/fostering-agencies/wiltshire/"
+    },
+    {
+      "title": "Fostering Today: fostering agencies in Swindon",
+      "url": "https://fosteringtoday.com/fostering-agencies/swindon/"
+    },
+    {
+      "title": "Fostering Today: fostering agencies in Somerset",
+      "url": "https://fosteringtoday.com/fostering-agencies/somerset/"
+    },
+    {
+      "title": "Fostering Today: fostering agencies in Dorset",
+      "url": "https://fosteringtoday.com/fostering-agencies/dorset/"
+    },
+    {
+      "title": "Fostering Today: fostering agencies in Devon",
+      "url": "https://fosteringtoday.com/fostering-agencies/devon/"
+    },
+    {
+      "title": "Fostering Today: fostering agencies in Plymouth",
+      "url": "https://fosteringtoday.com/fostering-agencies/plymouth/"
+    },
+    {
+      "title": "Fostering Today: fostering agencies in Torbay",
+      "url": "https://fosteringtoday.com/fostering-agencies/torbay/"
+    },
+    {
+      "title": "Fostering Today: fostering agencies in Cornwall",
+      "url": "https://fosteringtoday.com/fostering-agencies/cornwall/"
+    }
   ]
 }
