@@ -1,0 +1,168 @@
+[
+  {
+    "id": "first-for-fostering",
+    "areasServed": [
+      "Darlington",
+      "Hartlepool",
+      "Stockton-on-Tees",
+      "Middlesbrough",
+      "Redcar and Cleveland",
+      "North Tyneside",
+      "South Tyneside",
+      "Newcastle",
+      "Gateshead",
+      "Northumberland",
+      "Sunderland",
+      "North Yorkshire"
+    ],
+    "sources": [
+      {
+        "url": "https://firstforfostering.co.uk/about-us",
+        "retrievedOn": "2026-12-17",
+        "supports": [
+          "areasServed"
+        ]
+      },
+      {
+        "url": "https://firstforfostering.co.uk/why-choose-us",
+        "retrievedOn": "2026-12-17",
+        "supports": [
+          "areasServed"
+        ]
+      }
+    ],
+    "notes": "First for Fostering's own About page: independent fostering agency 'covering; Darlington, Durham, Hartlepool, Stockton, Middlesbrough, Redcar & Cleveland, North & South Tyneside, Newcastle, Gateshead, Northumberland, Sunderland, North Yorkshire'. 'Durham' left out: the site has both Durham and County Durham. Local coverage desk, 17 Dec 2026 17:41."
+  },
+  {
+    "id": "safe-base-fostering",
+    "areasServed": [
+      "Leeds",
+      "Huddersfield",
+      "Barnsley",
+      "Rotherham",
+      "Sheffield",
+      "Doncaster",
+      "Wakefield",
+      "Goole"
+    ],
+    "sources": [
+      {
+        "url": "https://www.safebasefostering.org.uk/",
+        "retrievedOn": "2026-12-17",
+        "supports": [
+          "areasServed"
+        ]
+      },
+      {
+        "url": "https://www.safebasefostering.org.uk/about-safebase/",
+        "retrievedOn": "2026-12-17",
+        "supports": [
+          "areasServed"
+        ]
+      }
+    ],
+    "notes": "Safe Base's own home page, Locations: 'predominately covers these Yorkshire areas', then this list. Local coverage desk, 17 Dec 2026 17:41."
+  },
+  {
+    "id": "happy-hearts-foster-care",
+    "areasServed": [
+      "Staffordshire",
+      "Dudley",
+      "Telford",
+      "Sandwell",
+      "Wolverhampton",
+      "Walsall",
+      "Solihull",
+      "Coventry",
+      "Warwickshire",
+      "Worcestershire"
+    ],
+    "sources": [
+      {
+        "url": "https://happyheartsfostercare.co.uk/faqs/",
+        "retrievedOn": "2026-12-17",
+        "supports": [
+          "areasServed"
+        ]
+      }
+    ],
+    "notes": "Happy Hearts' own FAQs page: works 'right across the West Midlands, including but not limited to' these places. Birmingham and West Midlands held under check C until Fri 18 Dec. Local coverage desk, 17 Dec 2026 17:41."
+  },
+  {
+    "id": "choice-fostering",
+    "areasServed": [
+      "Hertfordshire",
+      "Oxfordshire",
+      "Luton",
+      "Newham",
+      "Brent",
+      "Haringey",
+      "Barnet",
+      "Lincolnshire"
+    ],
+    "sources": [
+      {
+        "url": "https://www.choicefostering.com/about-choice-fostering",
+        "retrievedOn": "2026-12-17",
+        "supports": [
+          "areasServed"
+        ]
+      }
+    ],
+    "notes": "Choice Fostering's own About page: a dedicated service 'for Foster Carers across the UK including' these places. Local coverage desk, 17 Dec 2026 17:41."
+  },
+  {
+    "id": "outset-fostering-agency",
+    "areasServed": [
+      "London",
+      "Hertfordshire",
+      "Dudley",
+      "Coventry"
+    ],
+    "sources": [
+      {
+        "url": "https://www.outsetfostering.co.uk/",
+        "retrievedOn": "2026-12-17",
+        "supports": [
+          "areasServed"
+        ]
+      }
+    ],
+    "notes": "Outset's own home page, 'Areas we cover' list. Kent and Birmingham held under check C until Fri 18 Dec. Local coverage desk, 17 Dec 2026 17:41."
+  },
+  {
+    "id": "alliance-foster-care",
+    "areasServed": [
+      "Buckinghamshire",
+      "Milton Keynes"
+    ],
+    "sources": [
+      {
+        "url": "https://assets.ctfassets.net/qgpn44y3rm46/4HGqJV2HkdQk3DPKsIKH3A/3cd849424fdab9e2b73ad8af7a11776b/Alliance_Foster_Care_-_Statement_of_Purpose_-_June_2026.pdf",
+        "retrievedOn": "2026-12-14",
+        "supports": [
+          "areasServed"
+        ]
+      }
+    ],
+    "notes": "Alliance Foster Care Statement of Purpose (April 2026), Introduction list. Held 14 Dec (team_log 1154), freed 17 Dec; Northamptonshire still held. Local coverage desk, 17 Dec 2026 17:41."
+  },
+  {
+    "id": "orange-grove-fostercare-three-shires",
+    "areasServed": [
+      "Milton Keynes",
+      "Buckinghamshire",
+      "Lincolnshire"
+    ],
+    "sources": [
+      {
+        "url": "https://www.orangegrovefostercare.co.uk/regions/milton-keynes/",
+        "retrievedOn": "2026-12-15",
+        "supports": [
+          "areasServed"
+        ]
+      }
+    ],
+    "notes": "Orange Grove's own Milton Keynes page names these places. Held 15 Dec (team_log 1187), freed 17 Dec; Northamptonshire still held. Local coverage desk, 17 Dec 2026 17:41."
+  }
+]
