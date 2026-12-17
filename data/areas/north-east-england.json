@@ -1,24 +1,77 @@
 {
   "slug": "north-east-england",
-  "updatedOn": "2026-11-29",
+  "updatedOn": "2026-12-17",
   "paragraphs": [
-    "North East England stretches from Northumberland through Tyneside, Wearside and County Durham to the Tees Valley. Children in care here are looked after by twelve councils and by independent agencies such as the services shown above.",
-    "The twelve councils are Darlington, Durham, Gateshead, Hartlepool, Middlesbrough, Newcastle, Northumberland, North Tyneside, Redcar and Cleveland, South Tyneside, Stockton-on-Tees and Sunderland. Since September 2023 they have shared one recruitment hub, Foster with North East, led by Together for Children on behalf of Sunderland. The Department for Education put £3.4 million into it in 2023-24. You make one enquiry to the hub, then your own council's fostering team takes you through assessment, with experienced hub carers on hand and a buddy mentor scheme for new carers. Durham says the region is the first in the UK to sign up in full to The Fostering Network's Mockingbird programme.",
-    "An independent evaluation for the Department for Education, published in September 2025, looked at the hub's early months. Among people who enquired, short-term fostering was the most common interest, followed by respite or short breaks. The evaluators said six months of figures was too soon to show a clear change in applications or approvals.",
-    "Every fostering service in the region must pay at least the government's minimum allowance for this part of England: for 2026-27, £176 a week for a child aged 0 to 2, £182 for 3 to 4, £201 for 5 to 10, £227 for 11 to 15 and £267 for 16 to 17, with most services adding a fee. Our Newcastle and Northumberland pay pages show what those councils pay.",
-    "Our North East page has more on the hub; for your own area see Newcastle, Sunderland, County Durham, Middlesbrough or Stockton-on-Tees, then talk to your council and to the services above."
+    "More children are in care in North East England, for the size of its population, than in any other English region. At 31 March 2026 the rate was 121 for every 10,000 children, against 69 across England. Foster homes are provided by the region's twelve councils and by independent agencies such as the services shown above. The councils are Darlington, Durham, Gateshead, Hartlepool, Middlesbrough, Newcastle, North Tyneside, Northumberland, Redcar and Cleveland, South Tyneside, Stockton-on-Tees and Sunderland. They share one front door for enquiries, Foster with North East, but you are still approved by, and foster for, your own council.",
+    "The latest independent evaluation, published in September 2026, shows how that is going. The hub took 981 enquiries in 2025, up from 814 in 2024, and approvals rose from 61 to 90. In 2025, 78% of people had a first visit within ten working days. The evaluators could not show that the hub had brought in more carers than would have come forward anyway, and they say enquiry to approval typically takes six to nine months.",
+    "You can meet the teams early in 2027. Newcastle and North Tyneside each hold an online session on Tuesday 12 January, and Northumberland has one on Friday 15 January. North Tyneside will be at Whitley Bay Library on the morning of Monday 1 February, and Newcastle at the City Library on Friday 19 February. The hub's number is 0800 917 7771.",
+    "Whichever service you choose, the minimum weekly allowance here for 2026-27 is £176 for a child aged 0 to 2, £182 at 3 to 4, £201 at 5 to 10, £227 at 11 to 15 and £267 at 16 to 17. Many services add a fee. Our pay pages for Newcastle and Northumberland show two councils' own rates.",
+    "For local detail, go to our Newcastle, Sunderland, Gateshead, County Durham, Northumberland, Darlington, Middlesbrough or Stockton-on-Tees page."
   ],
   "sources": [
-    { "title": "Department for Education (Ipsos UK and CEI): evaluation of Foster with North East, interim report", "url": "https://assets.publishing.service.gov.uk/media/68d1272f275fc9339a248aed/Evaluation_of_Foster_with_North_East_interim_report.pdf" },
-    { "title": "Durham County Council: a new fostering name for the region, Foster with North East", "url": "https://durham.gov.uk/article/30283/A-new-fostering-name-for-the-region-Foster-with-North-East" },
-    { "title": "GOV.UK: help with the cost of fostering", "url": "https://www.gov.uk/support-for-foster-carers/help-with-the-cost-of-fostering" },
-    { "title": "Fostering Today: what Newcastle City Council pays foster carers", "url": "https://fosteringtoday.com/fostering-allowance/newcastle/" },
-    { "title": "Fostering Today: what Northumberland County Council pays foster carers", "url": "https://fosteringtoday.com/fostering-allowance/northumberland/" },
-    { "title": "Fostering Today: fostering agencies in the North East", "url": "https://fosteringtoday.com/fostering-agencies/north-east/" },
-    { "title": "Fostering Today: fostering agencies in Newcastle", "url": "https://fosteringtoday.com/fostering-agencies/newcastle/" },
-    { "title": "Fostering Today: fostering agencies in Sunderland", "url": "https://fosteringtoday.com/fostering-agencies/sunderland/" },
-    { "title": "Fostering Today: fostering agencies in County Durham", "url": "https://fosteringtoday.com/fostering-agencies/county-durham/" },
-    { "title": "Fostering Today: fostering agencies in Middlesbrough", "url": "https://fosteringtoday.com/fostering-agencies/middlesbrough/" },
-    { "title": "Fostering Today: fostering agencies in Stockton-on-Tees", "url": "https://fosteringtoday.com/fostering-agencies/stockton-on-tees/" }
+    {
+      "title": "Department for Education: children looked after in England, 2026 (19 November 2026)",
+      "url": "https://explore-education-statistics.service.gov.uk/find-statistics/children-looked-after-in-england-including-adoptions/2026"
+    },
+    {
+      "title": "Department for Education (Ipsos and CEI): evaluation of Foster with North East, year 3 report (September 2026)",
+      "url": "https://assets.publishing.service.gov.uk/media/6aa8195b1a63d2d2be90460e/Evaluation_of_Foster_with_North_East_Pathfinder_Hub_year_3_report.pdf"
+    },
+    {
+      "title": "Foster with North East",
+      "url": "https://www.fosterwithnortheast.org.uk/"
+    },
+    {
+      "title": "Foster with North East: our events",
+      "url": "https://www.fosterwithnortheast.org.uk/our-events"
+    },
+    {
+      "title": "Durham County Council: how to get started",
+      "url": "https://www.durham.gov.uk/article/35132/How-to-get-started"
+    },
+    {
+      "title": "GOV.UK: help with the cost of fostering",
+      "url": "https://www.gov.uk/support-for-foster-carers/help-with-the-cost-of-fostering"
+    },
+    {
+      "title": "Fostering Today: Newcastle City Council foster carer pay",
+      "url": "https://fosteringtoday.com/fostering-allowance/newcastle/"
+    },
+    {
+      "title": "Fostering Today: Northumberland County Council foster carer pay",
+      "url": "https://fosteringtoday.com/fostering-allowance/northumberland/"
+    },
+    {
+      "title": "Fostering Today: fostering agencies in Newcastle",
+      "url": "https://fosteringtoday.com/fostering-agencies/newcastle/"
+    },
+    {
+      "title": "Fostering Today: fostering agencies in Sunderland",
+      "url": "https://fosteringtoday.com/fostering-agencies/sunderland/"
+    },
+    {
+      "title": "Fostering Today: fostering agencies in Gateshead",
+      "url": "https://fosteringtoday.com/fostering-agencies/gateshead/"
+    },
+    {
+      "title": "Fostering Today: fostering agencies in County Durham",
+      "url": "https://fosteringtoday.com/fostering-agencies/county-durham/"
+    },
+    {
+      "title": "Fostering Today: fostering agencies in Northumberland",
+      "url": "https://fosteringtoday.com/fostering-agencies/northumberland/"
+    },
+    {
+      "title": "Fostering Today: fostering agencies in Darlington",
+      "url": "https://fosteringtoday.com/fostering-agencies/darlington/"
+    },
+    {
+      "title": "Fostering Today: fostering agencies in Middlesbrough",
+      "url": "https://fosteringtoday.com/fostering-agencies/middlesbrough/"
+    },
+    {
+      "title": "Fostering Today: fostering agencies in Stockton-on-Tees",
+      "url": "https://fosteringtoday.com/fostering-agencies/stockton-on-tees/"
+    }
   ]
 }
