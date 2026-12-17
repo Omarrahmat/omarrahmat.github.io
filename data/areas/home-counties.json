@@ -1,71 +1,80 @@
 {
   "slug": "home-counties",
-  "updatedOn": "2026-11-29",
+  "updatedOn": "2026-12-17",
   "paragraphs": [
-    "The Home Counties are the counties around London rather than one council: usually taken to mean Surrey, Kent, Essex, Hertfordshire, Buckinghamshire and Berkshire. Each county or unitary council fosters for its own children, and independent agencies such as the services shown above work across several of them at once.",
-    "Most of these councils now recruit through one of two regional hubs funded by the Department for Education. To the south and west, Local Authority Fostering South East launched on 8 July 2024 and brings together 20 councils, among them Kent, Medway, Surrey, Slough, Bracknell Forest, Wokingham, West Berkshire, Reading and Windsor and Maidenhead. Its councils say the South East has more than 11,000 children in care and fewer than 3,000 council-approved foster carers. To the north and east, Foster East launched on 29 May 2024 with eleven councils in the East of England, Hertfordshire and Essex among them; it offers advice by phone from 8am to 8pm every day and a buddy network for carers.",
-    "The minimum allowance depends on where you live. For 6 April 2026 to 5 April 2027 the government's South East rate, which applies to much of the area, is £195 a week for a child aged 0 to 2, £203 for 3 to 4, £223 for 5 to 10, £255 for 11 to 15 and £298 for 16 to 17; the rest of England has a lower rate. Councils and agencies usually pay a fee on top. Our pay pages for Kent, Slough, Bracknell Forest and Thurrock show what those councils pay their own carers.",
-    "Because the term is loose, the most useful page is the one for your county: Surrey, Kent, Essex, Hertfordshire, Buckinghamshire or Berkshire. Then talk to your council and to two or three of the services above about the children they most need homes for and the support they give."
+    "The Home Counties have no official boundary. Here we mean the counties that ring London: Surrey, Kent, Essex, Hertfordshire, Buckinghamshire and Berkshire. What matters for fostering is the council you live under, because each one approves its own carers, while the independent agencies shown above often work in several counties.",
+    "Two council networks divide most of the area. South and west of London, Local Authority Fostering South East has 20 member councils, including Kent, Medway, Surrey, Slough, Reading, Wokingham, Bracknell Forest, West Berkshire, and Windsor and Maidenhead; its number is 0300 131 2797. North and east, Foster East covers Essex, Southend-on-Sea, Thurrock and Hertfordshire among its eleven. Buckinghamshire is on neither list of members, so ring its own team on 01296 674 973.",
+    "January is a good month to listen in. Three councils have online evenings: Buckinghamshire on Wednesday 6 January 2027, Essex on Thursday 7 January from 7pm to 8.30pm, and Hertfordshire on Monday 11 January, also 7pm to 8.30pm. Essex says you do not need to be in a couple or own your home, and that going along does not commit you to applying.",
+    "Pay changes as you cross a county line. For a 12-year-old in 2026-27, Kent's allowance and reward payment come to £572.26 a week for a child not related to the carer. Thurrock's standard rate is £473 and Bracknell Forest's is £459, each with the fee included. Slough pays an allowance of £255, plus a level payment from £200. Extras differ too, so compare the whole package. Government minimums for that age are £255 in the South East and £227 in areas counted as the rest of England.",
+    "Pick your county for a local list: Surrey, Kent, Essex, Hertfordshire, Buckinghamshire or Berkshire."
   ],
   "sources": [
     {
-      "title": "Oxfordshire County Council: joins regional hub to recruit more foster carers",
-      "url": "https://news.oxfordshire.gov.uk/oxfordshire-county-council-joins-regional-hub-to-recruit-more-foster-carers/"
+      "title": "Councils join forces to recruit more foster carers, 8 July 2024 (Kent County Council)",
+      "url": "https://news.kent.gov.uk/articles/kent-county-councils-fostering-service-joins-forces-with-other-south-east-local-authorities-to-recruit-more-foster-carers"
     },
     {
-      "title": "Wokingham Borough Council: new fostering hub launched",
-      "url": "https://www.wokingham.gov.uk/news/2024/new-fostering-hub-launched"
+      "title": "Why foster with us (Hertfordshire County Council)",
+      "url": "https://www.hertfordshire.gov.uk/services/childrens-social-care/fostering/why-foster-with-us.aspx"
     },
     {
-      "title": "Suffolk County Council: East of England local authorities collaborate to appeal for more foster families",
-      "url": "https://suffolk.gov.uk/council-and-democracy/council-news/east-of-england-local-authorities-collaborate-to-appeal-for-more-foster-families-to-work-with-their-council"
+      "title": "Open events (Hertfordshire County Council)",
+      "url": "https://www.hertfordshire.gov.uk/services/childrens-social-care/fostering/open-events.aspx"
     },
     {
-      "title": "Hertfordshire County Council: fostering with Foster East",
-      "url": "https://www.hertfordshire.gov.uk/fosterwithus"
+      "title": "Online fostering information event, 7 January (Essex County Council)",
+      "url": "https://www.essex.gov.uk/children-young-people-and-families/fostering/events/online-fostering-information-event-thursday-7"
     },
     {
-      "title": "GOV.UK: help with the cost of fostering",
+      "title": "Fostering information events (Buckinghamshire Council)",
+      "url": "https://fostering.buckinghamshire.gov.uk/fostering-information-events/?past=True"
+    },
+    {
+      "title": "Record of Decision 26/00004: rates for 2026-27 (Kent County Council)",
+      "url": "https://democracy.kent.gov.uk/documents/s136861/26%2000004%20RoD.pdf"
+    },
+    {
+      "title": "Help with the cost of fostering (GOV.UK)",
       "url": "https://www.gov.uk/support-for-foster-carers/help-with-the-cost-of-fostering"
     },
     {
-      "title": "Fostering Today: what Kent County Council pays foster carers",
+      "title": "Kent foster carer pay (Fostering Today)",
       "url": "https://fosteringtoday.com/fostering-allowance/kent/"
     },
     {
-      "title": "Fostering Today: what Slough Borough Council pays foster carers",
-      "url": "https://fosteringtoday.com/fostering-allowance/slough/"
-    },
-    {
-      "title": "Fostering Today: what Bracknell Forest Council pays foster carers",
-      "url": "https://fosteringtoday.com/fostering-allowance/bracknell-forest/"
-    },
-    {
-      "title": "Fostering Today: what Thurrock Council pays foster carers",
+      "title": "Thurrock foster carer pay (Fostering Today)",
       "url": "https://fosteringtoday.com/fostering-allowance/thurrock/"
     },
     {
-      "title": "Fostering Today: fostering agencies in Surrey",
+      "title": "Bracknell Forest foster carer pay (Fostering Today)",
+      "url": "https://fosteringtoday.com/fostering-allowance/bracknell-forest/"
+    },
+    {
+      "title": "Slough foster carer pay (Fostering Today)",
+      "url": "https://fosteringtoday.com/fostering-allowance/slough/"
+    },
+    {
+      "title": "Fostering agencies in Surrey (Fostering Today)",
       "url": "https://fosteringtoday.com/fostering-agencies/surrey/"
     },
     {
-      "title": "Fostering Today: fostering agencies in Kent",
+      "title": "Fostering agencies in Kent (Fostering Today)",
       "url": "https://fosteringtoday.com/fostering-agencies/kent/"
     },
     {
-      "title": "Fostering Today: fostering agencies in Essex",
+      "title": "Fostering agencies in Essex (Fostering Today)",
       "url": "https://fosteringtoday.com/fostering-agencies/essex/"
     },
     {
-      "title": "Fostering Today: fostering agencies in Hertfordshire",
+      "title": "Fostering agencies in Hertfordshire (Fostering Today)",
       "url": "https://fosteringtoday.com/fostering-agencies/hertfordshire/"
     },
     {
-      "title": "Fostering Today: fostering agencies in Buckinghamshire",
+      "title": "Fostering agencies in Buckinghamshire (Fostering Today)",
       "url": "https://fosteringtoday.com/fostering-agencies/buckinghamshire/"
     },
     {
-      "title": "Fostering Today: fostering agencies in Berkshire",
+      "title": "Fostering agencies in Berkshire (Fostering Today)",
       "url": "https://fosteringtoday.com/fostering-agencies/berkshire/"
     }
   ]

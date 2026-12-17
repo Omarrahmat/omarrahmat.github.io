@@ -1,53 +1,57 @@
 {
   "slug": "greater-london",
-  "updatedOn": "2026-11-29",
+  "updatedOn": "2026-12-17",
   "paragraphs": [
-    "Greater London is the capital as a whole, and each London borough is responsible for the children in its care. Most recruit and approve their own foster carers, increasingly in partnership with neighbours, and councils also ask independent agencies such as the services shown above to find homes for children they cannot place themselves.",
-    "Three partnerships now cover much of the capital. Local Community Fostering brings together Waltham Forest, Barking and Dagenham, Havering, Newham, Redbridge and Tower Hamlets. Foster with West London joins Brent, Ealing, Hammersmith and Fulham, Harrow, Hillingdon, Hounslow, Kensington and Chelsea and Westminster. Both went live in May 2024. In the north, Barnet, Camden, Enfield, Hackney, Haringey and Islington share the North London Fostering Hub, hosted by Camden, which grew out of a consortium the six have run since 2012. The aim of the north London hub, Camden says, is to help children stay near their school, friends and support networks.",
-    "The need is real. When the fourteen east and west London boroughs launched their service, Tower Hamlets said approved fostering households in the capital had fallen from 3,685 in 2014 to 2,560 by the end of March 2023, and that there were four children needing a foster home for every approved carer.",
-    "London has its own, higher minimum allowance. From 6 April 2026 to 5 April 2027 every fostering service in the capital must pay at least £205 a week for a child aged 0 to 2, £208 for 3 to 4, £233 for 5 to 10, £266 for 11 to 15 and £309 for 16 to 17. Many services add a fee for the carer; our Croydon pay page shows what one borough pays its own carers.",
-    "Start with your own borough's page, such as Croydon, Barnet, Newham, Ealing or Lewisham, or the wider London page. Speak to your borough and to two or three of the services above, and ask each about the children it most needs homes for, the training and the support out of hours."
+    "Which door you knock on in Greater London depends on your borough. Every borough is responsible for its own children in care, but many now share a team that takes the first enquiry. The independent agencies shown above are a separate route: they approve their own carers, and you can apply to one directly.",
+    "West: Foster with West London acts for Brent, Ealing, Hammersmith and Fulham, Harrow, Hillingdon, Hounslow, Kensington and Chelsea, and Westminster. Brent says the partnership now handles assessment as well as enquiries on its behalf. The number is 020 8753 1075. North: Barnet, Camden, Enfield, Hackney, Haringey and Islington share the North London Fostering Hub, led by Camden, which builds on joint work the six began in 2012.",
+    "East: Local Community Fostering was set up in May 2024 by Waltham Forest, Barking and Dagenham, Havering, Newham, Redbridge and Tower Hamlets. Havering's own page now describes four members, without Newham or Barking and Dagenham, so in those two boroughs check with the council first. South-west: Kingston and Richmond belong to a South East hub of 20 councils, on 0300 131 2797. Elsewhere, start with the borough itself. Bromley, for example, has a free online session on 19 January 2027 from 12.30pm to 2pm.",
+    "Space is the worry many Londoners raise. In research published when the east and west partnerships opened, one in three people said they did not have enough room, and seven in ten of those who enquired dropped out before the end. If your home is the question, raise it in the first call.",
+    "The capital has the highest minimum allowance in England. For 2026-27 it is £205 a week for a child under three, £208 at 3 to 4, £233 at 5 to 10, £266 at 11 to 15 and £309 at 16 to 17. Our Croydon pay page shows one borough's fees on top. The London, South London and East London pages go into more detail."
   ],
   "sources": [
     {
-      "title": "Tower Hamlets Council: fourteen local authorities pull together to launch new fostering service",
+      "title": "Fourteen local authorities launch new fostering service, 24 May 2024 (Tower Hamlets Council)",
       "url": "https://www.towerhamlets.gov.uk/News_events/2024/May/Fourteen-local-authorities-pull-together-to-launch-new-fostering-service.aspx"
     },
     {
-      "title": "Camden Council: Camden chosen to lead new North London Fostering Hub",
+      "title": "Foster with West London (Brent Council)",
+      "url": "https://brent.gov.uk/children-young-people-and-families/fostering-and-adoption/fostering/foster-with-west-london"
+    },
+    {
+      "title": "North London Fostering Hub (Camden Council)",
       "url": "https://fostering.camden.gov.uk/fostering-news-events-stories/north-london-fostering-hub/"
     },
     {
-      "title": "GOV.UK: help with the cost of fostering",
+      "title": "Fostering (Havering Council)",
+      "url": "https://www.havering.gov.uk/fostering"
+    },
+    {
+      "title": "Councils join forces to recruit more foster carers, 8 July 2024 (Kent County Council)",
+      "url": "https://news.kent.gov.uk/articles/kent-county-councils-fostering-service-joins-forces-with-other-south-east-local-authorities-to-recruit-more-foster-carers"
+    },
+    {
+      "title": "Online fostering information session, 19 January 2027 (Bromley Council)",
+      "url": "https://www.bromley.gov.uk/events/event/654/fostering-with-bromley-information-session-29-april-2026"
+    },
+    {
+      "title": "Help with the cost of fostering (GOV.UK)",
       "url": "https://www.gov.uk/support-for-foster-carers/help-with-the-cost-of-fostering"
     },
     {
-      "title": "Fostering Today: what Croydon Council pays foster carers",
+      "title": "Croydon foster carer pay (Fostering Today)",
       "url": "https://fosteringtoday.com/fostering-allowance/croydon/"
     },
     {
-      "title": "Fostering Today: fostering agencies in London",
+      "title": "Fostering agencies in London (Fostering Today)",
       "url": "https://fosteringtoday.com/fostering-agencies/london/"
     },
     {
-      "title": "Fostering Today: fostering agencies in Croydon",
-      "url": "https://fosteringtoday.com/fostering-agencies/croydon/"
+      "title": "Fostering agencies in South London (Fostering Today)",
+      "url": "https://fosteringtoday.com/fostering-agencies/south-london/"
     },
     {
-      "title": "Fostering Today: fostering agencies in Barnet",
-      "url": "https://fosteringtoday.com/fostering-agencies/barnet/"
-    },
-    {
-      "title": "Fostering Today: fostering agencies in Newham",
-      "url": "https://fosteringtoday.com/fostering-agencies/newham/"
-    },
-    {
-      "title": "Fostering Today: fostering agencies in Ealing",
-      "url": "https://fosteringtoday.com/fostering-agencies/ealing/"
-    },
-    {
-      "title": "Fostering Today: fostering agencies in Lewisham",
-      "url": "https://fosteringtoday.com/fostering-agencies/lewisham/"
+      "title": "Fostering agencies in East London (Fostering Today)",
+      "url": "https://fosteringtoday.com/fostering-agencies/east-london/"
     }
   ]
 }

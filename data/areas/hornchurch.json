@@ -1,36 +1,57 @@
 {
   "slug": "hornchurch",
-  "updatedOn": "2026-11-29",
+  "updatedOn": "2026-12-17",
   "paragraphs": [
-    "Hornchurch is in the London Borough of Havering, so children in care from the town are looked after by carers approved through Havering Council and by the independent agencies shown above. Havering recruits through Local Community Fostering, a partnership with Redbridge, Tower Hamlets and Waltham Forest, and you can register your interest through that service's short online form or by phone.",
-    "The council welcomes people of any age, faith, ethnicity, sexuality, disability, relationship status or job, and experienced carers who want to transfer from an agency. In February 2026 it pointed out that single people, unmarried couples, part-time workers and people who do not own their home can all foster. It says it most needs homes for teenagers, brothers and sisters, disabled children, unaccompanied young people and parents with their babies, and that the number of Havering children in care has risen while fewer people have come forward to foster.",
-    "Applying starts with a call from the recruitment team and a home visit, followed by the Skills to Foster course and background checks. A social worker then aims to finish the assessment within four months, with a progress meeting halfway, before you meet the fostering panel. The council aims to confirm the panel's recommendation within seven working days.",
-    "Havering says it has increased what it pays its carers, and lists council tax relief of up to £2,000, free use of its leisure centres for carers and the children they look after, free green bin collections, some free parking and a £750 reward for recommending someone who goes on to foster. Approved carers get a fostering social worker, support at any hour of the day or night and local support groups. Our Havering, Romford, Barking and Dagenham and Redbridge pages cover the rest of the borough and its neighbours. Talk to the council and to two or three of the services above before you decide."
+    "Hornchurch is part of the London Borough of Havering, whose fostering team gives its address as the Town Hall in Romford. People in the town can apply to the council or to one of the independent agencies shown above.",
+    "The borough expects to need more homes. Reporting on the council's three-year plan in May 2025, the Havering Daily said about 280 children were in its care, a figure expected to reach around 298 within three years, and that some were living outside the borough. It also said Havering's child population had grown by 6% since 2020, compared with 1.8% nationally. When the council agreed new pay in November 2025, it set a target of 12 new foster carers of its own each year.",
+    "To apply to Havering, call 020 8496 3437. That is the line for Local Community Fostering, which the council shares with Redbridge, Tower Hamlets and Waltham Forest. Once you have completed the early steps, the council aims to finish your assessment within four months and to confirm the panel's recommendation within seven working days. In February 2026 it welcomed government plans to make clear that single people, people who are not married, part-time workers and renters can apply.",
+    "The council's new rates start from £400 a week, which includes the child's allowance, and depend on the child's age and the level of care. Havering also lists council tax relief of up to £2,000, but ask whether it applies to you if you live outside the borough. There is a £750 reward for recommending a friend who goes on to foster. No service in London may pay less than the national minimum, £205 to £309 a week by age in 2026-27.",
+    "Romford, Havering, Barking and Dagenham, Redbridge and Essex have their own pages if you want to look more widely."
   ],
   "sources": [
     {
-      "title": "Havering Council: fostering",
+      "title": "Fostering (Havering Council)",
       "url": "https://www.havering.gov.uk/fostering"
     },
     {
-      "title": "Havering Council: Havering welcomes government plans for more foster carers (5 February 2026)",
+      "title": "Havering foster carers to receive improved pay rates, 13 November 2025 (Havering Council)",
+      "url": "https://www.havering.gov.uk/news/article/1639/havering-foster-carers-to-receive-improved-pay-rates"
+    },
+    {
+      "title": "Havering welcomes government plans for more foster carers, 5 February 2026 (Havering Council)",
       "url": "https://www.havering.gov.uk/news/article/1696/havering-welcomes-government-plans-for-more-foster-carers"
     },
     {
-      "title": "Fostering Today: fostering agencies in Havering",
-      "url": "https://fosteringtoday.com/fostering-agencies/havering/"
+      "title": "Fostering service statement of purpose (Havering Council)",
+      "url": "https://www.havering.gov.uk/downloads/file/6263/havering-fostering-service-statement-of-purpose"
     },
     {
-      "title": "Fostering Today: fostering agencies in Romford",
+      "title": "Plans to provide homes for children in care, 16 May 2025 (The Havering Daily)",
+      "url": "https://thehaveringdaily.co.uk/2025/05/16/havering-council-sets-out-plans-on-how-it-will-provide-homes-for-children-in-care/"
+    },
+    {
+      "title": "Help with the cost of fostering (GOV.UK)",
+      "url": "https://www.gov.uk/support-for-foster-carers/help-with-the-cost-of-fostering"
+    },
+    {
+      "title": "Fostering agencies in Romford (Fostering Today)",
       "url": "https://fosteringtoday.com/fostering-agencies/romford/"
     },
     {
-      "title": "Fostering Today: fostering agencies in Barking and Dagenham",
+      "title": "Fostering agencies in Havering (Fostering Today)",
+      "url": "https://fosteringtoday.com/fostering-agencies/havering/"
+    },
+    {
+      "title": "Fostering agencies in Barking and Dagenham (Fostering Today)",
       "url": "https://fosteringtoday.com/fostering-agencies/barking-and-dagenham/"
     },
     {
-      "title": "Fostering Today: fostering agencies in Redbridge",
+      "title": "Fostering agencies in Redbridge (Fostering Today)",
       "url": "https://fosteringtoday.com/fostering-agencies/redbridge/"
+    },
+    {
+      "title": "Fostering agencies in Essex (Fostering Today)",
+      "url": "https://fosteringtoday.com/fostering-agencies/essex/"
     }
   ]
 }
