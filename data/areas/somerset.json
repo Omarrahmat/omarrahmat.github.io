@@ -1,16 +1,49 @@
 {
   "slug": "somerset",
-  "updatedOn": "2026-12-01",
+  "updatedOn": "2026-12-18",
   "paragraphs": [
-    "Children in care in Somerset are looked after by Somerset Council's own service, Fostering in Somerset, and by the independent services shown above. In September 2026 the council said there were around 700 children in its care (in July it gave the figure as more than 650) and that it needs more local carers for both short and long-term homes, so that children can stay close to home. A significant number of the children it looks after are aged 11 to 18, so carers for older children and teenagers are especially wanted.",
-    "Ofsted inspected the council's children's services and published its report in June 2026. It found that most children in care live with foster carers who care about them and are happy where they live, but that too many live in children's homes and that there are not enough homes in Somerset, so some children move too often. The council said in response that it is expanding the recruitment and support of foster carers and securing increased benefits for them.",
-    "Full-time fostering is the greatest need, but there are other ways in: occasional care such as one weekend a month or one evening a week, short-term care, and parent and child placements. Council carers have a supervising social worker, a family assessment and support team, training, coffee mornings and weekly payments.",
-    "Fostering in Somerset holds free information sessions around the county, including its Cuppa with a Carer evenings; in 2026 they have been held in Wincanton, Wedmore, Taunton, Burnham-on-Sea and Wells. Agencies set their own fees and support, so speak to the council and two or three of the services above, and compare training, help out of hours and pay before you choose."
+    "Fostering in Somerset is the council's own service, and its fostering teams are split between the east and the west of the county. The independent services shown above recruit here as well. Over 2025/26 the number of children in the council's care ranged from 620 to 710, and in July 2026 it said a significant number were aged 11 to 18.",
+    "Ofsted's report on the council's children's services, published in June 2026, found that most children in care live with foster carers who look after them well. It also said that too many live in children's homes and that Somerset does not have enough homes for them, so some move too often. The council answered that it is expanding the recruitment and support of foster carers, including through a scheme called Room to grow.",
+    "There are several ways to foster here, from long-term care to short breaks and emergency care. Homes and Horizons, a partnership between the council, Homes 2 Inspire and the local NHS trust, is for children with higher needs. Its carers must be free to foster full time and have the use of a car, and the council puts the income at roughly £45,000 a year. The council's site also describes a 50% council tax reduction for carers who have fostered for at least 26 weeks in the past year.",
+    "You need to be 21 or over with a spare room. Renting is fine if your landlord agrees, and there is no upper age limit. The council aims to finish assessment and approval within six months.",
+    "You can meet local carers at a Cuppa with a Carer session: Ilminster on 19 January (5pm to 7pm), Bridgwater on 9 February (10.30am to 1pm) and Williton on 25 February 2027 (6pm to 8pm). Ask there for the current weekly rates, because our Somerset pay page explains that we could not find a current scale. Then compare the council with two or three of the services above. Our Taunton page has more on the county town."
   ],
   "sources": [
-    { "title": "More local foster carers needed to keep Somerset children and young people close to home (Somerset Council, September 2026)", "url": "https://www.somerset.gov.uk/news/more-local-foster-carers-needed-to-keep-somerset-children-and-young-people-close-to-home/" },
-    { "title": "Somerset foster carers highlight need for more carers after 25-year journey (Somerset Council, July 2026)", "url": "https://www.somerset.gov.uk/news/somerset-foster-carers-highlight-need-for-more-carers-after-25-year-journey/" },
-    { "title": "Take the first step into fostering at a free event this July in Wincanton (Somerset Council, July 2026)", "url": "https://www.somerset.gov.uk/news/take-the-first-step-into-fostering-at-a-free-event-this-july-in-wincanton/" },
-    { "title": "Somerset Council responds to Children's Services Ofsted report (Somerset Council, June 2026)", "url": "https://www.somerset.gov.uk/news/somerset-council-responds-to-childrens-services-ofsted-report/" }
+    {
+      "title": "Fostering in Somerset: statement of purpose 2026-2027",
+      "url": "https://www.fosteringinsomerset.org.uk/SiteAssets/Files/Useful%20Documents/Fostering%20Statement%20of%20Purpose%202026-27.pdf"
+    },
+    {
+      "title": "Somerset Council: foster carers highlight need for more carers (July 2026)",
+      "url": "https://www.somerset.gov.uk/news/somerset-foster-carers-highlight-need-for-more-carers-after-25-year-journey/"
+    },
+    {
+      "title": "Somerset Council responds to children's services Ofsted report (June 2026)",
+      "url": "https://www.somerset.gov.uk/news/somerset-council-responds-to-childrens-services-ofsted-report/"
+    },
+    {
+      "title": "Fostering in Somerset: Homes and Horizons high need fostering",
+      "url": "https://www.fosteringinsomerset.org.uk/types-of-fostering/high-need.htm"
+    },
+    {
+      "title": "Fostering in Somerset: the benefits of fostering with us",
+      "url": "https://www.fosteringinsomerset.org.uk/why-should-i-foster/benefits-of-fostering-with-us.htm"
+    },
+    {
+      "title": "Fostering in Somerset: who can foster",
+      "url": "https://www.fosteringinsomerset.org.uk/how-do-i-foster/who-can-foster.htm"
+    },
+    {
+      "title": "Fostering in Somerset: events",
+      "url": "https://www.fosteringinsomerset.org.uk/events"
+    },
+    {
+      "title": "Fostering Today: Somerset Council foster carer pay",
+      "url": "https://fosteringtoday.com/fostering-allowance/somerset/"
+    },
+    {
+      "title": "Fostering Today: fostering agencies in Taunton",
+      "url": "https://fosteringtoday.com/fostering-agencies/taunton/"
+    }
   ]
 }

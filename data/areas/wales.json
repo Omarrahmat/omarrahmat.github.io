@@ -1,32 +1,45 @@
 {
   "slug": "wales",
-  "updatedOn": "2026-11-30",
+  "updatedOn": "2026-12-18",
   "paragraphs": [
-    "Wales has 22 councils, and each runs its own fostering team under the shared name Foster Wales: from Anglesey, Gwynedd, Conwy, Denbighshire, Flintshire and Wrexham in the north, through Ceredigion, Powys and Pembrokeshire, to Carmarthenshire, Swansea, Neath Port Talbot, Bridgend, the Valleys councils, Cardiff, the Vale of Glamorgan, Newport and Monmouthshire in the south. Foster Wales was launched in July 2021 to bring those council services together as one network, funded by the Welsh Government, and in June 2026 the government said all 22 were working to a shared plan for 2026 to 2028. Independent and charitable services such as those shown above also take carers across Wales.",
-    "Wales is changing who can provide foster care. Since 1 April 2026 any new fostering provider registering in Wales has had to be not for profit, and existing profit-making providers cannot add new services. The Welsh Government says that from 1 April 2027 profit-making providers will not be able to approve new foster carers unless they have re-established as not for profit. Care Inspectorate Wales oversees the change. If you are talking to an agency, ask how it is set up and what this means for its carers.",
-    "On pay, Foster Wales's 2026/27 guide puts the weekly allowance for a child in Wales at usually around £229 for under-fours, rising to £260 for young people over 16. Councils and agencies can pay more than this, and most add a fee for the carer, so ask each service for its full figures.",
-    "For local detail, see our pages for North Wales and South Wales and for places such as Cardiff, Swansea, Newport, Wrexham, Gwynedd, Powys and Carmarthenshire. Then contact your own council's Foster Wales team and two or three of the services above, and compare training, support at any hour and pay."
+    "All 22 councils in Wales run their own fostering teams but share one name, Foster Wales, launched in July 2021 and funded by the Welsh Government. Independent and charitable services such as those shown above recruit carers as well.",
+    "At 31 March 2025 councils in Wales were looking after 7,072 children, 1% fewer than a year before. Of these, 4,793, or 68%, were in foster placements, and about a third of the children in foster placements were living with a relative or friend. The figures were published in July 2026.",
+    "The law on who can provide foster care is changing. Since 1 April 2026 no new profit-making fostering service has been able to register in Wales. From 1 April 2027 existing profit-making services cannot approve new foster carers unless they have re-established as not for profit. From April 2030 children cannot be placed with a profit-making service except in exceptional circumstances. The Welsh Government says carers with a council or a not-for-profit agency should see no effect. If you are talking to an agency, ask how it is set up and what it plans to do.",
+    "Wales sets its own minimum allowances. For 2026/27 they are £229 a week for a child under five, £208 for ages 5 to 15 and £260 for ages 16 and 17, after a 2.2% rise. Many services pay a fee to the carer on top, and the totals vary. Ceredigion, for example, was reported in October 2026 to have raised its total payment to £560 a week for each child under 18.",
+    "Start with the page for your part of the country: North Wales and South Wales give the regional picture, and there are pages for places including Cardiff, Swansea, Newport, Wrexham, Gwynedd, Powys and Carmarthenshire. Then speak to your council's Foster Wales team and two or three of the services above, and compare training, support and pay."
   ],
   "sources": [
     {
-      "title": "Foster Wales: find the Foster Wales team in your local area",
-      "url": "https://fosterwales.gov.wales/your-local-authority/"
-    },
-    {
-      "title": "About Foster Wales",
+      "title": "Foster Wales: about us",
       "url": "https://fosterwales.gov.wales/about-us"
     },
     {
+      "title": "Foster Wales: find your local team",
+      "url": "https://fosterwales.gov.wales/your-local-authority/"
+    },
+    {
+      "title": "Welsh Government: children looked after by local authorities, April 2024 to March 2025 (16 July 2026)",
+      "url": "https://www.gov.wales/children-looked-after-local-authorities-april-2024-march-2025-html"
+    },
+    {
+      "title": "Welsh Government: removing profit from care, newsletter, June 2026",
+      "url": "https://www.gov.wales/removing-profit-care-children-looked-after-newsletter-june-2026-html"
+    },
+    {
+      "title": "Welsh Government: removing profit from care, leaflet for foster carers (December 2025)",
+      "url": "https://www.gov.wales/sites/default/files/publications/2025-12/removing-profit-from-care-children-looked-after-information-leaflet-for-foster-carers.pdf"
+    },
+    {
       "title": "Foster Wales: guide to foster carer pay (2026/2027 allowances)",
-      "url": "https://fosterwales.gov.wales/?p=1021"
+      "url": "https://fosterwales.gov.wales/guide-to-foster-carer-pay/"
     },
     {
-      "title": "Wales leading the way: profit removed from children's homes, fostering and secure accommodation from 1 April (Welsh Government, 10 March 2026)",
-      "url": "https://www.gov.wales/wales-leading-way-profit-removed-childrens-homes-fostering-and-secure-accommodation-1-april"
+      "title": "The Fostering Network: foster care allowances",
+      "url": "https://www.thefosteringnetwork.org.uk/policy-and-campaigns/empowering-children-and-young-people/allowances/"
     },
     {
-      "title": "Removing profit from the care of children looked after newsletter: June 2026 (Welsh Government)",
-      "url": "https://www.gov.wales/node/76959"
+      "title": "Herald.Wales: Ceredigion foster carers to receive £560 a week (28 October 2026)",
+      "url": "https://herald.wales/mid-wales/ceredigion-mid-wales/ceredigion-foster-carers-560-week-council-tax-relief/"
     },
     {
       "title": "Fostering Today: fostering agencies in North Wales",
