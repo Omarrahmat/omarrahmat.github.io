@@ -1,0 +1,145 @@
+[
+  {
+    "id": "alliance-foster-care",
+    "areasServed": [
+      "Northamptonshire"
+    ],
+    "sources": [
+      {
+        "url": "https://assets.ctfassets.net/qgpn44y3rm46/4HGqJV2HkdQk3DPKsIKH3A/3cd849424fdab9e2b73ad8af7a11776b/Alliance_Foster_Care_-_Statement_of_Purpose_-_June_2026.pdf",
+        "retrievedOn": "2026-12-14",
+        "supports": [
+          "areasServed"
+        ]
+      }
+    ],
+    "notes": "Alliance Foster Care Statement of Purpose (April 2026), Introduction list. Held under check C on 17 Dec, released 18 Dec 2026 17:41 (team_log 1258)."
+  },
+  {
+    "id": "orange-grove-fostercare-three-shires",
+    "areasServed": [
+      "Northamptonshire"
+    ],
+    "sources": [
+      {
+        "url": "https://www.orangegrovefostercare.co.uk/regions/milton-keynes/",
+        "retrievedOn": "2026-12-15",
+        "supports": [
+          "areasServed"
+        ]
+      }
+    ],
+    "notes": "Orange Grove's own Milton Keynes page names these places. Held under check C on 17 Dec, released 18 Dec 2026 17:41 (team_log 1258)."
+  },
+  {
+    "id": "happy-hearts-foster-care",
+    "areasServed": [
+      "Birmingham",
+      "West Midlands"
+    ],
+    "sources": [
+      {
+        "url": "https://happyheartsfostercare.co.uk/faqs/",
+        "retrievedOn": "2026-12-17",
+        "supports": [
+          "areasServed"
+        ]
+      }
+    ],
+    "notes": "Happy Hearts' own FAQs page: works 'right across the West Midlands, including but not limited to' these places. Held under check C on 17 Dec, released 18 Dec 2026 17:41 (team_log 1258)."
+  },
+  {
+    "id": "outset-fostering-agency",
+    "areasServed": [
+      "Birmingham",
+      "Kent"
+    ],
+    "sources": [
+      {
+        "url": "https://www.outsetfostering.co.uk/",
+        "retrievedOn": "2026-12-17",
+        "supports": [
+          "areasServed"
+        ]
+      }
+    ],
+    "notes": "Outset's own home page, 'Areas we cover' list. Held under check C on 17 Dec, released 18 Dec 2026 17:41 (team_log 1258)."
+  },
+  {
+    "id": "five-rivers-fostering-service-salisbury",
+    "areasServed": [
+      "Hampshire",
+      "Salisbury",
+      "Southampton",
+      "Portsmouth",
+      "Basingstoke",
+      "Bournemouth",
+      "Poole",
+      "Winchester",
+      "Andover",
+      "Gosport",
+      "Romsey",
+      "Dorchester",
+      "Weymouth",
+      "Trowbridge"
+    ],
+    "sources": [
+      {
+        "url": "https://five-rivers.org/fostering/locations/",
+        "retrievedOn": "2026-12-18",
+        "supports": [
+          "areasServed"
+        ]
+      },
+      {
+        "url": "https://five-rivers.org/fostering/hub/south-east-hampshire/",
+        "retrievedOn": "2026-12-18",
+        "supports": [
+          "areasServed"
+        ]
+      }
+    ],
+    "notes": "Five Rivers' own local fostering services list, 'South East - Hampshire' group; the hub page gives the same address as this Ofsted registration (Unit 3, London Road Office Park, Salisbury). Local coverage desk, 18 Dec 2026 17:41."
+  },
+  {
+    "id": "five-rivers-fostering-service-west-country",
+    "areasServed": [
+      "Devon",
+      "Exeter",
+      "Plymouth"
+    ],
+    "sources": [
+      {
+        "url": "https://five-rivers.org/fostering/locations/",
+        "retrievedOn": "2026-12-18",
+        "supports": [
+          "areasServed"
+        ]
+      },
+      {
+        "url": "https://five-rivers.org/wp-content/uploads/2020/05/Five-Rivers-Child-Care-Fostering-Service-Statement-of-Purpose-April-2020-V9.pdf",
+        "retrievedOn": "2026-12-18",
+        "supports": [
+          "areasServed"
+        ]
+      }
+    ],
+    "notes": "Five Rivers' own local fostering services list names Exeter (West Country - East Devon) and Plymouth (West Country - West Devon); its April 2020 Statement of Purpose office list puts Exeter - Devon under the West Country registered service. Local coverage desk, 18 Dec 2026 17:41."
+  },
+  {
+    "id": "blossom-fostering-services",
+    "areasServed": [
+      "Bedfordshire"
+    ],
+    "sources": [
+      {
+        "url": "https://blossomfostering.co.uk/types-of-foster-care/",
+        "retrievedOn": "2026-12-18",
+        "supports": [
+          "areasServed"
+        ]
+      }
+    ],
+    "notes": "Blossom's own page: foster care 'to meet the needs of children across Bedfordshire'. Luton is its office address only and is not added. Local coverage desk, 18 Dec 2026 17:41."
+  }
+]
