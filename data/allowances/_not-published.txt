@@ -264,3 +264,13 @@ city-of-edinburgh-council-fostering, 2026-12-13, re-check (hand-off 1104): counc
 essex-fostering, 2026-12-16, re-check (hand-off 1182): mainstream page gives 2026-27 professional fees (£265 ages 0-10, £325 ages 11-18) but the age-band allowance table (£199.71-£301.21) states no year; not published
 norfolk-fostering-service, 2026-12-17, re-check (hand-off 1237): earn page gives allowance £201-£267 and fee £260-£925 as ranges with no year and no age-band scale; the placement fees page gives a lower standard fee (£227), also undated
 hertfordshire-county-council-fostering-service, 2026-12-17, re-check (hand-off 1237): fostering-payments page £203-£298 and skills £212.50/£305.17 still undated; the approved-carers page is now titled "payment policy 2026-27" in search but the copy we can open is the 2020/21 text, so the figures could not be confirmed
+foster-wales-gwynedd, 2026-12-18, re-check (hand-off 1267): still ranges only (allowance £229-£261, fee £109-£438), no bands, no year
+foster-wales-anglesey, 2026-12-18, re-check (hand-off 1267): ranges only (allowance £212.93-£284.30, fee £140-£220 per child), no bands, no year; council PDF "Foster Carers Uplift Core Offer" (March 2025 Executive) would not open
+foster-wales-monmouthshire, 2026-12-18, re-check (hand-off 1267): allowance £253-£273, fee £100-£200 per child, no year; same allowances were announced 26 March 2025; council fees paper PDF refuses automated reading
+foster-wales-neath-port-talbot, 2026-12-18, re-check (hand-off 1267): allowance £208-£260 by age, carer allowance by type of care with no amount, no year
+foster-wales-newport, 2026-12-18, re-check (hand-off 1267): ranges only (allowance £204-£255, fee £139-£183), no bands, no year
+foster-wales-pembrokeshire, 2026-12-18, re-check (hand-off 1267): ranges only (allowance £274-£312, fee from £178), no year; 13 Apr 2026 news announces an April 2026 rise with no amounts; its newsroom image "Foster Wales allowances" could not be opened
+foster-wales-powys, 2026-12-18, re-check (hand-off 1267): child allowance £250, fee £250-£1164, no bands, no year
+foster-wales-swansea, 2026-12-18, re-check (hand-off 1267): allowance £246-£298, fee amount not given; blog gives a £442 minimum total; no 2026-27 wording
+foster-wales-torfaen, 2026-12-18, re-check (hand-off 1267): allowance £204-£255, fee £175.81, no bands, no year
+foster-wales-vale-of-glamorgan, 2026-12-18, re-check (hand-off 1267): ranges only (allowance £208-£260, fee £176-£308), no bands, no year

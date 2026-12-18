@@ -1,0 +1,30 @@
+{
+  "slug": "devon",
+  "council": "Devon County Council",
+  "nation": "England",
+  "year": "2026-27",
+  "retrievedOn": "2026-12-18",
+  "sourceUrl": "https://www.fosteringdevon.org.uk/document/fostering-allowances/",
+  "sourceTitle": "Fostering Allowances for the Child and Foster Carer Fees, April 2026 to 31 March 2027 (Fostering Devon, Devon County Council)",
+  "allowances": [
+    { "label": "Under 16", "weekly": 237.44, "note": "Flat rate, from Monday 30 March 2026" },
+    { "label": "Over 16", "weekly": 267.05, "note": "Flat rate, from Monday 30 March 2026" }
+  ],
+  "fees": [
+    { "label": "Core fee, child aged 0 to 4", "weekly": 250.04 },
+    { "label": "Core fee, child aged 5 to 17", "weekly": 300.02 },
+    { "label": "Higher core fee 1, child aged 0 to 4", "weekly": 350, "note": "High level of additional needs" },
+    { "label": "Higher core fee 2, child aged 5 to 17", "weekly": 400.05, "note": "High level of additional needs" },
+    { "label": "Higher core fee 3", "weekly": 450.03, "note": "For example, a move to foster care as an alternative to residential care, or a child who needs a solo foster home" },
+    { "label": "Higher core fee 4, child aged 0 to 17", "weekly": 500.01, "note": "Highly complex medical needs or significant disabilities" }
+  ],
+  "feesNote": "Fully approved Fostering Devon carers receive one fee for each child, on top of the child's allowance. It depends on the child's age and assessed needs and on the carer's skills. The service decides requests for a higher core fee, put forward by the child's social worker and the carer's supervising social worker.",
+  "extras": [
+    "Extra weeks of the child's allowance each year: one in December (or for another cultural celebration), one before the child's birthday and two in July",
+    "Up to 14 nights' holiday a year without the children, with the core fee still paid for each child (the child's allowance is not paid for those nights)",
+    "A refund of up to half of the county council's share of council tax, based on the weeks a carer has looked after children",
+    "Mileage at 45p a mile"
+  ],
+  "summary": "Fostering Devon pays a flat weekly allowance for each child, £237.44 under 16 and £267.05 over 16, plus a weekly fee for the carer of £250.04 for a child aged 0 to 4 or £300.02 for a child aged 5 to 17, with four higher fees for children with greater needs. The council says it will hold its allowance at this level until the national minimum for each age group catches up, then raise it in line with the minimum. A separate general page on its site still mentions a £366 weekly minimum without a date, so ask Fostering Devon to confirm the figures for your situation.",
+  "areaNames": ["Devon", "Exeter"]
+}
