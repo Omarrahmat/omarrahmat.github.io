@@ -1,17 +1,57 @@
 {
   "slug": "maidenhead",
-  "updatedOn": "2026-11-30",
+  "updatedOn": "2026-12-18",
   "paragraphs": [
-    "Maidenhead is the largest town in the Royal Borough of Windsor and Maidenhead, where the council's fostering is delivered by Achieving for Children, a not-for-profit service owned jointly by the Royal Borough, Kingston and Richmond. People in Maidenhead can foster through that service or with one of the independent agencies shown above that cover the town. Our Windsor and Maidenhead page looks at the borough as a whole.",
-    "The council describes a shortage of foster carers locally. It says that without enough carers nearby, some children have to live away from their family, friends and school, and some are separated from their siblings. Reporting in January 2026, the Maidenhead Advertiser quoted the council as saying some children had been placed outside the borough or in residential homes when local carers could not be found.",
-    "For carers registered with Achieving for Children, the council lists a welcome payment, a weekly fostering fee, a child allowance at the London rate and reimbursement of council tax while a child is placed, as well as training, individual support from a social worker and group support. In 2025 the council said Ofsted had rated the fostering service good.",
-    "You need to be over 21 and to have time to care for a young person, whether for a few days or until they are grown up. The council says age, income, gender, sexuality, marital status and culture do not stop someone being a good carer. During Foster Care Fortnight in 2025 Achieving for Children held a drop-in at Norden Farm in Maidenhead. Talk to the council's service and to two or three of the agencies above, and compare what each pays and how it supports carers, before you decide."
+    "Maidenhead is where the Royal Borough of Windsor and Maidenhead's own fostering is based: the council's service is registered with Ofsted at the Town Hall in St Ives Road. It is run by Achieving for Children, a not-for-profit fostering agency owned by the Royal Borough together with Kingston and Richmond councils. The independent agencies shown above offer another route for people living in the town. The difference matters when a child needs a home. Achieving for Children says its own carers are first in line to be matched with local children. An independent agency is asked by a number of councils, so its carers may look after children from the borough or from further away.",
+    "The council has said there is a shortage of foster carers in the borough and that, as a result, some children end up living far from family, friends and school. In January 2026 its cabinet member for children's services told the Maidenhead Advertiser that, as in many areas, experienced carers had retired and not been replaced.",
+    "Ofsted rated the fostering service good in all areas after an inspection in February 2025. The inspectorate returned in January 2026 for a two-day visit on how the borough's children's services find and match homes for children in care, and the council said its findings included strengths in kinship care, the virtual school and relationships with social workers.",
+    "People who foster directly with the council's service are offered a welcome payment, a weekly fee, a child allowance at the London rate and their council tax back while a child is placed with them, plus training and one-to-one and group support. No amounts are given on the council pages we read, and our Windsor and Maidenhead pay page explains that we have not found a current scale, so ask for the figures in writing.",
+    "The council looks for people over 21 with time to care for a child, whether for a few days or until adulthood. It says income, marital status, gender, sexuality and culture do not affect whether you can be a good carer. Our Windsor, Slough and Berkshire pages list services nearby."
   ],
   "sources": [
-    { "title": "Fostering with the Royal Borough of Windsor and Maidenhead", "url": "https://www.rbwm.gov.uk/fostering" },
-    { "title": "Royal Borough residents encouraged to start their fostering journey (RBWM, 13 May 2025)", "url": "https://www.rbwm.gov.uk/news/2025/royal-borough-residents-encouraged-start-their-fostering-journey" },
-    { "title": "RBWM cabinet member welcomes government plans to tackle shortage in foster carers (Maidenhead Advertiser, 9 January 2026)", "url": "https://www.maidenhead-advertiser.co.uk/gallery/council-and-politics/703059/rbwm-cabinet-member-welcomes-government-plans-to-tackle-shortage-in-foster-carers.html" },
-    { "title": "About fostering (Achieving for Children)", "url": "https://www.achievingforchildren.org.uk/pages/fostering/about-fostering" },
-    { "title": "Fostering Today: fostering agencies in Windsor and Maidenhead", "url": "https://fosteringtoday.com/fostering-agencies/windsor-and-maidenhead/" }
+    {
+      "title": "Ofsted: Achieving for Children, fostering service (URN 2576030)",
+      "url": "https://reports.ofsted.gov.uk/provider/4/2576030"
+    },
+    {
+      "title": "Achieving for Children: about fostering",
+      "url": "https://www.achievingforchildren.org.uk/pages/fostering/about-fostering"
+    },
+    {
+      "title": "Royal Borough of Windsor and Maidenhead: fostering",
+      "url": "https://www.rbwm.gov.uk/children-and-families/fostering-royal-borough-windsor-and-maidenhead"
+    },
+    {
+      "title": "Royal Borough: residents encouraged to start their fostering journey (13 May 2025)",
+      "url": "https://www.rbwm.gov.uk/news/2025/royal-borough-residents-encouraged-start-their-fostering-journey"
+    },
+    {
+      "title": "Royal Borough: fostering rated good in all areas (19 March 2025)",
+      "url": "https://www.rbwm.gov.uk/news/2025/fostering-royal-borough-rated-good-all-areas"
+    },
+    {
+      "title": "Achieving for Children: Windsor and Maidenhead focused visit (18 February 2026)",
+      "url": "https://www.achievingforchildren.org.uk/blog_articles/5457-windsor-and-maidenhead-focused-visit"
+    },
+    {
+      "title": "Maidenhead Advertiser: government plans to tackle shortage in foster carers (9 January 2026)",
+      "url": "https://www.maidenhead-advertiser.co.uk/gallery/council-and-politics/703059/rbwm-cabinet-member-welcomes-government-plans-to-tackle-shortage-in-foster-carers.html"
+    },
+    {
+      "title": "Fostering Today: Windsor and Maidenhead foster carer pay",
+      "url": "https://fosteringtoday.com/fostering-allowance/windsor-and-maidenhead/"
+    },
+    {
+      "title": "Fostering Today: fostering agencies in Windsor",
+      "url": "https://fosteringtoday.com/fostering-agencies/windsor/"
+    },
+    {
+      "title": "Fostering Today: fostering agencies in Slough",
+      "url": "https://fosteringtoday.com/fostering-agencies/slough/"
+    },
+    {
+      "title": "Fostering Today: fostering agencies in Berkshire",
+      "url": "https://fosteringtoday.com/fostering-agencies/berkshire/"
+    }
   ]
 }

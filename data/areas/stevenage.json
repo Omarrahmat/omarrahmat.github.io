@@ -1,12 +1,12 @@
 {
   "slug": "stevenage",
-  "updatedOn": "2026-11-30",
+  "updatedOn": "2026-12-18",
   "paragraphs": [
-    "Stevenage is in Hertfordshire, so children in care from the town are looked after by Hertfordshire County Council's not-for-profit fostering service and by the agencies shown above. The council's fostering team has offices in Stevenage, where most of its training courses are held, and it is part of Foster East, a group of councils in the East of England that share out-of-hours support.",
-    "Hertfordshire says it is short of carers for brothers and sisters: more than half of its children in care are siblings, and 56% of sibling groups are split up. It also needs emergency carers who take a child for around ten days, long-term carers, usually for children aged seven and over, carers for separated migrant children, who are usually teenagers, and carers for its NEST scheme for children who would otherwise live in a children's home.",
-    "You need to be over 21 and in good general health, with at least one spare bedroom; you can keep working and you do not need to be a parent. The council describes a social worker with monthly supervision, a carer buddy, support at any hour, preparation and core training, and an annual review.",
-    "The council pays a weekly allowance for each child, plus a weekly skills payment, mileage, a setting-up fee, holiday and birthday allowances and a uniform allowance. Emergency carers receive a daily retainer, and NEST carers a higher skills payment.",
-    "Our Hertfordshire page covers the whole county, and our Hitchin and Luton pages cover the places nearby. Talk to the council's team and to two or three of the services above before you decide."
+    "Stevenage is one of the more convenient places in Hertfordshire to foster for the county council, because most of the council's carer training is held either at its offices in the town or at Apsley, near Hemel Hempstead. Hertfordshire County Council is responsible for children in care from Stevenage. The independent agencies shown above also recruit in the town, with training and support of their own.",
+    "Keeping brothers and sisters together is one of the council's main appeals. It says more than half of the children in its care are siblings, and that 56% of its sibling groups are split up because it does not have enough carers. You would need a spare room for each child, although some siblings of the same sex can share. The Comet has featured a Stevenage couple who foster a sibling group and support other families as hub carers, as part of the council's Foster with Pride campaign for LGBTQ+ carers.",
+    "A very different role is NEST, for children who need intensive, nurturing care. One carer has to be at home full time, with a spare bedroom and no children under 16 living in the house. In return there is an eight-week training programme, a meeting every two weeks with a senior practitioner for the first six months, and a higher skills payment than in other types of fostering.",
+    "All the council's carers have their own social worker with monthly supervision, an experienced carer as a buddy, and an out-of-hours line in the evenings and at weekends. The council pays an allowance for each child and, above its foundation level, a weekly skills payment. Its payments page does not say which year its figures are for, so check the current rates when you enquire.",
+    "To find out more, join one of the council's online information evenings, from 7pm to 8.30pm on 11 January, 10 February, 11 March or 12 April 2027. Put the same questions to two or three of the agencies above. Our Hitchin, Hertford and Luton pages cover places nearby, and the Hertfordshire page the whole county."
   ],
   "sources": [
     {
@@ -15,35 +15,39 @@
     },
     {
       "title": "Hertfordshire County Council: keep us together",
-      "url": "https://www.hertfordshire.gov.uk/services/childrens-social-care/fostering/campaigns/keep-us-together.aspx"
+      "url": "https://www.hertfordshire.gov.uk/fostersiblings"
     },
     {
-      "title": "Hertfordshire County Council: recruiting now",
-      "url": "https://www.hertfordshire.gov.uk/services/childrens-social-care/fostering/campaigns/recruiting-now.aspx"
+      "title": "The Comet: Stevenage LGBTQ+ foster carers urge others to consider fostering",
+      "url": "https://www.thecomet.net/news/24196412.stevenage-lgbtq-foster-carers-urge-others-consider-fostering/"
     },
     {
-      "title": "Hertfordshire County Council: types of fostering",
-      "url": "https://www.hertfordshire.gov.uk/services/childrens-social-care/fostering/types-of-fostering.aspx"
-    },
-    {
-      "title": "Fostering Today: fostering agencies in Hertfordshire",
-      "url": "https://fosteringtoday.com/fostering-agencies/hertfordshire/"
-    },
-    {
-      "title": "Fostering Today: fostering agencies in Hitchin",
-      "url": "https://fosteringtoday.com/fostering-agencies/hitchin/"
-    },
-    {
-      "title": "Fostering Today: fostering agencies in Luton",
-      "url": "https://fosteringtoday.com/fostering-agencies/luton/"
+      "title": "Hertfordshire County Council: NEST fostering",
+      "url": "https://www.hertfordshire.gov.uk/nestfostering"
     },
     {
       "title": "Hertfordshire County Council: fostering payments",
       "url": "https://www.hertfordshire.gov.uk/services/childrens-social-care/fostering/fostering-payments.aspx"
     },
     {
-      "title": "Hertfordshire County Council: foster a teenager",
-      "url": "https://www.hertfordshire.gov.uk/services/childrens-social-care/fostering/campaigns/foster-a-teenager.aspx"
+      "title": "Hertfordshire County Council: fostering information events",
+      "url": "https://www.hertfordshire.gov.uk/services/childrens-social-care/fostering/open-events.aspx"
+    },
+    {
+      "title": "Fostering Today: fostering agencies in Hitchin",
+      "url": "https://fosteringtoday.com/fostering-agencies/hitchin/"
+    },
+    {
+      "title": "Fostering Today: fostering agencies in Hertford",
+      "url": "https://fosteringtoday.com/fostering-agencies/hertford/"
+    },
+    {
+      "title": "Fostering Today: fostering agencies in Luton",
+      "url": "https://fosteringtoday.com/fostering-agencies/luton/"
+    },
+    {
+      "title": "Fostering Today: fostering agencies in Hertfordshire",
+      "url": "https://fosteringtoday.com/fostering-agencies/hertfordshire/"
     }
   ]
 }
