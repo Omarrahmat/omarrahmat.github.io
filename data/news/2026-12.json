@@ -504,5 +504,56 @@
         "date": "2026-12-16"
       }
     ]
+  },
+  {
+    "slug": "foster-carer-minimum-allowance-england-2027-28-rise-provisional-settlement-december-2026",
+    "title": "England's minimum fostering allowance to rise by 2.92% in 2027-28, council funding plans say",
+    "standfirst": "Funding plans for English councils published on 17 December include the rise, but the new weekly amounts for each age group are still to come.",
+    "publishedOn": "2026-12-18",
+    "eventDate": "2026-12-17",
+    "topics": [
+      "policy",
+      "pay-and-allowances",
+      "england"
+    ],
+    "body": [
+      "The minimum allowance for foster carers in England will go up by 2.92% in 2027-28. The figure appears in the provisional local government finance settlement, the government's yearly plan for council funding, which was published for consultation on 17 December 2026. It repeats the percentage first given in a government policy statement on 26 November.",
+      "The National Minimum Allowance is the least a foster carer in England should receive each week towards the cost of looking after a child. The government says it is raised routinely each year, taking account of the inflation and earnings forecasts of the Office for Budget Responsibility and what councils can afford. Ministers had already said it would rise by at least 2.5% a year over the current multi-year settlement.",
+      "The settlement does not give the new weekly amounts. The Fostering Network, the UK charity for foster carers, also says on its website that it is waiting for the exact figures. Until they are published, the current rates are the ones to use. For the tax year from 6 April 2026 to 5 April 2027 they run from £176 a week for a child aged 0 to 2 to £267 for a young person aged 16 or 17 in most of England. In the South East the range is £195 to £298, and in London it is £205 to £309.",
+      "The charity's view is that the minimum allowances set by governments across the UK are not enough, have not kept pace with inflation and do not cover the full cost of caring for a child. It publishes its own, higher, recommended rates for 2027-28.",
+      "The same plans include £853 million in 2027-28 for the Families First Partnership programme, which pays for earlier help for families, multi-agency child protection teams and support for family networks. That money is ringfenced for those purposes, so it is not a fund for foster carers' pay.",
+      "What this means if you foster, or are thinking about it: the national figure is a minimum, and what you receive depends on your fostering service. Official guidance says you might get more depending on the child's needs, how many children you foster, your skills and experience, and the service itself. A rise in the minimum does not tell you what will happen to any fee paid on top. It is worth asking your service when it will set its 2027-28 rates, and whether both the allowance and the fee will change. These rates are for England only; Scotland, Wales and Northern Ireland make their own arrangements.",
+      "The consultation is open until 14 January 2027. None of its questions asks about the fostering allowance itself. The government will respond in the new year alongside the final settlement, which the Local Government Association expects in late January or early February. The official guidance says the allowance is updated every April, and we will report the new weekly amounts once they are published."
+    ],
+    "sources": [
+      {
+        "title": "Provisional Local Government Finance Settlement 2027 to 2028: consultation",
+        "url": "https://www.gov.uk/government/consultations/provisional-local-government-finance-settlement-2027-to-2028-consultation/provisional-local-government-finance-settlement-2027-to-2028-consultation",
+        "publisher": "Ministry of Housing, Communities and Local Government",
+        "date": "2026-12-17"
+      },
+      {
+        "title": "Local government finance policy statement 2027 to 2028",
+        "url": "https://www.gov.uk/government/publications/local-government-finance-policy-statement-2027-to-2028/local-government-finance-policy-statement-2027-to-2028",
+        "publisher": "Ministry of Housing, Communities and Local Government",
+        "date": "2026-11-26"
+      },
+      {
+        "title": "Help and support for foster carers in England: help with the cost of fostering",
+        "url": "https://www.gov.uk/support-for-foster-carers/help-with-the-cost-of-fostering",
+        "publisher": "GOV.UK"
+      },
+      {
+        "title": "Provisional Local Government Finance Settlement 2027/28: factual briefing",
+        "url": "https://www.local.gov.uk/lgfs-2027-28",
+        "publisher": "Local Government Association",
+        "date": "2026-12-17"
+      },
+      {
+        "title": "Foster care allowances",
+        "url": "https://www.thefosteringnetwork.org.uk/policy-and-campaigns/empowering-children-and-young-people/allowances/",
+        "publisher": "The Fostering Network"
+      }
+    ]
   }
 ]
