@@ -274,3 +274,4 @@ foster-wales-powys, 2026-12-18, re-check (hand-off 1267): child allowance £250,
 foster-wales-swansea, 2026-12-18, re-check (hand-off 1267): allowance £246-£298, fee amount not given; blog gives a £442 minimum total; no 2026-27 wording
 foster-wales-torfaen, 2026-12-18, re-check (hand-off 1267): allowance £204-£255, fee £175.81, no bands, no year
 foster-wales-vale-of-glamorgan, 2026-12-18, re-check (hand-off 1267): ranges only (allowance £208-£260, fee £176-£308), no bands, no year
+worcestershire-fostering, 2026-12-18, re-check (hand-off 1285): "How much do foster carers get paid?" page gives a full table (allowance £176-£267, skills £110/£160/£220) but labels it "correct as of 1 April 2025"; no 2026-27 wording
