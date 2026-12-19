@@ -1,0 +1,186 @@
+[
+  {
+    "id": "children-first-fostering-agency",
+    "areasServed": [
+      "London",
+      "Essex",
+      "Kent",
+      "Hertfordshire",
+      "Bedford",
+      "Norfolk"
+    ],
+    "sources": [
+      {
+        "url": "https://assets.ctfassets.net/qgpn44y3rm46/67SaHVTUTLgHpiLSEgU8nn/37147809b1cad0bb542b9cfeb8a43561/Children_First_Statement_of_Purpose_-_September_2026.pdf",
+        "retrievedOn": "2026-12-19",
+        "supports": [
+          "areasServed"
+        ]
+      }
+    ],
+    "notes": "Own Statement of Purpose (September 2026, URN SC034253 on the cover): approved foster carers across, and placements in, these places."
+  },
+  {
+    "id": "national-fostering-agency-north-west",
+    "areasServed": [
+      "Cheshire",
+      "Lancashire",
+      "Liverpool",
+      "Manchester",
+      "Merseyside"
+    ],
+    "sources": [
+      {
+        "url": "https://assets.ctfassets.net/qgpn44y3rm46/3RbLMRDj0ukAK94SQ0te9w/e200a0415ebaf10d058e3bed49c4f29a/NFA_North_West_-_Statement_of_Purpose_-_June_2026_Update.pdf",
+        "retrievedOn": "2026-12-19",
+        "supports": [
+          "areasServed"
+        ]
+      }
+    ],
+    "notes": "Own Statement of Purpose (June 2026 update, URN 1234377 on the cover): service to children and foster carers across these places."
+  },
+  {
+    "id": "national-fostering-agency-north-west",
+    "areasServed": [
+      "Greater Manchester"
+    ],
+    "sources": [
+      {
+        "url": "https://www.nationalfosteringgroup.co.uk/find-our-agencies/fostering-in-preston/",
+        "retrievedOn": "2026-12-19",
+        "supports": [
+          "areasServed"
+        ]
+      }
+    ],
+    "notes": "The group site describes NFA North West as supporting carers from Lancashire to Cheshire, Merseyside and Greater Manchester."
+  },
+  {
+    "id": "fostering-solutions-wales",
+    "areasServed": [
+      "North Wales"
+    ],
+    "sources": [
+      {
+        "url": "https://www.nationalfosteringgroup.co.uk/fostering-solutions/wales/",
+        "retrievedOn": "2026-12-19",
+        "supports": [
+          "areasServed"
+        ]
+      },
+      {
+        "url": "https://assets.ctfassets.net/qgpn44y3rm46/6lLmAC8QOWi9uEHsAkGZEL/e075f8e6099c13ceba5f978fdd9be24f/Fostering_Solutions_Wales_-_Statement_of_Purpose_-_December_2026.pdf",
+        "retrievedOn": "2026-12-19",
+        "supports": [
+          "areasServed"
+        ]
+      }
+    ],
+    "notes": "Own page and Statement of Purpose (December 2026): services for foster families across North Wales. It says all six North Wales authorities but does not name them, so no county is added. The Regent Street, Wrexham address on both matches the CIW record."
+  },
+  {
+    "id": "compass-fostering-south",
+    "areasServed": [
+      "Winchester"
+    ],
+    "sources": [
+      {
+        "url": "https://www.compassfostering.com/locations/fostering-winchester/",
+        "retrievedOn": "2026-12-19",
+        "supports": [
+          "areasServed"
+        ]
+      }
+    ],
+    "notes": "Own Winchester page: urgent need for foster carers in Winchester; located in the Compass Fostering South region."
+  },
+  {
+    "id": "compass-fostering-south",
+    "areasServed": [
+      "Andover"
+    ],
+    "sources": [
+      {
+        "url": "https://www.compassfostering.com/locations/fostering-andover/",
+        "retrievedOn": "2026-12-19",
+        "supports": [
+          "areasServed"
+        ]
+      }
+    ],
+    "notes": "Own Andover page: urgent need for foster carers in Andover; located in the Compass Fostering South region."
+  },
+  {
+    "id": "compass-fostering-west",
+    "areasServed": [
+      "Salisbury"
+    ],
+    "sources": [
+      {
+        "url": "https://www.compassfostering.com/locations/fostering-in-salisbury/",
+        "retrievedOn": "2026-12-19",
+        "supports": [
+          "areasServed"
+        ]
+      }
+    ],
+    "notes": "Own Salisbury page: urgent need for foster carers in Salisbury; located in the Compass Fostering West region."
+  },
+  {
+    "id": "isp-southampton",
+    "areasServed": [
+      "Winchester"
+    ],
+    "sources": [
+      {
+        "url": "https://ispfostering.org.uk/locations/winchester/",
+        "retrievedOn": "2026-12-19",
+        "supports": [
+          "areasServed"
+        ]
+      }
+    ],
+    "notes": "Own Winchester page: looking for people interested in fostering in Winchester and surrounding areas; gives the Ashurst, Southampton office. A team heading on the page says East Sussex."
+  },
+  {
+    "id": "orange-grove-fostercare-southern-counties",
+    "areasServed": [
+      "Winchester"
+    ],
+    "sources": [
+      {
+        "url": "https://www.orangegrovefostercare.co.uk/locations/winchester/",
+        "retrievedOn": "2026-12-19",
+        "supports": [
+          "areasServed"
+        ]
+      }
+    ],
+    "notes": "Own Winchester page addresses people living in Winchester who want to foster; gives the Albourne, West Sussex office."
+  },
+  {
+    "id": "fusion-fostering-south-central",
+    "areasServed": [
+      "Winchester",
+      "Salisbury",
+      "Weymouth",
+      "Bournemouth",
+      "Poole",
+      "Southampton",
+      "Portsmouth",
+      "Basingstoke",
+      "Reading"
+    ],
+    "sources": [
+      {
+        "url": "https://fusionfostering.com/areas-we-cover/fostering-in-south-central-england/",
+        "retrievedOn": "2026-12-19",
+        "supports": [
+          "areasServed"
+        ]
+      }
+    ],
+    "notes": "Own South Central page lists these places as included in its area; gives the Cams Hall, Fareham office."
+  }
+]
