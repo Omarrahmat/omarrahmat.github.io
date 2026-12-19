@@ -1,0 +1,53 @@
+{
+  "slug": "southend-on-sea",
+  "council": "Southend-on-Sea City Council",
+  "nation": "England",
+  "year": "2026-27",
+  "retrievedOn": "2026-12-19",
+  "sourceUrl": "https://www.southendfostering.co.uk/fees-and-allowances",
+  "sourceTitle": "Fees and Allowances (Southend Fostering, Southend-on-Sea City Council)",
+  "allowances": [
+    {
+      "label": "0 to 4 years",
+      "weekly": 189.93
+    },
+    {
+      "label": "5 to 10 years",
+      "weekly": 215.17
+    },
+    {
+      "label": "11 to 15 years",
+      "weekly": 259.14
+    },
+    {
+      "label": "16 to 18 years",
+      "weekly": 316.22
+    }
+  ],
+  "fees": [
+    {
+      "label": "Foster Care Fee",
+      "weekly": 210
+    },
+    {
+      "label": "Foster Care Enhanced Fee",
+      "weekly": 315
+    },
+    {
+      "label": "Foster Care Specialist Fee",
+      "weekly": 420
+    }
+  ],
+  "feesNote": "The fee is paid to fully approved Southend carers as well as the child's allowance. The enhanced and specialist fees depend on the carer's level, experience and extra training and on the needs of the child.",
+  "extras": [
+    "£200 a year towards each child's birthday",
+    "£100 a year towards religious or cultural festivals",
+    "Two extra weeks of allowance a year towards a family holiday",
+    "£200 towards a school prom at age 16",
+    "Council tax exemption up to Band D (or the Band D equivalent if you live outside the city) for fully approved carers who meet conditions, including at least 26 weeks of care for a Southend child in the year"
+  ],
+  "summary": "Southend Fostering pays a weekly allowance for each child of £189.93 to £316.22, depending on age, with a fee for the carer of £210, £315 or £420 on top. The page does not print the words 2026-27: it says the council has increased its fees and allowances and that its financial package was launched in April 2026, and that it reviews them every year. Ask the fostering team to confirm the figures that would apply to you.",
+  "areaNames": [
+    "Southend-on-Sea"
+  ]
+}
