@@ -1,12 +1,12 @@
 {
   "slug": "basingstoke",
-  "updatedOn": "2026-12-19",
+  "updatedOn": "2026-12-16",
   "paragraphs": [
     "Basingstoke has a borough council, but it does not run fostering. That falls to Hampshire County Council, whose service, Fostering Hampshire Children, recruits and supports carers across the county. The independent agencies shown above also take enquiries from people living in and around the town. They approve and support their own carers, and look after children when a council asks them to find a home.",
-    "The council's next chances to ask questions are online. Each is an hour with a member of the team and a foster carer, free but ticketed: Friday 8 January 2027 at midday, then 7pm on Monday 18 January, Monday 8 February and Monday 15 March. They cover the types of fostering, the assessment, training and support.",
-    "Once approved, council carers join a Hive, a group of local fostering families with its own support worker, regular meetings, one-to-one help and family events. Basingstoke has two of the county's 23, so the people you turn to for advice should be fairly close by.",
-    "Hampshire considers anyone over 21, with no upper limit. The child must have their own bedroom. Renting is fine if your landlord agrees and you have no arrears, and you can keep working if you are flexible enough to support a child during the week. If you smoke or vape, the council's questions page asks for proof that you stopped at least 12 months before assessment if you want to foster under-fives or children with certain health needs. Expect eight to twelve assessment visits, some online and some in person, and four to six months overall.",
-    "The council says about 1,800 children and young people are in care across Hampshire. On money, its website gives weekly amounts without saying which year they are for, so ask for the current scale. Every service here must pay at least the national minimum for the South East, which is £195 to £298 a week depending on the child's age until 5 April 2027. Ask each one what it adds as a fee, and how far from Basingstoke the children it places usually come. Our Hampshire, Reading, Berkshire and Aldershot pages cover the places nearest to you."
+    "You can meet the council's team in person before Christmas. It has a stand at Festival Place on Thursday 17 December 2026, from 9.30am to 5pm, and another at Chineham Library on Friday 18 December, from 10am to 2pm. Both are free and need no ticket. If you miss them, the council lists online information sessions with a foster carer on 8 and 18 January 2027.",
+    "Once approved, council carers join a Hive: a group of 10 to 15 fostering families with its own support worker, regular meetings and family events. Basingstoke has two of the county's 23, so the people you turn to for advice should be fairly close by.",
+    "Hampshire considers anyone over 21, with no upper limit. The child must have their own bedroom. Renting is fine if your landlord agrees and you have no arrears, and you can keep working if you are flexible enough to support a child during the week. Approval typically takes around six months. In July 2025 the council said it needed 150 new fostering households by the end of 2026, and that December it said the gap between children needing a home and carers available was still widening.",
+    "On money, we have not found a Hampshire pay scale that is clearly dated 2026-27, so ask for the current one. Every service here must pay at least the national minimum for the South East, which is £195 to £298 a week depending on the child's age until 5 April 2027. Ask each service what it adds as a fee, and how far from Basingstoke the children it places usually come. The Hampshire, Reading, Berkshire and Aldershot pages cover the places nearest to you."
   ],
   "sources": [
     {
@@ -14,23 +14,35 @@
       "url": "https://www.hants.gov.uk/socialcareandhealth/fostering/storiesandevents"
     },
     {
+      "title": "Meet us in person: Festival Place, 17 December 2026 (Hampshire County Council)",
+      "url": "https://www.hants.gov.uk/socialcareandhealth/fostering/storiesandevents/events/in-person-fostering-information-session-101226"
+    },
+    {
+      "title": "Meet us in person: Chineham Library, 18 December 2026 (Hampshire County Council)",
+      "url": "https://www.hants.gov.uk/socialcareandhealth/fostering/storiesandevents/events/in-person-fostering-information-session-181226"
+    },
+    {
       "title": "Allowances and the Hampshire Hive (Hampshire County Council)",
       "url": "https://www.hants.gov.uk/hampshirehive"
+    },
+    {
+      "title": "Transferring to Hampshire County Council Fostering Service",
+      "url": "https://www.hants.gov.uk/socialcareandhealth/fostering/discovermore/transfertous"
     },
     {
       "title": "Fostering: frequently asked questions (Hampshire County Council)",
       "url": "https://www.hants.gov.uk/socialcareandhealth/fostering/consideringfostering/faqs"
     },
     {
-      "title": "The fostering journey (Hampshire County Council)",
-      "url": "https://www.hants.gov.uk/socialcareandhealth/fostering/thefosteringprocess"
+      "title": "Could you help change a child's life, one unforgettable moment at a time? (Hampshire County Council, 4 July 2025)",
+      "url": "https://www.hants.gov.uk/News/20250704fostering"
     },
     {
-      "title": "Fostering Hampshire Children (Hampshire County Council)",
-      "url": "https://www.hants.gov.uk/socialcareandhealth/fostering"
+      "title": "Could you give a child a safe home this winter? (Hampshire County Council, 1 December 2025)",
+      "url": "https://www.hants.gov.uk/News/20251201fosteringcampaign"
     },
     {
-      "title": "GOV.UK: help with the cost of fostering",
+      "title": "Help with the cost of fostering (GOV.UK)",
       "url": "https://www.gov.uk/support-for-foster-carers/help-with-the-cost-of-fostering"
     },
     {
@@ -38,20 +50,8 @@
       "url": "https://fosteringtoday.com/fostering-allowance/hampshire/"
     },
     {
-      "title": "Fostering Today: fostering agencies in Hampshire",
+      "title": "Fostering agencies in Hampshire (Fostering Today)",
       "url": "https://fosteringtoday.com/fostering-agencies/hampshire/"
-    },
-    {
-      "title": "Fostering Today: fostering agencies in Reading",
-      "url": "https://fosteringtoday.com/fostering-agencies/reading/"
-    },
-    {
-      "title": "Fostering Today: fostering agencies in Berkshire",
-      "url": "https://fosteringtoday.com/fostering-agencies/berkshire/"
-    },
-    {
-      "title": "Fostering Today: fostering agencies in Aldershot",
-      "url": "https://fosteringtoday.com/fostering-agencies/aldershot/"
     }
   ]
 }
