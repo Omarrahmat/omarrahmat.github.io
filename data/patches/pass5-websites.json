@@ -5,7 +5,7 @@
   "recruitmentUrl": "https://www.acornhouse.co.uk/your-fostering-journey/",
   "phone": null,
   "publicEnquiryEmail": null,
-  "areasServed": ["North West", "North East", "West Midlands / Birmingham", "Yorkshire"],
+  "areasServed": ["North West", "North East", "West Midlands", "Birmingham", "Yorkshire"],
   "fosteringTypes": [],
   "sources": [{"url": "https://www.acornhouse.co.uk/", "retrievedOn": "2026-10-27", "supports": ["website", "recruitmentUrl", "areasServed"]}],
   "notes": "Site publishes an 0845 number (08456 44 9077) which is excluded by the landline/0300/0800 rule. Address on site: Hollinwood Business Centre, Albert Street, Hollinwood, OL8 3QL."
