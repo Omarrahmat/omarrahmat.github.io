@@ -5,19 +5,53 @@
     "A fostering agency in East Sussex may be recruiting anywhere from Hastings and Bexhill to Eastbourne, Lewes or the villages of the Weald, and the services shown above include the county council's own team. Brighton and Hove is separate: the city has its own council and its own fostering service. East Sussex County Council looks first among its own carers when a child needs a home and asks independent agencies when none of them is free. It says 76% of the placements made in 2024/25 were with council carers and 24% with agency carers, so both routes are used here.",
     "The council asks for more than one kind of carer. General fostering can last up to two years. Respite carers give regular weekends, school holidays or one-off breaks, bridging carers fill a few days or weeks while a child moves on, and emergency carers join a rota, for which some fostering or similar experience is needed. Permanence is for children aged seven and over, because younger children more often go on to adoption. Parent and child placements last 12 weeks on average. The council also wants carers for children with special educational needs and disabilities, for short breaks and for longer, and can help with equipment or changes to your home.",
     "The minimum is to be over 21 (nobody is too old), with a spare bedroom and some experience of caring for children. Renting is not a bar and nor is a lack of qualifications. You can start with a phone call, the council's enquiry form or an information session, but you do not have to attend a session to apply. The fostering team is on 01323 464129.",
-    "Council carers have a social worker based locally, a helpline that is open day and night, training and local support groups. A Connections and Support team was working with a quarter of the council's fostering families in early 2026, and the county's first Mockingbird group, where foster families support one another, began in April 2025. When Ofsted reported in February 2024 it rated children's services here good overall, and outstanding for children in care. Since July 2024 the county has also recruited with 19 other councils through Local Authority Fostering South East, which can put you in touch with an existing carer.",
+    "Council carers have a social worker based locally, a helpline that is open day and night, training and local support groups. A Connections and Support team was working with a quarter of the council's fostering families in early 2026, and the county's first Mockingbird group, where foster families support one another, began in April 2025. When Ofsted reported in February 2024 it rated children's services here good overall, and outstanding for children in care. East Sussex was also in the group of councils that launched Local Authority Fostering South East in July 2024, but the hub's website does not list it now, so contact the county council directly.",
     "We could not find a current scale of weekly rates for the council, and our East Sussex pay page says so; ask for the figures in writing. Agencies set their own fees, so ask each what you would be paid, how long assessment takes and how often they place children near your home. Our Brighton and Hove, West Sussex, Kent and Surrey pages cover the neighbouring areas."
   ],
   "sources": [
-    { "title": "Why foster with us? (East Sussex County Council)", "url": "https://www.eastsussex.gov.uk/children-families/children-in-care/fostering/become-foster-carer/why-foster-with-us" },
-    { "title": "Types of fostering (East Sussex County Council)", "url": "https://www.eastsussex.gov.uk/children-families/children-in-care/fostering/become-foster-carer/types?print=true" },
-    { "title": "Fostering a child with disabilities (East Sussex County Council)", "url": "https://www.eastsussex.gov.uk/children-families/children-in-care/fostering/become-foster-carer/types/send" },
-    { "title": "Becoming a foster carer (East Sussex County Council)", "url": "https://www.eastsussex.gov.uk/children-families/children-in-care/fostering/become-foster-carer/how" },
-    { "title": "Fostering information events (East Sussex County Council)", "url": "https://www.eastsussex.gov.uk/children-families/children-in-care/fostering/become-foster-carer/how/information-events" },
-    { "title": "Contact us about fostering in East Sussex (East Sussex County Council)", "url": "https://www.eastsussex.gov.uk/children-families/children-in-care/fostering/contact-us" },
-    { "title": "Foster carer survey: Connections and Support Team 2026 (East Sussex County Council)", "url": "https://consultation.eastsussex.gov.uk/childrens-services/foster-carer-survey-connections-and-support-team-2/" },
-    { "title": "Ofsted praises council support for children and families (East Sussex County Council, February 2024)", "url": "https://news.eastsussex.gov.uk/?p=7265" },
-    { "title": "Local authority fostering partnership launched (East Sussex County Council, 8 July 2024)", "url": "https://news.eastsussex.gov.uk/2024/07/08/local-authority-fostering-partnership-launched/" },
-    { "title": "East Sussex foster carer allowance (Fostering Today)", "url": "https://fosteringtoday.com/fostering-allowance/east-sussex/" }
+    {
+      "title": "Why foster with us? (East Sussex County Council)",
+      "url": "https://www.eastsussex.gov.uk/children-families/children-in-care/fostering/become-foster-carer/why-foster-with-us"
+    },
+    {
+      "title": "Types of fostering (East Sussex County Council)",
+      "url": "https://www.eastsussex.gov.uk/children-families/children-in-care/fostering/become-foster-carer/types?print=true"
+    },
+    {
+      "title": "Fostering a child with disabilities (East Sussex County Council)",
+      "url": "https://www.eastsussex.gov.uk/children-families/children-in-care/fostering/become-foster-carer/types/send"
+    },
+    {
+      "title": "Becoming a foster carer (East Sussex County Council)",
+      "url": "https://www.eastsussex.gov.uk/children-families/children-in-care/fostering/become-foster-carer/how"
+    },
+    {
+      "title": "Fostering information events (East Sussex County Council)",
+      "url": "https://www.eastsussex.gov.uk/children-families/children-in-care/fostering/become-foster-carer/how/information-events"
+    },
+    {
+      "title": "Contact us about fostering in East Sussex (East Sussex County Council)",
+      "url": "https://www.eastsussex.gov.uk/children-families/children-in-care/fostering/contact-us"
+    },
+    {
+      "title": "Foster carer survey: Connections and Support Team 2026 (East Sussex County Council)",
+      "url": "https://consultation.eastsussex.gov.uk/childrens-services/foster-carer-survey-connections-and-support-team-2/"
+    },
+    {
+      "title": "Ofsted praises council support for children and families (East Sussex County Council, February 2024)",
+      "url": "https://news.eastsussex.gov.uk/?p=7265"
+    },
+    {
+      "title": "Local authority fostering partnership launched (East Sussex County Council, 8 July 2024)",
+      "url": "https://news.eastsussex.gov.uk/2024/07/08/local-authority-fostering-partnership-launched/"
+    },
+    {
+      "title": "East Sussex foster carer allowance (Fostering Today)",
+      "url": "https://fosteringtoday.com/fostering-allowance/east-sussex/"
+    },
+    {
+      "title": "Who we are (Local Authority Fostering South East)",
+      "url": "https://www.lafosteringse.org.uk/who-we-are/"
+    }
   ]
 }

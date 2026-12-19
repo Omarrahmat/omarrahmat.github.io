@@ -3,23 +3,63 @@
   "updatedOn": "2026-12-10",
   "paragraphs": [
     "Children in care in Southampton are looked after by Southampton City Council's fostering service and by independent agencies such as the services shown above. The council says the number of children coming into its care keeps rising and that it needs more fostering households from the city and the area around it, so that children can stay near their family, friends and school. Carers for older children and teenagers are the ones it most needs, and it recruits for short-term, long-term and emergency care.",
-    "The pressure is regional as well as local. Southampton is one of 20 councils in Local Authority Fostering South-East, a shared hub that handles first enquiries and offers prospective carers an ambassador scheme to talk with someone who already fosters. Recruiting is still a challenge: the council's corporate parenting report, agreed by full council in February 2026, asked every councillor to promote fostering in the city.",
+    "The pressure is regional as well as local. Southampton is one of 17 councils in Local Authority Fostering South-East, a shared hub that handles first enquiries and offers prospective carers an ambassador scheme to talk with someone who already fosters. Recruiting is still a challenge: the council's corporate parenting report, agreed by full council in February 2026, asked every councillor to promote fostering in the city.",
     "At Ofsted's last full inspection of the council's children's services, in May and June 2023, children in care were judged good and leaders' impact on social work practice outstanding. Council-approved carers have their own fostering social worker, round-the-clock help from the Emergency Duty Team, support groups and membership of the Southampton Foster Carers Association and FosterTalk, with New Family Social for LGBTQ+ carers. The council has also begun the Mockingbird programme, in which a hub carer supports a small group of nearby fostering families; its first constellation brought together eight Southampton carers. Training covers subjects such as attachment and trauma, carers can move up through fostering skills levels, and specialist fostering brings extra payments. Our Southampton pay page does not yet show the council's 2026-27 rates, because we could not find a current scale, so ask for current fees and allowances when you compare it with an agency.",
     "Anyone over 21 can apply; marital status, sexuality and education do not decide it. The first checks (references, a DBS check, council checks and a medical with your GP) generally take around two months, then a social worker completes the Form F assessment, usually within four months, alongside Skills to Foster training, before the approval panel. Council staff who foster get flexible working and up to five extra days of paid time off.",
     "Fostering with the council means caring for Southampton's own children with its team behind you; an agency approves and supports you itself and takes children whom councils, Southampton among them, ask it to care for. Speak to the council and two or three of the services above before you choose. If you live outside the city, see our pages for Hampshire, Portsmouth and the Isle of Wight."
   ],
   "sources": [
-    { "title": "Keep children within their communities: more foster carers are needed in Southampton (Southampton City Council)", "url": "https://southampton.gov.uk/news/article/keep-children-within-their-communities-more-foster-carers-are-needed-in-southampton" },
-    { "title": "Southampton announces collaboration with South-East Fostering Regional Hub (Southampton City Council)", "url": "https://www.southampton.gov.uk/news/article/southampton-announces-collaboration-with-south-east-fostering-regional-hub" },
-    { "title": "Ofsted judges Southampton City Council Children's Services \"Good\" with \"Outstanding\" leadership (Southampton City Council)", "url": "https://southampton.gov.uk/news/article/ofsted-judges-scc-good-outstanding" },
-    { "title": "Corporate Parenting Annual Report 2024-25, covering report (Southampton City Council, January 2026)", "url": "https://www.southampton.gov.uk/modernGov/documents/s82974/Corporate%20Parenting%20Annual%20Report%202025.pdf" },
-    { "title": "Why foster with us? (Southampton City Council)", "url": "https://southampton.gov.uk/children-families/fostering/why-foster-with-us" },
-    { "title": "Fostering Mockingbird Programme launches in Southampton (Southampton City Council)", "url": "https://www.southampton.gov.uk/news/article/fostering-mockingbird-programme-launches-in-southampton" },
-    { "title": "Become a foster carer with us (Southampton City Council)", "url": "https://southampton.gov.uk/children-families/fostering/become-a-foster-carer" },
-    { "title": "Southampton City Council is now a fostering friendly employer (Southampton City Council)", "url": "https://southampton.gov.uk/news/article/southampton-city-council-is-now-a-fostering-friendly-employer" },
-    { "title": "Fostering Today: fostering agencies in Hampshire", "url": "https://fosteringtoday.com/fostering-agencies/hampshire/" },
-    { "title": "Fostering Today: fostering agencies in Portsmouth", "url": "https://fosteringtoday.com/fostering-agencies/portsmouth/" },
-    { "title": "Fostering Today: fostering agencies on the Isle of Wight", "url": "https://fosteringtoday.com/fostering-agencies/isle-of-wight/" },
-    { "title": "Southampton foster carer allowances (Fostering Today)", "url": "https://fosteringtoday.com/fostering-allowance/southampton/" }
+    {
+      "title": "Keep children within their communities: more foster carers are needed in Southampton (Southampton City Council)",
+      "url": "https://southampton.gov.uk/news/article/keep-children-within-their-communities-more-foster-carers-are-needed-in-southampton"
+    },
+    {
+      "title": "Southampton announces collaboration with South-East Fostering Regional Hub (Southampton City Council)",
+      "url": "https://www.southampton.gov.uk/news/article/southampton-announces-collaboration-with-south-east-fostering-regional-hub"
+    },
+    {
+      "title": "Ofsted judges Southampton City Council Children's Services \"Good\" with \"Outstanding\" leadership (Southampton City Council)",
+      "url": "https://southampton.gov.uk/news/article/ofsted-judges-scc-good-outstanding"
+    },
+    {
+      "title": "Corporate Parenting Annual Report 2024-25, covering report (Southampton City Council, January 2026)",
+      "url": "https://www.southampton.gov.uk/modernGov/documents/s82974/Corporate%20Parenting%20Annual%20Report%202025.pdf"
+    },
+    {
+      "title": "Why foster with us? (Southampton City Council)",
+      "url": "https://southampton.gov.uk/children-families/fostering/why-foster-with-us"
+    },
+    {
+      "title": "Fostering Mockingbird Programme launches in Southampton (Southampton City Council)",
+      "url": "https://www.southampton.gov.uk/news/article/fostering-mockingbird-programme-launches-in-southampton"
+    },
+    {
+      "title": "Become a foster carer with us (Southampton City Council)",
+      "url": "https://southampton.gov.uk/children-families/fostering/become-a-foster-carer"
+    },
+    {
+      "title": "Southampton City Council is now a fostering friendly employer (Southampton City Council)",
+      "url": "https://southampton.gov.uk/news/article/southampton-city-council-is-now-a-fostering-friendly-employer"
+    },
+    {
+      "title": "Fostering Today: fostering agencies in Hampshire",
+      "url": "https://fosteringtoday.com/fostering-agencies/hampshire/"
+    },
+    {
+      "title": "Fostering Today: fostering agencies in Portsmouth",
+      "url": "https://fosteringtoday.com/fostering-agencies/portsmouth/"
+    },
+    {
+      "title": "Fostering Today: fostering agencies on the Isle of Wight",
+      "url": "https://fosteringtoday.com/fostering-agencies/isle-of-wight/"
+    },
+    {
+      "title": "Southampton foster carer allowances (Fostering Today)",
+      "url": "https://fosteringtoday.com/fostering-allowance/southampton/"
+    },
+    {
+      "title": "Who we are (Local Authority Fostering South East)",
+      "url": "https://www.lafosteringse.org.uk/who-we-are/"
+    }
   ]
 }
