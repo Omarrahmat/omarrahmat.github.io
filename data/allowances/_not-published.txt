@@ -278,3 +278,5 @@ worcestershire-fostering, 2026-12-18, re-check (hand-off 1285): "How much do fos
 foster-wales-ceredigion, 2026-12-19, council Cabinet report s11763 could not be opened; press (28 Oct and 17 Dec 2026) reports £560 a week per child from October 2026 but no council document read, so not used
 north-tyneside-council-fostering, 2026-12-19, May 2025 fee report read: a proposal with 2024-25 fees and a change from 1 June 2025; no allowance amounts and nothing for 2026-27
 fostering-for-wolverhampton, 2026-12-19, payments page did not come up in search and could not be opened; reported to give combined ranges with no year
+fostering-hampshire-children, 2026-12-20, hampshirehive re-read (hand-off 1318): main allowance table and skills fees still state no year, only Home from Home is labelled 26/27; the allowances booklet it links (FS-Allowances-Booklet.pdf) could not be opened
+north-lincolnshire-council-fostering, 2026-12-20, news page and allowances page both behind a bot check; nothing read for 2026-27
