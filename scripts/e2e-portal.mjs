@@ -171,6 +171,8 @@ check('a refused file is explained as the file', !(profile?.logo_path));
 logoFault = ''; await pg.setInputFiles('#lg', []);
 await pg.setInputFiles('#lg', png);
 await pg.waitForFunction(() => document.querySelector('img.logo-img'));
+// the portal shows the new logo first and saves its path straight after, so wait for that save (up to 5 seconds) before checking it
+for (let i = 0; i < 50 && !profile?.logo_path; i++) await pg.waitForTimeout(100);
 check('logo upload stores path', /^abacus-fostering\/logo-\d+\.png$/.test(profile?.logo_path || ''));
 // plan tab: featured partner picks pinned areas
 await pg.click('role=tab[name="Plan and settings"]');
