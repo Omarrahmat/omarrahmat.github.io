@@ -1,12 +1,12 @@
 {
   "slug": "london",
-  "updatedOn": "2026-12-04",
+  "updatedOn": "2026-12-20",
   "paragraphs": [
-    "In London, fostering is organised borough by borough. Each council looks after its own children in care and approves its own carers, but many now recruit through shared front doors: Local Community Fostering in the north-east, which Redbridge and Havering describe as a partnership of those two with Tower Hamlets and Waltham Forest, Foster with West London for eight boroughs in the west, both opened in May 2024, and the North London Fostering Hub, led by Camden, for Barnet, Camden, Enfield, Hackney, Haringey and Islington. The independent agencies shown above also approve carers across the capital and take children that boroughs ask them to place.",
-    "The difference matters. A borough places its own children with you, often near their schools; an agency trains and supervises you, may place children from several boroughs and sets its own fees, so ask both what they pay and who you would call at night.",
-    "The capital is short of carers. Ofsted's figures for the year to March 2025, reported by the Barnet Post, counted 2,425 fostering households in London against 3,365 in 2020-21; councils approved about 240 new households that year, while about 270 council households deregistered. When the east and west partnerships launched, Tower Hamlets said there were four children needing a foster home for every approved carer. In the west, a Brent cabinet report of July 2026 says Foster with West London had brought 41 approvals, 37% more approved carers than before the hub, and that from 1 October 2026 the hub was expected to handle assessments and training as well as first enquiries.",
-    "Interest is not the problem so much as following it through. A YouGov poll of Londoners for the boroughs in 2024 found one in five had thought about fostering, and the councils estimated that seven in ten people who enquire drop out before the end; the Barnet Post reported 5,130 London households enquiring in a year against 355 applications. Space is often the barrier: children aged two and over need a spare room, and one in three people asked said they had none. Tower Hamlets is refunding Council Tax in full to the carers it approves from 2026-27, at the end of their first year.",
-    "Pay differs by service, but no carer in London should get less than the government's minimum allowance, which for 2026-27 is higher in London than anywhere else in England: £205 a week for a child under three, rising to £309 for 16 and 17-year-olds. Our Croydon pay page shows one borough's full published scale. Start with your own borough's page, such as Croydon, Ealing, Newham or Barnet, and speak to the council and two or three of the services above."
+    "In London, fostering is organised borough by borough. Each council looks after its own children in care, but many now share a team that takes the first call. Foster North London covers Barnet, Camden, Enfield, Hackney, Haringey and Islington (020 7974 0125). Foster with West London covers Brent, Ealing, Hammersmith and Fulham, Harrow, Hillingdon, Hounslow, Kensington and Chelsea, and Westminster (020 8753 1075). Local Community Fostering covers Havering, Redbridge, Tower Hamlets and Waltham Forest (020 8496 3437). For any other borough, Croydon included, start with its own fostering page.",
+    "The independent agencies shown above are the other way in. A borough places its own children with you, often near their schools; an agency trains and supervises you, may take children from several boroughs and sets its own fees. Ask each one what it pays and who you would call at night.",
+    "The capital has lost foster homes. Ofsted figures reported by the Barnet Post counted 2,425 fostering households in London in March 2025, against 3,365 in 2020-21; councils approved about 240 new households that year while about 270 left. Ofsted's latest release, for the year to March 2026, shows the two routes moving apart: households approved by London's agencies rose 5%, and those approved by its councils fell 1%. In the west, a Brent report of July 2026 says the shared team had brought 41 approvals since May 2024, 37% up on the figures before it opened, some of them carers for weekends only.",
+    "Many Londoners think about it and stop. A YouGov poll in 2024 found that one in five had considered fostering and 4% had done it, and councils estimated that seven in ten people who enquire drop out along the way. Space is a common reason, because a child aged two or over needs a room of their own: one in three people asked in another survey said they did not have the space. If that is your worry, say so in the first call.",
+    "Every carer should get at least the government's minimum allowance, which is higher in London than elsewhere in England. For 2026-27 it runs from £205 a week for a child under three to £309 at 16 and 17. What comes on top varies. Our Croydon pay page shows one borough's full scale, and Tower Hamlets is refunding Council Tax from 2026-27, at the end of a carer's first year. The Croydon, Ealing, Newham and Barnet pages say more about each borough."
   ],
   "sources": [
     {
@@ -18,16 +18,28 @@
       "url": "https://fostering.camden.gov.uk/fostering-news-events-stories/north-london-fostering-hub/"
     },
     {
+      "title": "Enquire about fostering (Enfield Council)",
+      "url": "https://www.enfield.gov.uk/fostering/enquire-about-fostering"
+    },
+    {
+      "title": "Foster with West London (Brent Council)",
+      "url": "https://brent.gov.uk/children-young-people-and-families/fostering-and-adoption/fostering/foster-with-west-london"
+    },
+    {
+      "title": "Fostering in Redbridge (Local Community Fostering partners, Redbridge Council)",
+      "url": "https://www.redbridge.gov.uk/fosteringfaith"
+    },
+    {
+      "title": "Main findings: fostering in England, 1 April 2025 to 31 March 2026 (Ofsted)",
+      "url": "https://www.gov.uk/government/statistics/fostering-in-england-1-april-2025-to-31-march-2026/main-findings-fostering-in-england-1-april-2025-to-31-march-2026"
+    },
+    {
       "title": "West London Fostering Recruitment and Retention Programme (Brent Council Cabinet, 27 July 2026)",
       "url": "https://democracy.brent.gov.uk/documents/s158792/17.%20West%20London%20Fostering%20Hub.pdf"
     },
     {
       "title": "Hundreds of households cease fostering in London (Barnet Post, 5 December 2025)",
       "url": "https://barnetpost.co.uk/2025/12/05/hundreds-of-households-cease-fostering-in-london/"
-    },
-    {
-      "title": "Thousands of prospective fostering households in London but only a fraction actually apply (Barnet Post, 4 December 2024)",
-      "url": "https://barnetpost.co.uk/2024/12/04/thousands-of-prospective-fostering-households-in-london-but-only-a-fraction-actually-apply/"
     },
     {
       "title": "Foster carers to get free council tax (Tower Hamlets Council, 14 May 2026)",
@@ -40,14 +52,6 @@
     {
       "title": "Croydon foster carer allowances (Fostering Today)",
       "url": "https://fosteringtoday.com/fostering-allowance/croydon/"
-    },
-    {
-      "title": "Redbridge Council: fostering (Local Community Fostering partners)",
-      "url": "https://www.redbridge.gov.uk/fosteringschools"
-    },
-    {
-      "title": "Havering Council: government plans for more foster carers (5 February 2026)",
-      "url": "https://www.havering.gov.uk/news/article/1696/havering-welcomes-government-plans-for-more-foster-carers"
     }
   ]
 }
