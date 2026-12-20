@@ -1,18 +1,45 @@
 {
   "slug": "aberdeenshire",
-  "updatedOn": "2026-12-02",
+  "updatedOn": "2026-12-20",
   "paragraphs": [
-    "Children in care across Aberdeenshire are looked after by Aberdeenshire Council's fostering service and by the independent agencies shown above. The council approves carers in four main ways: interim care, which can last up to 24 months while plans are made for a child; long-term and permanent care through to adulthood; short breaks of a few days, often at weekends or in the holidays, which it suggests as a good way to start; and emergency care at short notice, usually for carers with some experience. It also supports kinship care, and young people can stay on with their former foster carers until 21 under continuing care.",
-    "Carers can be approved for children aged 0 to 6, 5 to 12 or 11 to 18, or for more than one band. You need to be at least 18, settled emotionally, physically and financially, and able to offer a spare room; renting is fine, and a police record is not an automatic bar, depending on the offence and how long ago it was.",
-    "From April 2026 Aberdeenshire pays a weekly allowance for each child from £191.13 for a child aged 0 to 4 to £307.79 for a young person of 16 to 18. Each fostering household also gets a yearly skills payment, paid every four weeks, which starts at £10,431.21 for newly approved carers and rises with experience. Our Aberdeenshire allowance page has the full table.",
-    "After a registration of interest, a worker arranges a home visit, and applicants attend a three-day Skills to Foster course. The council says the home study can take up to six months, after which you meet the fostering panel and hear the decision within 21 days. Approved carers have a named social worker who visits at least monthly, support groups, and Fostering Network membership paid by the council. Compare the council with two or three of the services above before you decide."
+    "Foster carers are wanted throughout Aberdeenshire, in its towns and in the countryside. When the council last set out the need, in May 2024, it was caring for over 350 children, from babies to teenagers, with foster carers, with relatives or in residential care. It was keenest to hear from people who could look after older children and teenagers, young people seeking asylum alone, children with additional needs, and brothers and sisters together. You can apply to the council or to one of the agencies shown above.",
+    "The council approves carers for children aged 0 to 6, 5 to 12 or 11 to 18, or for more than one of those bands. Interim care lasts up to 24 months while a child's future is decided. Long-term and permanent care last much longer, emergency care starts at short notice, and short breaks cover a few days.",
+    "From April 2026 the council pays a weekly allowance for each child: £191.13 up to age 4, £222.36 from 5 to 10, £252.92 from 11 to 15 and £307.79 from 16 to 18. Each household also receives a skills payment, paid every four weeks, worth £10,431.21 a year for new carers, £15,740.73 after at least two years' experience and £20,953.98 after at least three.",
+    "You must be at least 18 and have a spare room. Renting is fine, and so is working outside the home. A police record is judged on the offence and how long ago it was. After you register an interest, a worker should be in touch within two weeks to arrange a home visit. A three-day Skills to Foster course follows, then a home study. One council page says this takes up to six months, while its information pack says at least six, so ask what to expect. You are told the decision within 21 days of the panel.",
+    "Approved carers see their own social worker at least monthly, can join support groups, including some for their own children, and have Fostering Network membership paid for. The council's fostering team is on 01467 532700. See our Aberdeen and Angus pages too."
   ],
   "sources": [
-    { "title": "Fostering service information pack, May 2025 (Aberdeenshire Council)", "url": "https://aberdeenshire.gov.uk/media/arhfr4oh/fostering-service-information-pack-may-2025.pdf" },
-    { "title": "Types of foster care (Aberdeenshire Council)", "url": "https://www.aberdeenshire.gov.uk/children-and-families/fostering/fostering-in-aberdeenshire" },
-    { "title": "Become a foster carer (Aberdeenshire Council)", "url": "https://www.aberdeenshire.gov.uk/children-and-families/fostering/becoming-a-foster-carer" },
-    { "title": "Support and training for foster carers (Aberdeenshire Council)", "url": "https://aberdeenshire.gov.uk/children-and-families/fostering/support-and-training-for-foster-carers" },
-    { "title": "Allowances and payments for foster carers (Aberdeenshire Council)", "url": "https://aberdeenshire.gov.uk/children-and-families/fostering/allowances-and-payments" },
-    { "title": "Aberdeenshire foster carer allowance 2026-27 (Fostering Today)", "url": "https://fosteringtoday.com/fostering-allowance/aberdeenshire/" }
+    {
+      "title": "Allowances and payments for foster carers (Aberdeenshire Council)",
+      "url": "https://aberdeenshire.gov.uk/children-and-families/fostering/allowances-and-payments"
+    },
+    {
+      "title": "Fostering (Aberdeenshire Council)",
+      "url": "https://www.aberdeenshire.gov.uk/children-and-families/fostering"
+    },
+    {
+      "title": "Types of foster care (Aberdeenshire Council)",
+      "url": "https://www.aberdeenshire.gov.uk/children-and-families/fostering/fostering-in-aberdeenshire"
+    },
+    {
+      "title": "Becoming a foster carer (Aberdeenshire Council)",
+      "url": "https://www.aberdeenshire.gov.uk/social-care-and-health/children-and-families/fostering/becoming-a-foster-carer"
+    },
+    {
+      "title": "Support and training for foster carers (Aberdeenshire Council)",
+      "url": "https://aberdeenshire.gov.uk/children-and-families/fostering/support-and-training-for-foster-carers"
+    },
+    {
+      "title": "Fostering service information pack, May 2025 (Aberdeenshire Council)",
+      "url": "https://aberdeenshire.gov.uk/media/arhfr4oh/fostering-service-information-pack-may-2025.pdf"
+    },
+    {
+      "title": "Council highlights need during Foster Care Fortnight, 13 May 2024 (Aberdeenshire Council)",
+      "url": "https://www.aberdeenshire.gov.uk/news/2024/may/aberdeenshire-council-highlights-need-during-foster-care-fortnight-2"
+    },
+    {
+      "title": "Aberdeenshire foster carer allowance 2026-27 (Fostering Today)",
+      "url": "https://fosteringtoday.com/fostering-allowance/aberdeenshire/"
+    }
   ]
 }

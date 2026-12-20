@@ -1,20 +1,49 @@
 {
   "slug": "knowsley",
-  "updatedOn": "2026-12-02",
+  "updatedOn": "2026-12-20",
   "paragraphs": [
-    "People in Knowsley can foster with the council's own service, Foster for Knowsley, or with one of the independent agencies shown above. Enquiries to the council go through Foster4, its service delivery partner. The council says it needs carers of all ages and backgrounds, and especially people who can look after teenagers, brothers and sisters together, children with additional needs, or a disabled child for short breaks.",
-    "Knowsley asks that carers are 21 or over and can give a child a bedroom of their own; there is no upper age limit, and you can live outside the borough. You do not need to own your home, drive or hold qualifications, and single people and couples of any sexuality are welcome. Every applicant has a medical, and a disability is not a bar in itself. You can work, but you need to be flexible for school runs, appointments, family time and holidays. The council runs a support group for men who foster.",
-    "The route in is an enquiry, a home visit from a social worker, the Skills to Foster course and a full Form F assessment, which the council says can take up to eight months from the first enquiry. Approved carers are paid an allowance for each child, with a skills payment as they gain qualifications, and get a dedicated social worker, advice at any hour, free training, a buddy mentor, a named nurse, free membership of Volair leisure centres and equipment such as cots and stair gates.",
-    "Knowsley also recruits specialist foster carers for children with complex emotional, behavioural or psychological needs, often after several moves. It offers a professional fee of up to £1,000 a week for this role, with bespoke training and regular supervision.",
-    "Every service in England must pay at least the national minimum allowance: for 2026-27, outside London and the South East, from £176 a week for a baby to £267 for a 16 or 17 year old. Speak to the council and two or three of the services above, and see the Liverpool and St Helens pages if you live near the borough's edge."
+    "Knowsley Council's news site reports that the number of children in its care has risen from 317 to 388 since November 2024. It counts 103 fostering households of its own, 54 of them mainstream carers and 49 relatives or friends looking after a child they already knew. New local carers are wanted, and you can apply to the council's service, Foster for Knowsley, or to one of the agencies shown above.",
+    "Council enquiries go through Foster4, the recruitment hub shared by nine Cheshire and Merseyside councils, on 03456 460098. After that comes a home visit from a social worker, then Skills to Foster training, then time to decide. If you go ahead, a social worker starts the full assessment, known as Form F, which the council says can take up to eight months from your enquiry.",
+    "You need to be 21 or over and able to give a child their own bedroom. There is no upper age limit, you can live outside the borough, and you do not need to drive. Pets are assessed rather than ruled out. You can sometimes keep working if you are flexible for school runs, appointments and holidays. Everyone has a medical with their GP, and a disability does not stop you applying.",
+    "Carers receive an allowance for each child, plus a skills payment linked to qualifications. They also get a dedicated social worker, advice 24 hours a day, free training, a buddy mentor, a named nurse, free Volair leisure membership and equipment such as cots and stair gates. A separate specialist role, for children with complex emotional, behavioural or psychological needs, pays a professional fee of up to £1,000 a week and comes with an induction programme and tailored training.",
+    "Our Knowsley pay page records that we have not found a current published scale. The 2026-27 national minimum here is £176 a week for a child under 3, rising to £267 at 16 or 17. Ask each service what it pays above that. Our Liverpool, St Helens, Halton and Sefton pages cover the neighbouring boroughs."
   ],
   "sources": [
-    { "title": "Fostering in Knowsley (Knowsley Council)", "url": "https://www.knowsley.gov.uk/children-young-people-and-families/adoption-and-fostering/fostering-knowsley" },
-    { "title": "Who can foster (Foster for Knowsley)", "url": "https://fostering.knowsley.gov.uk/Home/WhoCanFoster" },
-    { "title": "Becoming a foster carer (Foster for Knowsley)", "url": "https://fostering.knowsley.gov.uk/Home/BecomingaFosterCarer" },
-    { "title": "Our support for carers (Foster for Knowsley)", "url": "https://fostering.knowsley.gov.uk/Home/oursupportforcarers" },
-    { "title": "Fostering FAQ (Foster for Knowsley)", "url": "https://fostering.knowsley.gov.uk/Home/FAQ" },
-    { "title": "Specialist foster carers (Knowsley Council)", "url": "https://www.knowsley.gov.uk/children-young-people-and-families/adoption-and-fostering/specialist-foster-carers" },
-    { "title": "GOV.UK: help with the cost of fostering", "url": "https://www.gov.uk/support-for-foster-carers/help-with-the-cost-of-fostering" }
+    {
+      "title": "Supporting cared for children (Knowsley News)",
+      "url": "https://www.knowsleynews.co.uk/supporting-cared-for-children/"
+    },
+    {
+      "title": "Fostering in Knowsley (Knowsley Council)",
+      "url": "https://www.knowsley.gov.uk/children-young-people-and-families/adoption-and-fostering/fostering-knowsley"
+    },
+    {
+      "title": "Becoming a foster carer (Foster for Knowsley)",
+      "url": "https://fostering.knowsley.gov.uk/Home/BecomingaFosterCarer"
+    },
+    {
+      "title": "Who can foster (Foster for Knowsley)",
+      "url": "https://fostering.knowsley.gov.uk/Home/WhoCanFoster"
+    },
+    {
+      "title": "Fostering FAQ (Foster for Knowsley)",
+      "url": "https://fostering.knowsley.gov.uk/Home/FAQ"
+    },
+    {
+      "title": "Our support for carers (Foster for Knowsley)",
+      "url": "https://fostering.knowsley.gov.uk/Home/oursupportforcarers"
+    },
+    {
+      "title": "Specialist foster carers (Knowsley Council)",
+      "url": "https://www.knowsley.gov.uk/children-young-people-and-families/adoption-and-fostering/specialist-foster-carers"
+    },
+    {
+      "title": "GOV.UK: help with the cost of fostering",
+      "url": "https://www.gov.uk/support-for-foster-carers/help-with-the-cost-of-fostering"
+    },
+    {
+      "title": "Knowsley foster carer allowances (Fostering Today)",
+      "url": "https://fosteringtoday.com/fostering-allowance/knowsley/"
+    }
   ]
 }

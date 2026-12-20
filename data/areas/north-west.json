@@ -1,22 +1,41 @@
 {
   "slug": "north-west",
-  "updatedOn": "2026-12-02",
+  "updatedOn": "2026-12-20",
   "paragraphs": [
-    "The North West is a region rather than a single council. Children in care here are looked after by more than twenty councils, from Cumbria in the north to Cheshire in the south, each with its own fostering service, and by the independent agencies shown above that work across the region. Many places have their own page on this site, including Greater Manchester, Merseyside, Lancashire, Cumbria, Cheshire, Manchester, Liverpool, Blackpool and Blackburn with Darwen.",
-    "Councils in the region now recruit together. Foster With Us, a regional hub set up with £1.2 million from a successful bid, was launched in July 2024 by Blackburn with Darwen, Blackpool, Cumberland, Westmorland and Furness, and Lancashire. At the launch the councils said 760 more foster carers were needed across the North West, and that 152 children were waiting for a foster home in their five areas, including 19 sibling groups. The hub has advisers available seven days a week, a buddy scheme, free training and the Mockingbird model, in which an experienced hub home supports a group of nearby fostering families.",
-    "In Greater Manchester, all ten councils recruit together as Foster for Greater Manchester, while training and support stay with each council. The partnership asks that carers are over 21, own their home or have a secure tenancy and can offer a suitable home. Its Room Makers scheme has helped existing carers turn a spare space into a bedroom, with 26 new bedrooms in the first round of grants.",
-    "Every fostering service in England must pay at least the national minimum allowance for each child. Outside London and the South East, for 2026-27 that is £176 a week for a child aged 0 to 2, £182 for 3 to 4, £201 for 5 to 10, £227 for 11 to 15 and £267 for 16 to 17. Many services pay a fee for the carer on top.",
-    "Look at the page for your own town or county too, and speak to your council and two or three of the services above before you decide."
+    "Fostering for a council in the North West usually starts with one of three shared recruitment teams, depending on where you live. The independent agencies shown above are separate, so contact them directly.",
+    "In Cheshire and Merseyside the team is Foster4, on 03456 460098. It recruits for nine councils: Cheshire East, Cheshire West and Chester, Halton, Knowsley, Liverpool, Sefton, St Helens, Warrington and Wirral. In September 2025 they had over 5,000 children in care between them and just over 1,200 approved council foster carers. You need to be 21 or over.",
+    "In Lancashire and Cumbria it is Foster With Us, on 0300 019 0200, with advisers available seven days a week. Blackburn with Darwen, Blackpool, Cumberland, Lancashire, and Westmorland and Furness councils launched it in July 2024, when 152 children in their areas were waiting for a foster home, including 19 sibling groups. In Greater Manchester all ten councils share Foster for Greater Manchester, on 0300 303 0321, which aims to contact you within one working day. Training and support there stay with your own council.",
+    "In October 2026 the Department for Education named Foster4 among the winners of its Fostering Innovation Fund, for specialist foster care hubs. Greater Manchester's regional care cooperative was successful with four programmes, titled housing solutions, hive expansion, specialist remand fostering and transition pathway. If one of these interests you, ask when it will open to new carers.",
+    "Whoever you foster for, the 2026-27 national minimum allowance applies. In this region that is £176 a week for a child aged 0 to 2, £182 for 3 to 4, £201 for 5 to 10, £227 for 11 to 15 and £267 for 16 to 17. Many services add a fee for the carer. Our Merseyside, Cheshire, Lancashire, Cumbria and Greater Manchester pages go into local detail, and our Rochdale and Wigan pay pages show what two of the region's councils pay."
   ],
   "sources": [
-    { "title": "Westmorland and Furness Council: new hub launches to recruit foster carers (15 July 2024)", "url": "https://www.westmorlandandfurness.gov.uk/news/2024/new-hub-launches-recruit-foster-carers" },
-    { "title": "Greater Manchester Combined Authority: Foster for Greater Manchester", "url": "https://greatermanchester-ca.gov.uk/what-we-do/children-and-young-people/foster-for-greater-manchester" },
-    { "title": "Greater Manchester Combined Authority: GM Fostering Programme", "url": "https://greatermanchester-ca.gov.uk/what-we-do/children-and-young-people/children-s-sufficiency-observatory/gm-fostering-programme" },
-    { "title": "GOV.UK: help with the cost of fostering", "url": "https://www.gov.uk/support-for-foster-carers/help-with-the-cost-of-fostering" },
-    { "title": "Fostering Today: fostering agencies in Greater Manchester", "url": "https://fosteringtoday.com/fostering-agencies/greater-manchester/" },
-    { "title": "Fostering Today: fostering agencies in Merseyside", "url": "https://fosteringtoday.com/fostering-agencies/merseyside/" },
-    { "title": "Fostering Today: fostering agencies in Lancashire", "url": "https://fosteringtoday.com/fostering-agencies/lancashire/" },
-    { "title": "Fostering Today: fostering agencies in Cumbria", "url": "https://fosteringtoday.com/fostering-agencies/cumbria/" },
-    { "title": "Fostering Today: fostering agencies in Cheshire", "url": "https://fosteringtoday.com/fostering-agencies/cheshire/" }
+    {
+      "title": "Fostering roadshow heads for St Helens, 30 September 2025 (St Helens Borough Council)",
+      "url": "https://news.sthelens.gov.uk/article/14074/Fostering-roadshow-heads-for-St-Helens-this-October"
+    },
+    {
+      "title": "New hub launches to recruit foster carers, 15 July 2024 (Lancashire County Council)",
+      "url": "https://news.lancashire.gov.uk/news/new-hub-launches-to-recruit-foster-carers"
+    },
+    {
+      "title": "Foster for Greater Manchester (Greater Manchester Combined Authority)",
+      "url": "https://greatermanchester-ca.gov.uk/what-we-do/children-and-young-people/foster-for-greater-manchester"
+    },
+    {
+      "title": "Fostering Innovation Fund: successful applicants, 14 October 2026 (Department for Education)",
+      "url": "https://www.gov.uk/government/publications/fostering-innovation-fund-application-outcomes/fostering-innovation-fund-successful-applicants"
+    },
+    {
+      "title": "GOV.UK: help with the cost of fostering",
+      "url": "https://www.gov.uk/support-for-foster-carers/help-with-the-cost-of-fostering"
+    },
+    {
+      "title": "Rochdale foster carer allowance (Fostering Today)",
+      "url": "https://fosteringtoday.com/fostering-allowance/rochdale/"
+    },
+    {
+      "title": "Wigan foster carer allowance (Fostering Today)",
+      "url": "https://fosteringtoday.com/fostering-allowance/wigan/"
+    }
   ]
 }
