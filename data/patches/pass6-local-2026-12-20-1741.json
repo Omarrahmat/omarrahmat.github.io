@@ -1,0 +1,153 @@
+[
+  {
+    "id": "compass-fostering-south",
+    "areasServed": [
+      "Bath"
+    ],
+    "sources": [
+      {
+        "url": "https://www.compassfostering.com/locations/fostering-bath/",
+        "retrievedOn": "2026-12-20",
+        "supports": [
+          "areasServed"
+        ]
+      }
+    ],
+    "notes": "Own Bath page: urgent need for more foster carers in Bath; located in the Compass Fostering South region (nearest office shown: Exeter)."
+  },
+  {
+    "id": "bath-and-north-east-somerset-council-fostering",
+    "areasServed": [
+      "Bath"
+    ],
+    "sources": [
+      {
+        "url": "https://fostering.bathnes.gov.uk",
+        "retrievedOn": "2026-12-20",
+        "supports": [
+          "areasServed"
+        ]
+      }
+    ],
+    "notes": "Plain place name added beside the formal council name: this is the council fostering service for the city, recruiting carers across Bath & North East Somerset."
+  },
+  {
+    "id": "compass-fostering-south",
+    "areasServed": [
+      "Worthing"
+    ],
+    "sources": [
+      {
+        "url": "https://www.compassfostering.com/locations/fostering-worthing/",
+        "retrievedOn": "2026-12-20",
+        "supports": [
+          "areasServed"
+        ]
+      }
+    ],
+    "notes": "Own Worthing page: urgent need for more foster carers in Worthing; its West Sussex office is the hub for Worthing-based carers; located in the Compass Fostering South region."
+  },
+  {
+    "id": "orange-grove-fostercare-southern-counties",
+    "areasServed": [
+      "Worthing"
+    ],
+    "sources": [
+      {
+        "url": "https://www.orangegrovefostercare.co.uk/regions/west-sussex/",
+        "retrievedOn": "2026-12-20",
+        "supports": [
+          "areasServed"
+        ]
+      }
+    ],
+    "notes": "Own West Sussex page, based in Albourne, lists Worthing under Areas we cover."
+  },
+  {
+    "id": "compass-fostering-west",
+    "areasServed": [
+      "Shrewsbury"
+    ],
+    "sources": [
+      {
+        "url": "https://www.compassfostering.com/locations/fostering-shrewsbury/",
+        "retrievedOn": "2026-12-20",
+        "supports": [
+          "areasServed"
+        ]
+      }
+    ],
+    "notes": "Own Shrewsbury page: urgent need for more foster carers in Shrewsbury; located in the Compass Fostering West region."
+  },
+  {
+    "id": "shropshire-fostering",
+    "areasServed": [
+      "Shrewsbury"
+    ],
+    "sources": [
+      {
+        "url": "https://newsroom.shropshire.gov.uk/2024/05/foster-care-fortnight-2024/",
+        "retrievedOn": "2026-12-20",
+        "supports": [
+          "areasServed"
+        ]
+      },
+      {
+        "url": "https://www.eventbrite.co.uk/e/fostering-in-person-information-session-tickets-1292767756159",
+        "retrievedOn": "2026-12-20",
+        "supports": [
+          "areasServed"
+        ]
+      }
+    ],
+    "notes": "Council fostering service for the county; its recruitment sessions for new carers are held in Shrewsbury (May 2024 list; May 2025 session)."
+  },
+  {
+    "id": "child-care-bureau-fostering-services",
+    "areasServed": [
+      "Shrewsbury"
+    ],
+    "sources": [
+      {
+        "url": "https://www.nationalfosteringgroup.co.uk/find-our-agencies/fostering-in-shrewsbury/",
+        "retrievedOn": "2026-12-20",
+        "supports": [
+          "areasServed"
+        ]
+      }
+    ],
+    "notes": "National Fostering Group's Shrewsbury page names this agency under 'Our fostering agencies in Shrewsbury' and says more carers are needed in Shrewsbury and nearby areas."
+  },
+  {
+    "id": "national-fostering-agency-solihull",
+    "areasServed": [
+      "Shrewsbury"
+    ],
+    "sources": [
+      {
+        "url": "https://www.nationalfosteringgroup.co.uk/find-our-agencies/fostering-in-shrewsbury/",
+        "retrievedOn": "2026-12-20",
+        "supports": [
+          "areasServed"
+        ]
+      }
+    ],
+    "notes": "National Fostering Group's Shrewsbury page names this agency under 'Our fostering agencies in Shrewsbury' and says more carers are needed in Shrewsbury and nearby areas."
+  },
+  {
+    "id": "fostering-solutions-midlands",
+    "areasServed": [
+      "Shrewsbury"
+    ],
+    "sources": [
+      {
+        "url": "https://www.nationalfosteringgroup.co.uk/find-our-agencies/fostering-in-shrewsbury/",
+        "retrievedOn": "2026-12-20",
+        "supports": [
+          "areasServed"
+        ]
+      }
+    ],
+    "notes": "National Fostering Group's Shrewsbury page names this agency under 'Our fostering agencies in Shrewsbury' and says more carers are needed in Shrewsbury and nearby areas."
+  }
+]
