@@ -1,15 +1,53 @@
 {
   "slug": "bridgend",
-  "updatedOn": "2026-12-01",
+  "updatedOn": "2026-12-19",
   "paragraphs": [
-    "Children in care in Bridgend County Borough are looked after by Foster Wales Bridgend, the council's own fostering service and one of the 22 local authority fostering services in Wales, and by the services shown above. A council report in October 2025 said the borough had seen a net loss of foster carers over three years, and that the children it most needs homes for are aged 10 to 15, have experienced trauma, are at risk of exploitation or exclusion from school, or are disabled.",
-    "In February 2026 the council launched a package to recruit and keep carers. Its own foster carers can receive an incentive payment worth 50 per cent of their council tax bill, a two-year pilot for carers who have offered care for at least 90 days in the year. They also get a Placement Support Team working seven days a week, with an out-of-hours adviceline and a behaviour analyst, free Halo leisure membership, Blue Light Card discounts, training and regular carer meet-ups. The October 2025 report also raised the council's fees and allowances by 2.6 per cent, backdated to April 2025.",
-    "Wales is changing how children's care is provided. Under the Health and Social Care (Wales) Act 2025, no new profit-making fostering providers can register from 1 April 2026, and from 1 April 2030 new placements with profit-making providers should happen only in exceptional cases.",
-    "If you are curious, Foster Wales Bridgend has held information stalls at places such as Pyle Garden Centre and the Princess of Wales Hospital. Speak to the council and one or two of the services above, and compare training, support and pay before you apply. Our Wales and South Wales pages cover the wider picture."
+    "Bridgend County Borough Council finds foster homes through its own team, Foster Wales Bridgend, part of the network of council fostering services across Wales. The other services shown above recruit carers here too. In March 2026 the council was responsible for 316 care-experienced children and young people, down from a high of 374 in April 2024.",
+    "The newest way to foster here is aimed at children who are living in residential care and could move to a family. The council launched it in October 2026 for people with experience of supporting children through trauma. It pays a specialist fostering payment of £800 a week plus an allowance based on the child's age. Carers foster full time, with specialist training, therapeutic support and on-call advice, and the move is planned so that you and the child get to know each other first.",
+    "For all its foster carers, the council announced a package in February 2026 that includes a payment worth half their council tax bill. Ask how it is claimed and who qualifies. There is also free Halo leisure membership, support from experienced pioneer carers, regular meet-ups, and a placement support team working seven days a week with an out-of-hours adviceline.",
+    "The Welsh minimum allowance for 2026/27 is £229 a week for a child under five, £208 from 5 to 15 and £260 at 16 and 17. Carers usually get a fee as well, so ask each service for its current allowance and fee for the age of child you have in mind.",
+    "If you are considering an agency, ask whether it is run for profit. Since 1 April 2026 no new profit-making fostering service can register in Wales, and from 1 April 2027 existing ones will not be able to approve new carers. From April 2030 councils in Wales will need ministers' agreement to place a child with one. Our South Wales, Neath Port Talbot, Vale of Glamorgan and Rhondda Cynon Taf pages cover the areas around you."
   ],
   "sources": [
-    { "title": "Local authority foster carers offered 'unique package of benefits' in new retention and recruitment drive (Bridgend County Borough Council, 2 February 2026)", "url": "https://bridgend.gov.uk/news/local-authority-foster-carers-offered-unique-package-of-benefits-in-new-retention-and-recruitment-drive/" },
-    { "title": "Local authority foster carers share 'breakthrough' moments this Foster Care Fortnight (Bridgend County Borough Council, 19 May 2026)", "url": "https://www.bridgend.gov.uk/news/local-authority-foster-carers-share-breakthrough-moments-this-foster-care-fortnight/" },
-    { "title": "Council tax reduction and fees increase for foster carers (Bridgend County Borough Council, Cabinet Committee Corporate Parenting, 29 October 2025)", "url": "https://democratic.bridgend.gov.uk/documents/s36478/29.10.25%20-%20Council%20tax%20reduction%20and%20fees%20increase%20for%20foster%20carers%202.0.pdf" }
+    {
+      "title": "New fostering initiative launched to support children and young people in residential care (Bridgend County Borough Council, 22 October 2026)",
+      "url": "https://www.bridgend.gov.uk/news/new-fostering-initiative-launched-to-support-children-and-young-people-in-residential-care/"
+    },
+    {
+      "title": "Number of children in care falls as council makes improvements to service (Bridgend County Borough Council, 4 June 2026)",
+      "url": "https://www.bridgend.gov.uk/news/number-of-children-in-care-falls-as-council-makes-improvements-to-service/"
+    },
+    {
+      "title": "Local authority foster carers offered 'unique package of benefits' (Bridgend County Borough Council, 2 February 2026)",
+      "url": "https://bridgend.gov.uk/news/local-authority-foster-carers-offered-unique-package-of-benefits-in-new-retention-and-recruitment-drive/"
+    },
+    {
+      "title": "How we support you in Bridgend (Foster Wales Bridgend)",
+      "url": "https://bridgend.fosterwales.gov.wales/support-and-fostering-allowance-in-bridgend/"
+    },
+    {
+      "title": "Guide to foster carer pay, 2026/2027 allowances (Foster Wales)",
+      "url": "https://fosterwales.gov.wales/guide-to-foster-carer-pay/"
+    },
+    {
+      "title": "Removing profit from children's care (Care Inspectorate Wales)",
+      "url": "https://www.careinspectorate.wales/removing-profit-childrens-care"
+    },
+    {
+      "title": "Fostering Today: fostering agencies in South Wales",
+      "url": "https://fosteringtoday.com/fostering-agencies/south-wales/"
+    },
+    {
+      "title": "Fostering Today: fostering agencies in Neath Port Talbot",
+      "url": "https://fosteringtoday.com/fostering-agencies/neath-port-talbot/"
+    },
+    {
+      "title": "Fostering Today: fostering agencies in Vale of Glamorgan",
+      "url": "https://fosteringtoday.com/fostering-agencies/vale-of-glamorgan/"
+    },
+    {
+      "title": "Fostering Today: fostering agencies in Rhondda Cynon Taf",
+      "url": "https://fosteringtoday.com/fostering-agencies/rhondda-cynon-taf/"
+    }
   ]
 }

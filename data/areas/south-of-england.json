@@ -1,28 +1,37 @@
 {
   "slug": "south-of-england",
-  "updatedOn": "2026-11-30",
+  "updatedOn": "2026-12-19",
   "paragraphs": [
-    "The south of England is not one council area. It covers two regions: the South East, from Kent, Surrey and Sussex across Hampshire and the Isle of Wight to Berkshire, Oxfordshire and Buckinghamshire, and the South West, from Gloucestershire and Wiltshire down to Devon and Cornwall. Children in care are looked after by each area's council and by independent agencies such as the services shown above, some of which work right across the south.",
-    "In the South East, 20 councils launched a shared recruitment hub, Local Authority Fostering South East, in July 2024 with Department for Education funding. It gives people one place to make a first enquiry about council fostering and runs a scheme for talking to an experienced carer. When it launched the councils said more than 11,000 children were in care across the South East, with fewer than 3,000 council-approved foster carers. In the South West, the councils recruit together through Fostering South West, which is moving to handle assessment and approval as well as first enquiries.",
-    "The minimum allowance depends on where you live. For 6 April 2026 to 5 April 2027 the government's weekly minimum in the South East is £195 for a child aged 0 to 2, £203 for 3 to 4, £223 for 5 to 10, £255 for 11 to 15 and £298 for 16 to 17. In the South West the rest-of-England rates apply, from £176 a week for the youngest children to £267 for 16 and 17 year olds. Many services add a fee for the carer on top; our Kent, Slough, Bracknell Forest, Milton Keynes, Bristol and Bath and North East Somerset pay pages show what those councils pay.",
-    "For more local detail see our South East England and South West England pages and the page for your own county or town, then talk to your council and to two or three of the services above."
+    "The south of England is two regions side by side, and which one you live in changes both the minimum you are paid and the council enquiry line you ring. The South East runs from Kent, Surrey and Sussex across Hampshire and the Isle of Wight to Berkshire, Oxfordshire and Buckinghamshire. The South West runs from Gloucestershire and Wiltshire down to Devon and Cornwall. Independent agencies such as the services shown above can work on either side of that line.",
+    "Take the Hampshire and Dorset border. For 6 April 2026 to 5 April 2027 the government's weekly minimum for a child under three is £195 on the Hampshire side and £176 on the Dorset side. For a 16 or 17 year old it is £298 against £267. In between, the South East pays at least £203 at ages 3 to 4, £223 at 5 to 10 and £255 at 11 to 15; the South West figures are £182, £201 and £227. These are floors, and many services add a fee for the carer.",
+    "To foster for a council in the South East, the shared first step is Local Authority Fostering South East on 0300 131 2797. It opened in July 2024 with Department for Education funding, at a time when the region had more than 11,000 children in care and fewer than 3,000 council-approved carers. In the South West the councils share Fostering South West, government-funded since 2024.",
+    "The South West hub is taking on more of the process. Minutes of a Torbay Council meeting in July 2026 say six councils were due to move to the fuller arrangement, which includes co-ordinating assessments and support after approval, on 1 September 2026, with Torbay to follow in March 2027. Councils keep the final decision on who is approved. If you apply there, ask which team will assess you.",
+    "For local detail, go to our South East England or South West England page, then to your own area, such as Kent, Surrey, Hampshire, Dorset, Devon or Cornwall. Our Kent, Slough, Bristol and Devon pay pages show what those councils pay their own carers."
   ],
   "sources": [
+    {
+      "title": "GOV.UK: help with the cost of fostering",
+      "url": "https://www.gov.uk/support-for-foster-carers/help-with-the-cost-of-fostering"
+    },
     {
       "title": "Medway Council: councils across the South East join forces to recruit foster carers (8 July 2024)",
       "url": "https://www.medway.gov.uk/news/article/1707/councils_across_the_south_east_join_forces_to_recruit_foster_carers"
     },
     {
-      "title": "Hampshire County Council: joining forces with councils across the South East to find more foster carers (11 July 2024)",
+      "title": "Hampshire County Council: joining forces with councils across the South East (11 July 2024)",
       "url": "https://www.hants.gov.uk/socialcareandhealth/fostering/storiesandevents/news/find-more-foster-carers-110724"
+    },
+    {
+      "title": "Gloucestershire County Council: Fostering South West regional hub",
+      "url": "https://www.gloucestershire.gov.uk/fostering/foster-with-us/why-foster-with-gcc/regional-fostering-hub-fostering-south-west"
+    },
+    {
+      "title": "Torbay Council: minutes on the Fostering South West hub (27 July 2026)",
+      "url": "https://www.torbay.gov.uk/democraticservices/mgAi.aspx?ID=114398"
     },
     {
       "title": "Torbay Council: Fostering South West, end-to-end regional fostering hub (July 2026)",
       "url": "https://www.torbay.gov.uk/DemocraticServices/documents/s172153/End%20to%20End%20Fostering%20June%2026.pdf"
-    },
-    {
-      "title": "GOV.UK: help with the cost of fostering",
-      "url": "https://www.gov.uk/support-for-foster-carers/help-with-the-cost-of-fostering"
     },
     {
       "title": "Fostering Today: what Kent County Council pays foster carers",
@@ -33,20 +42,12 @@
       "url": "https://fosteringtoday.com/fostering-allowance/slough/"
     },
     {
-      "title": "Fostering Today: what Bracknell Forest Council pays foster carers",
-      "url": "https://fosteringtoday.com/fostering-allowance/bracknell-forest/"
-    },
-    {
-      "title": "Fostering Today: what Milton Keynes City Council pays foster carers",
-      "url": "https://fosteringtoday.com/fostering-allowance/milton-keynes/"
-    },
-    {
       "title": "Fostering Today: what Bristol City Council pays foster carers",
       "url": "https://fosteringtoday.com/fostering-allowance/bristol/"
     },
     {
-      "title": "Fostering Today: what Bath and North East Somerset Council pays foster carers",
-      "url": "https://fosteringtoday.com/fostering-allowance/bath-and-north-east-somerset/"
+      "title": "Fostering Today: what Devon County Council pays foster carers",
+      "url": "https://fosteringtoday.com/fostering-allowance/devon/"
     },
     {
       "title": "Fostering Today: fostering agencies in South East England",
@@ -55,6 +56,30 @@
     {
       "title": "Fostering Today: fostering agencies in South West England",
       "url": "https://fosteringtoday.com/fostering-agencies/south-west-england/"
+    },
+    {
+      "title": "Fostering Today: fostering agencies in Kent",
+      "url": "https://fosteringtoday.com/fostering-agencies/kent/"
+    },
+    {
+      "title": "Fostering Today: fostering agencies in Surrey",
+      "url": "https://fosteringtoday.com/fostering-agencies/surrey/"
+    },
+    {
+      "title": "Fostering Today: fostering agencies in Hampshire",
+      "url": "https://fosteringtoday.com/fostering-agencies/hampshire/"
+    },
+    {
+      "title": "Fostering Today: fostering agencies in Dorset",
+      "url": "https://fosteringtoday.com/fostering-agencies/dorset/"
+    },
+    {
+      "title": "Fostering Today: fostering agencies in Devon",
+      "url": "https://fosteringtoday.com/fostering-agencies/devon/"
+    },
+    {
+      "title": "Fostering Today: fostering agencies in Cornwall",
+      "url": "https://fosteringtoday.com/fostering-agencies/cornwall/"
     }
   ]
 }
