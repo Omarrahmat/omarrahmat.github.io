@@ -1,0 +1,25 @@
+{
+  "slug": "ealing",
+  "council": "Ealing Council",
+  "nation": "England",
+  "year": "2026-27",
+  "retrievedOn": "2026-12-20",
+  "sourceUrl": "https://www.ealingfostering.co.uk/money-matters/",
+  "sourceTitle": "Money Matters (Ealing Fostering, Ealing Council)",
+  "allowances": [
+    { "label": "0 to 2 years", "weekly": 330.53, "note": "Band one: allowance, fee and training element combined" },
+    { "label": "3 to 4 years", "weekly": 333.53, "note": "Band one: allowance, fee and training element combined" },
+    { "label": "5 to 10 years", "weekly": 358.53, "note": "Band one: allowance, fee and training element combined" },
+    { "label": "11 to 15 years", "weekly": 391.53, "note": "Band one: allowance, fee and training element combined" },
+    { "label": "16 years and over", "weekly": 434.53, "note": "Band one: allowance, fee and training element combined" }
+  ],
+  "extras": [
+    "Band two weekly totals: £375.11 (0 to 2), £378.11 (3 to 4), £403.11 (5 to 10), £436.11 (11 to 15) and £479.11 (16 and over)",
+    "Band three weekly totals: £432.06 (0 to 2), £435.06 (3 to 4), £460.06 (5 to 10), £493.06 (11 to 15) and £536.06 (16 and over)",
+    "Baby and parent placements: a weekly total of £971.12",
+    "Council Tax exemption for Ealing residents in band two and above while a child is placed, with reimbursement for carers who live elsewhere",
+    "Free parking in resident-controlled zones and free garden waste collection, from band one"
+  ],
+  "summary": "Ealing publishes one weekly total per child for April 2026 to March 2027 that combines the allowance for the child's costs with a fee and training element for the carer. The table shows band one, where the council says most carers start; experienced carers who meet the criteria can begin on a higher band. The totals include £10 a week for each child's savings, which is deducted.",
+  "areaNames": ["Ealing"]
+}
