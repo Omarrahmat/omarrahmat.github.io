@@ -1,29 +1,61 @@
 {
   "slug": "blackpool",
-  "updatedOn": "2026-12-02",
+  "updatedOn": "2026-12-20",
   "paragraphs": [
-    "Blackpool Council runs its own fostering service, and independent agencies among the services shown above also approve carers in the town. The council says it welcomes foster carers from all walks of life: single people, couples, families with or without children at home, LGBT carers and people whose own children have grown up. It offers short breaks, emergency, long-term, and mother and child fostering.",
-    "In its 2022-24 sufficiency statement the council said it wanted more carers skilled in supporting children with additional needs, including disabilities, autism and neurodiversity, more carers able to help sibling groups live together, and carers able to support older children who may be at risk of exploitation. To apply you need a spare bedroom and to be over 21, and some experience of looking after children is preferred.",
-    "Council carers receive allowances intended to cover the costs of caring for a child, together with a payment for skills scheme that the team explains when you enquire. Each fostered child has their own social worker and each foster family has a supervising worker, with a telephone duty line available around the clock. The council can provide equipment such as beds, furniture, car seats, prams and stair gates. There are support groups, coffee mornings, peer mentors for new carers, and quarterly forums where carers meet social workers and managers. Training is ongoing, with support towards qualifications such as an NVQ Level 3 in Health and Social Care.",
-    "In April 2026 The Fostering Network accredited Blackpool Council as a Fostering Friendly employer. Council staff who foster, are kinship carers or are going through assessment can work more flexibly and take up to 10 days of additional paid leave a year for things like pre-approval training, panels, reviews, family time and support groups, whichever fostering service they are registered with.",
-    "To find out more, you can ask the council a question, request a free information pack, come along to an informal open event or call the team on 01253 420222. It is worth speaking to two or three of the services shown above before you decide."
+    "Blackpool has a very high rate of children in care: Ofsted's area profile shows 192 in every 10,000 children, against 69 across England. In May 2026 the council put the number at around 544. It launched a Foster for Blackpool campaign in January 2026 to find more carers. The independent agencies shown above are the other way to foster in the town.",
+    "The council's children's services were rated outstanding by Ofsted in a report published on 28 July 2026, with its work for children in care and for care leavers both judged outstanding.",
+    "Council carers are offered full training, a supervising social worker, a peer mentor when they start, an out-of-hours advice line and access to an in-house psychology team. A Mockingbird group brings foster families together for sleepovers and social activities, much as an extended family would, and the Blackpool Foster Carers Association gives advice to approved carers. Council staff who foster, with any service, can take up to ten days of extra paid leave a year.",
+    "You need to be at least 21 with a spare bedroom. In January 2025 the council said it was especially keen to find homes for older children and carers who could offer short stays and short breaks. It runs information events online and in the town: in August 2026 they were at the Solaris Centre and Anchorsholme Park, and approved carers thinking of transferring were welcome as well. Call 01253 420222 to ask about the next one.",
+    "Our Blackpool pay page explains that we could not find a current council scale, so ask for the 2026-27 figures. Until 5 April 2027 no service here may pay less than £176 a week for a child under three, rising to £267 at 16 or 17, and many pay a fee on top. Our Lancashire and Preston pages cover the wider county."
   ],
   "sources": [
     {
-      "title": "The benefits of fostering with Blackpool Council (Blackpool Council)",
-      "url": "https://www.blackpool.gov.uk/Residents/Health-and-social-care/Adoption-and-fostering/Fostering-in-Blackpool/Why-foster-with-us.aspx"
+      "title": "Blackpool: explore an area (Ofsted)",
+      "url": "https://explore.ofsted.gov.uk/local-authorities/E06000009/"
     },
     {
-      "title": "New film shows any of us can foster (Blackpool Council)",
-      "url": "https://www.blackpool.gov.uk/news/new-film-shows-any-of-us-can-foster.aspx"
+      "title": "Outstanding Ofsted rating for Blackpool children's services (Central Radio, 28 July 2026)",
+      "url": "https://www.central.radio/news/blackpool-wyre-and-fylde-news/outstanding-ofsted-rating-for-blackpool-childrens-services/"
     },
     {
-      "title": "Blackpool Council named Fostering Friendly employer (Blackpool Council)",
+      "title": "Children's services in Blackpool rated Outstanding (The Blackpool Lead, 29 July 2026)",
+      "url": "https://blackpool.thelead.uk/p/childrens-services-in-blackpool-rated"
+    },
+    {
+      "title": "Campaign launched to encourage Blackpool residents to consider fostering (Central Radio, 5 January 2026)",
+      "url": "https://www.central.radio/news/blackpool-wyre-and-fylde-news/campaign-launched-to-encourage-blackpool-residents-to-consider-fostering/"
+    },
+    {
+      "title": "Blackpool Council celebrates foster carers during Foster Care Fortnight (Central Radio, 11 May 2026)",
+      "url": "https://www.central.radio/news/blackpool-wyre-and-fylde-news/blackpool-council-celebrates-foster-carers-during-foster-care-fortnight/"
+    },
+    {
+      "title": "Blackpool Council announce fostering drop-in events in August (Central Radio, 3 August 2026)",
+      "url": "https://www.central.radio/news/blackpool-wyre-and-fylde-news/blackpool-council-announce-fostering-drop-in-events-in-august/"
+    },
+    {
+      "title": "Blackpool Council named Fostering Friendly employer (Blackpool Council, 16 April 2026)",
       "url": "https://www.blackpool.gov.uk/news/blackpool-council-named-fostering-friendly-employer.aspx"
     },
     {
-      "title": "Sufficiency statement 2022-24 (Blackpool Council)",
-      "url": "https://trixcms.trixonline.co.uk/api/assets/blackpoolcs/a60ea1b5-6245-4428-a2f7-49ad581a40e5/sufficiency-statement.pdf"
+      "title": "Fresh appeal for foster carers (Coastal Radio, 7 January 2025)",
+      "url": "https://www.coastalradiodab.co.uk/news/news/local-news/fresh-appeal-for-foster-carers"
+    },
+    {
+      "title": "GOV.UK: help with the cost of fostering",
+      "url": "https://www.gov.uk/support-for-foster-carers/help-with-the-cost-of-fostering"
+    },
+    {
+      "title": "Blackpool foster carer allowances (Fostering Today)",
+      "url": "https://fosteringtoday.com/fostering-allowance/blackpool/"
+    },
+    {
+      "title": "Fostering Today: fostering agencies in Lancashire",
+      "url": "https://fosteringtoday.com/fostering-agencies/lancashire/"
+    },
+    {
+      "title": "Fostering Today: fostering agencies in Preston",
+      "url": "https://fosteringtoday.com/fostering-agencies/preston/"
     }
   ]
 }
