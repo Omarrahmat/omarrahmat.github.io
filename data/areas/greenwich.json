@@ -1,27 +1,65 @@
 {
   "slug": "greenwich",
-  "updatedOn": "2026-12-09",
+  "updatedOn": "2026-12-21",
   "paragraphs": [
-    "If you live in or near Greenwich, you can foster for the Royal Borough of Greenwich or for one of the independent agencies shown above. The council's own carers look after the borough's children with its social workers; an agency approves and supports its own carers and takes children that councils across London and beyond ask it to place.",
-    "The council says it has around 400 children in its care at any one time and that most of them live with foster carers. In May 2026 it said it urgently needs more local carers. Its strategy for children in care for 2023 to 2026 gives the detail at 31 March 2023: 414 children in care, 174 of them with the council's own foster carers and 134 with agency carers. The share with its own carers had risen from 28% in 2019 to 37% in 2022, and the strategy aims to grow it further and to place more children with special educational needs in foster homes. Most children in care were older: 37% were aged 11 to 15 and 29% were 16 or 17, and the council points to growing demand for homes for very vulnerable teenagers. It also notes that more children from other councils are placed in Greenwich than Greenwich's own children. In January 2024 it said it needed around 200 new fostering homes that year.",
-    "Ofsted inspected the council's children's services in June 2024 and rated them outstanding, up from good in 2019, saying children in care and care leavers receive an outstanding service.",
-    "Greenwich set up its Mockingbird programme in 2016, and in June 2026 it marked ten years: five hubs, each led by an experienced hub carer supporting 10 to 12 foster families. Its carers also get 24-hour support, a supervising social worker, training and mentoring, support groups, a counselling service, free gym membership, annual events, and membership of The Fostering Network and the Greenwich Foster Carers Association. In March 2025 it began a one-year pilot with Now Foster to find Weekenders, who give a child in care a regular home to visit at weekends. Since September 2025, council staff who foster can take up to five days of extra paid leave across their fostering journey.",
-    "To foster for the council you need to be over 18, have a spare room and have time for a child. Our Greenwich pay page explains what we have been able to confirm about the council's rates, so ask the council and two or three of the services above what they pay and how they would support you. Our Lewisham, Bexley, Bromley and South London pages list more services nearby."
+    "In May 2026 the Royal Borough of Greenwich said it had more than 400 children in care and urgently needed more local foster carers. You can answer that call through the council, whose carers look after the borough's own children, or through one of the independent agencies shown above, which councils ask to find homes when they need more.",
+    "The council's strategy for children in care shows how the two fit together. In March 2023 it looked after 414 children: 174 lived with its own foster carers and 134 with agency carers. Two thirds were aged 11 to 17, so a household that is happy to welcome a teenager is especially useful here. The council is also recruiting for babies and for brothers and sisters, and has a specialist scheme with extra money and support for children with complex needs.",
+    "Greenwich is known for Mockingbird, which it started in 2016. Five hubs, each led by an experienced carer, now support 10 to 12 families apiece. Carers can also expect 24-hour support, a supervising social worker, mentoring, a counselling service, free gym membership and, according to the council's recruitment advert, exemption from Council Tax. Ofsted rated the borough's children's services outstanding in 2024.",
+    "The advert asks for people over 21 with space at home, whether they rent, own or live in permanent social housing, and whether or not they work. Call 0800 052 1499 to ask about fostering for the council. Greenwich is also one of five councils in Foster South East London, with Bexley, Bromley, Lewisham and Southwark, and in September 2026 it advertised for a manager to develop that new hub.",
+    "The council calls its allowances competitive, but the pages we read give no figures; our Greenwich pay page sets out what we could confirm. Ask for this year's rates in writing, and compare them with those of the agencies above. For places nearby, see our Lewisham, Bexley and Bromley pages."
   ],
   "sources": [
-    { "title": "A Place Called Home: sufficiency, commissioning and stability strategy 2023-2026 (Royal Borough of Greenwich)", "url": "https://www.royalgreenwich.gov.uk/media/1933/download?inline=1" },
-    { "title": "A new home for children in the Royal Borough of Greenwich (23 June 2026)", "url": "https://www.royalgreenwich.gov.uk/news/2026/new-home-children-royal-borough-greenwich" },
-    { "title": "Celebrating the strength of our fostering community (Royal Borough of Greenwich, 21 May 2026)", "url": "https://www.royalgreenwich.gov.uk/news/2026/celebrating-strength-our-fostering-community" },
-    { "title": "Foster carers praise 'invaluable' peer support network as it turns 10 in Greenwich (24 June 2026)", "url": "https://www.royalgreenwich.gov.uk/news/2026/foster-carers-praise-invaluable-peer-support-network-it-turns-10-greenwich" },
-    { "title": "Services for children and families in Royal Greenwich have been rated 'outstanding' by Ofsted (16 July 2024)", "url": "https://royalgreenwich.gov.uk/news/2024/services-children-and-families-royal-greenwich-have-been-rated-outstanding-ofsted" },
-    { "title": "Change a child's life in 2024 (Royal Borough of Greenwich, 22 January 2024)", "url": "https://www.royalgreenwich.gov.uk/news/2024/change-childs-life-2024" },
-    { "title": "New innovative partnership to recruit more foster carers (Royal Borough of Greenwich, 10 April 2025)", "url": "https://royalgreenwich.gov.uk/news/2025/new-innovative-partnership-recruit-more-foster-carers" },
-    { "title": "Increasing support for Royal Borough of Greenwich staff who are foster carers (15 September 2025)", "url": "https://www.royalgreenwich.gov.uk/news/2025/increasing-support-royal-borough-greenwich-staff-who-are-foster-carers" },
-    { "title": "Benefits to fostering with Royal Greenwich (Royal Borough of Greenwich)", "url": "https://www.royalgreenwich.gov.uk/children-young-people-and-families/fostering-royal-greenwich/benefits-foster-carer" },
-    { "title": "Fostering Today: Greenwich foster carer pay", "url": "https://fosteringtoday.com/fostering-allowance/greenwich/" },
-    { "title": "Fostering Today: fostering agencies in Lewisham", "url": "https://fosteringtoday.com/fostering-agencies/lewisham/" },
-    { "title": "Fostering Today: fostering agencies in Bexley", "url": "https://fosteringtoday.com/fostering-agencies/bexley/" },
-    { "title": "Fostering Today: fostering agencies in Bromley", "url": "https://fosteringtoday.com/fostering-agencies/bromley/" },
-    { "title": "Fostering Today: fostering agencies in South London", "url": "https://fosteringtoday.com/fostering-agencies/south-london/" }
+    {
+      "title": "Become a foster carer (Royal Borough of Greenwich)",
+      "url": "https://www.royalgreenwich.gov.uk/children-young-people-and-families/become-foster-carer"
+    },
+    {
+      "title": "Become a foster carer: recruitment advert (Royal Borough of Greenwich, February 2026)",
+      "url": "https://jobsearch.royalgreenwich.gov.uk/jobs/job/Become-a-Foster-Carer-for-Royal-Borough-of-Greenwich/645"
+    },
+    {
+      "title": "Celebrating the strength of our fostering community (Royal Borough of Greenwich, 21 May 2026)",
+      "url": "https://www.royalgreenwich.gov.uk/news/2026/celebrating-strength-our-fostering-community"
+    },
+    {
+      "title": "A Place Called Home: sufficiency strategy 2023-2026 (Royal Borough of Greenwich)",
+      "url": "https://www.royalgreenwich.gov.uk/media/1933/download?inline=1"
+    },
+    {
+      "title": "Foster carers praise 'invaluable' peer support network as it turns 10 in Greenwich (24 June 2026)",
+      "url": "https://www.royalgreenwich.gov.uk/news/2026/foster-carers-praise-invaluable-peer-support-network-it-turns-10-greenwich"
+    },
+    {
+      "title": "Benefits to fostering with Royal Greenwich (Royal Borough of Greenwich)",
+      "url": "https://www.royalgreenwich.gov.uk/children-young-people-and-families/fostering-royal-greenwich/benefits-foster-carer"
+    },
+    {
+      "title": "Services for children and families rated 'outstanding' by Ofsted (Royal Borough of Greenwich, 16 July 2024)",
+      "url": "https://royalgreenwich.gov.uk/news/2024/services-children-and-families-royal-greenwich-have-been-rated-outstanding-ofsted"
+    },
+    {
+      "title": "South-East London Fostering Hub Programme Manager (LocalGov Jobs, September 2026)",
+      "url": "https://jobs.localgov.co.uk/job/202582/south-east-london-fostering-hub-programme-manager/?TrackID=18"
+    },
+    {
+      "title": "Fostering information events (Lewisham Council, December 2026)",
+      "url": "https://lewisham.gov.uk/fosteringevents"
+    },
+    {
+      "title": "Fostering Today: Greenwich foster carer pay",
+      "url": "https://fosteringtoday.com/fostering-allowance/greenwich/"
+    },
+    {
+      "title": "Fostering Today: fostering agencies in Lewisham",
+      "url": "https://fosteringtoday.com/fostering-agencies/lewisham/"
+    },
+    {
+      "title": "Fostering Today: fostering agencies in Bexley",
+      "url": "https://fosteringtoday.com/fostering-agencies/bexley/"
+    },
+    {
+      "title": "Fostering Today: fostering agencies in Bromley",
+      "url": "https://fosteringtoday.com/fostering-agencies/bromley/"
+    }
   ]
 }

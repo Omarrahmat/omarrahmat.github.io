@@ -1,28 +1,97 @@
 {
   "slug": "south-london",
-  "updatedOn": "2026-12-12",
+  "updatedOn": "2026-12-21",
   "paragraphs": [
-    "South London is not one council area. Children in care here are looked after by the boroughs south of the Thames, among them Croydon, Lambeth, Southwark, Lewisham, Greenwich, Wandsworth, Merton, Sutton and Bromley, each with its own fostering service, and by the independent agencies shown above that work across several boroughs. Each borough has its own page on this site, linked below.",
-    "Several boroughs have built support around the carers they already have. Royal Greenwich has run the Mockingbird model since 2016: in June 2026, marking ten years, it said five hubs each support 10 to 12 families, with an experienced hub carer offering sleepovers, short breaks, shared training and social activities. Croydon has launched three Horizons Hubs after a pilot with six foster families; each is led by an experienced carer and offers mentoring, crisis help and planned sleepovers, and the name was chosen by the borough's Children in Care Council. Lewisham runs a Fostering Hub at 45 Bromley Road in Catford, a base for a team of recruiters who are themselves Lewisham foster carers, with drop-in sessions for anyone curious about fostering.",
-    "Pay varies by borough. Our Croydon page shows a 2026-27 weekly allowance of £208 to £309 for each child depending on age, plus a weekly carer fee that starts at £325. Every fostering service in London must pay at least the national minimum allowance, which for 2026-27 is £205 a week for a child aged 0 to 2, £208 for 3 to 4, £233 for 5 to 10, £266 for 11 to 15 and £309 for 16 to 17.",
-    "If you live in south London and have a spare room, speak to your own borough and to two or three of the agencies above, and ask each about training, support between visits and what they pay."
+    "Fostering in south London is organised borough by borough, and each council approves and pays its own carers. The independent agencies shown above work across several boroughs at once. Which suits you can depend on where you live, so start with the page for your own borough.",
+    "In the south east, five councils have joined forces on fostering. Bexley, Bromley, Greenwich, Lewisham and Southwark make up Foster South East London, a new fostering hub that was still being developed in autumn 2026. Lewisham already recruits its carers through it.",
+    "The need differs from place to place. Lewisham had 439 children in care in March 2025, and only a third lived in the borough. Greenwich said in May 2026 that it had over 400 and urgently needed local carers. Bexley, with 289, plans to add 80 fostering households by 2030, some of them for teenagers, brothers and sisters, or disabled children.",
+    "Several boroughs group foster families so that nobody does it alone. Greenwich has five Mockingbird hubs of 10 to 12 families. Croydon has set up three Horizons Hubs, led by experienced carers, which offer company, planned sleepovers and help in a crisis. Bexley and Bromley link carers in groups of about six to eight families.",
+    "Pay varies as well. Croydon lists a weekly allowance of £208 to £309 depending on the child's age, plus a £325 fee for carers at its entry level, which makes £533 to £634 a week for each child. Whichever service you choose, the government's minimum allowance in London is £205 to £309 a week until 5 April 2027, then £211 to £318. Ask two or three services what they pay on top of it, who you can ring at night, and how far away the children they place usually come from."
   ],
   "sources": [
-    { "title": "Royal Borough of Greenwich: foster carers praise peer support network as it turns 10 (24 June 2026)", "url": "https://www.royalgreenwich.gov.uk/news/2026/foster-carers-praise-invaluable-peer-support-network-it-turns-10-greenwich" },
-    { "title": "Royal Borough of Greenwich: Mockingbird programme", "url": "https://www.royalgreenwich.gov.uk/mockingbirdprogramme" },
-    { "title": "Croydon Council: Croydon launches Horizons Hubs to strengthen support to Croydon foster families", "url": "https://news.croydon.gov.uk/croydon-launches-horizons-hubs-to-strengthen-support-to-croydon-foster-families" },
-    { "title": "Croydon Council: Horizons Hubs", "url": "https://www.croydon.gov.uk/foster-croydon/horizons-hubs" },
-    { "title": "Lewisham Council: launch of foster carer recruiters at revamped Fostering Hub in Catford", "url": "https://lewisham.gov.uk/articles/news/launch-of-foster-carer-recruiters-at-revamped-fostering-hub-in-catford" },
-    { "title": "Fostering Today: Croydon Council fostering allowances", "url": "https://fosteringtoday.com/fostering-allowance/croydon/" },
-    { "title": "GOV.UK: help with the cost of fostering", "url": "https://www.gov.uk/support-for-foster-carers/help-with-the-cost-of-fostering" },
-    { "title": "Fostering Today: fostering agencies in Croydon", "url": "https://fosteringtoday.com/fostering-agencies/croydon/" },
-    { "title": "Fostering Today: fostering agencies in Lambeth", "url": "https://fosteringtoday.com/fostering-agencies/lambeth/" },
-    { "title": "Fostering Today: fostering agencies in Southwark", "url": "https://fosteringtoday.com/fostering-agencies/southwark/" },
-    { "title": "Fostering Today: fostering agencies in Lewisham", "url": "https://fosteringtoday.com/fostering-agencies/lewisham/" },
-    { "title": "Fostering Today: fostering agencies in Greenwich", "url": "https://fosteringtoday.com/fostering-agencies/greenwich/" },
-    { "title": "Fostering Today: fostering agencies in Wandsworth", "url": "https://fosteringtoday.com/fostering-agencies/wandsworth/" },
-    { "title": "Fostering Today: fostering agencies in Merton", "url": "https://fosteringtoday.com/fostering-agencies/merton/" },
-    { "title": "Fostering Today: fostering agencies in Sutton", "url": "https://fosteringtoday.com/fostering-agencies/sutton/" },
-    { "title": "Fostering Today: fostering agencies in Bromley", "url": "https://fosteringtoday.com/fostering-agencies/bromley/" }
+    {
+      "title": "Fostering information events (Lewisham Council, December 2026)",
+      "url": "https://lewisham.gov.uk/fosteringevents"
+    },
+    {
+      "title": "South-East London Fostering Hub Programme Manager (LocalGov Jobs, September 2026)",
+      "url": "https://jobs.localgov.co.uk/job/202582/south-east-london-fostering-hub-programme-manager/?TrackID=18"
+    },
+    {
+      "title": "Corporate Parenting Strategy 2025-28 (Lewisham Council)",
+      "url": "https://lewisham.gov.uk/-/media/mayor-and-council/about-us/strategies/corporate-parenting-strategy-2025-28.pdf"
+    },
+    {
+      "title": "Celebrating the strength of our fostering community (Royal Borough of Greenwich, 21 May 2026)",
+      "url": "https://www.royalgreenwich.gov.uk/news/2026/celebrating-strength-our-fostering-community"
+    },
+    {
+      "title": "Foster carers praise 'invaluable' peer support network as it turns 10 in Greenwich (24 June 2026)",
+      "url": "https://www.royalgreenwich.gov.uk/news/2026/foster-carers-praise-invaluable-peer-support-network-it-turns-10-greenwich"
+    },
+    {
+      "title": "Bexley fostering strategy 2026 (PDF, London Borough of Bexley)",
+      "url": "https://www.bexley.gov.uk/sites/default/files/2026-07/bexley-fostering-strategy-2026.pdf"
+    },
+    {
+      "title": "Fostering Together (London Borough of Bexley)",
+      "url": "https://www.bexley.gov.uk/why-choose-us/fostering-together"
+    },
+    {
+      "title": "Transferring to Bromley (Bromley Council)",
+      "url": "https://www.bromley.gov.uk/fostering/fostering-transferring-bromley"
+    },
+    {
+      "title": "Croydon launches Horizons Hubs (Croydon Council)",
+      "url": "https://news.croydon.gov.uk/croydon-launches-horizons-hubs-to-strengthen-support-to-croydon-foster-families"
+    },
+    {
+      "title": "Fees and allowances (Croydon Council)",
+      "url": "https://www.croydon.gov.uk/foster-croydon/fees-and-allowances"
+    },
+    {
+      "title": "GOV.UK: help with the cost of fostering",
+      "url": "https://www.gov.uk/support-for-foster-carers/help-with-the-cost-of-fostering"
+    },
+    {
+      "title": "Fostering Today: fostering agencies in Croydon",
+      "url": "https://fosteringtoday.com/fostering-agencies/croydon/"
+    },
+    {
+      "title": "Fostering Today: fostering agencies in Lambeth",
+      "url": "https://fosteringtoday.com/fostering-agencies/lambeth/"
+    },
+    {
+      "title": "Fostering Today: fostering agencies in Southwark",
+      "url": "https://fosteringtoday.com/fostering-agencies/southwark/"
+    },
+    {
+      "title": "Fostering Today: fostering agencies in Lewisham",
+      "url": "https://fosteringtoday.com/fostering-agencies/lewisham/"
+    },
+    {
+      "title": "Fostering Today: fostering agencies in Greenwich",
+      "url": "https://fosteringtoday.com/fostering-agencies/greenwich/"
+    },
+    {
+      "title": "Fostering Today: fostering agencies in Bexley",
+      "url": "https://fosteringtoday.com/fostering-agencies/bexley/"
+    },
+    {
+      "title": "Fostering Today: fostering agencies in Bromley",
+      "url": "https://fosteringtoday.com/fostering-agencies/bromley/"
+    },
+    {
+      "title": "Fostering Today: fostering agencies in Wandsworth",
+      "url": "https://fosteringtoday.com/fostering-agencies/wandsworth/"
+    },
+    {
+      "title": "Fostering Today: fostering agencies in Merton",
+      "url": "https://fosteringtoday.com/fostering-agencies/merton/"
+    },
+    {
+      "title": "Fostering Today: fostering agencies in Sutton",
+      "url": "https://fosteringtoday.com/fostering-agencies/sutton/"
+    }
   ]
 }
