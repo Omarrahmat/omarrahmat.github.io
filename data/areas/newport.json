@@ -1,21 +1,61 @@
 {
   "slug": "newport",
-  "updatedOn": "2026-12-05",
+  "updatedOn": "2026-12-21",
   "paragraphs": [
-    "In Newport, the city council's fostering service works under the Foster Wales name, alongside the services shown above. It describes itself as a not-for-profit service, with all its funding going towards the children in its care.",
-    "Wales is changing who may provide care for children. From 1 April 2026 every new provider of fostering services in Wales must be not-for-profit, and the Welsh Government says that in future care for looked-after children will be provided only by the public sector, charities and not-for-profit organisations. It says the change is being phased in carefully so that no child's care is disrupted, so it is reasonable to ask any service you speak to how the change affects it.",
-    "Foster Wales Newport's support page, updated in November 2026, splits what carers receive into three parts: an allowance for each child of £204 to £255 a week depending on age, to cover food, clothes, toiletries and extra household bills; a carer's fee of £139 to £183; and extra payments such as mileage at 45p a mile and equipment when a child arrives. Its information pack has the full breakdown. Across Wales, Foster Wales says carers typically receive around £400 a week on average, child's allowance and fee together.",
-    "The support listed includes a dedicated supervising social worker, help around the clock, training, mentoring from experienced local carers, Men Who Care for male foster carers, events grouped by children's ages, free gym and swimming access, a Blue Light Card, and membership of The Fostering Network and AFKA Cymru. Council employees who foster get five extra days' leave.",
-    "To start, contact the team for an information pack. Talk to two or three services before you decide, and see the Torfaen, Caerphilly and Monmouthshire pages if you live near the city's edge."
+    "People in Newport who want to foster can apply to the city council's service, Foster Wales Newport, which works from the Civic Centre, or to one of the services shown above. The council's service is not-for-profit and belongs to the Foster Wales network of 22 council teams. It works in the same region, Gwent, as the Torfaen, Caerphilly, Monmouthshire and Blaenau Gwent teams.",
+    "Newport sets no upper age limit and says nobody should worry about being too young. Each child needs a bedroom of their own. Whether you rent or own matters less than whether your home can be a safe place, and neither full-time work nor being out of work rules you out. You can apply if you smoke, though it is considered when a child is matched with you. Short-term, long-term and more specialist fostering are all on offer.",
+    "Once a child is with you, you have your own social worker and help day and night, along with mentoring, peer groups such as Men Who Care, and local therapeutic services including MyST. Carers, the children they foster and their own children can use council gyms and pools free. The council pays for membership of The Fostering Network and AFKA Cymru, and its own employees who foster get five extra days' leave.",
+    "Pay comes in three parts: an allowance for the child, a fee for the carer, and extras such as mileage and equipment. The council's support page gives weekly amounts but not the year they apply to, so our Newport pay page does not quote them. Ask for the information in writing before comparing it with an agency's offer.",
+    "The rules for agencies are changing. No new profit-making fostering service has been able to register in Wales since 1 April 2026, and from 1 April 2027 existing ones can approve new carers only if they have re-established as not-for-profit. Ask any agency where it stands, especially if your assessment could run past that date."
   ],
   "sources": [
-    { "title": "How we support you (Foster Wales Newport)", "url": "https://newport.fosterwales.gov.wales/support-and-fostering-allowance-in-newport/" },
-    { "title": "Why foster with us? (Foster Wales Newport)", "url": "https://fosterwales.newport.gov.uk/support-and-rewards" },
-    { "title": "Will I be paid as a foster carer? (Foster Wales Newport)", "url": "https://fosterwales.newport.gov.uk/?p=180" },
-    { "title": "Wales leading the way: profit removed from children's homes, fostering and secure accommodation from 1 April (Welsh Government, 10 March 2026)", "url": "https://www.gov.wales/wales-leading-way-profit-removed-childrens-homes-fostering-and-secure-accommodation-1-april" },
-    { "title": "Fostering allowances and support in Wales (Foster Wales)", "url": "https://fosterwales.gov.wales/fostering-allowances-and-support-in-wales/" },
-    { "title": "Fostering Today: fostering agencies in Torfaen", "url": "https://fosteringtoday.com/fostering-agencies/torfaen/" },
-    { "title": "Fostering Today: fostering agencies in Caerphilly", "url": "https://fosteringtoday.com/fostering-agencies/caerphilly/" },
-    { "title": "Fostering Today: fostering agencies in Monmouthshire", "url": "https://fosteringtoday.com/fostering-agencies/monmouthshire/" }
+    {
+      "title": "How we support you (Foster Wales Newport)",
+      "url": "https://newport.fosterwales.gov.wales/support-and-fostering-allowance-in-newport/"
+    },
+    {
+      "title": "Who can foster? (Foster Wales Newport)",
+      "url": "https://newport.fosterwales.gov.wales/?p=126"
+    },
+    {
+      "title": "Transfer to Foster Wales Newport",
+      "url": "https://newport.fosterwales.gov.wales/already-fostering/"
+    },
+    {
+      "title": "Why foster with Newport? (Foster Wales Newport)",
+      "url": "https://newport.fosterwales.gov.wales/why-choose-us/"
+    },
+    {
+      "title": "A regional welcome for foster families across Gwent (Blaenau Gwent County Borough Council)",
+      "url": "https://blaenau-gwent.gov.uk/en/news/opening-doors-opening-hearts-a-regional-welcome-for-foster-families-across-gwent"
+    },
+    {
+      "title": "Removing profit from children's care (Care Inspectorate Wales)",
+      "url": "https://www.careinspectorate.wales/removing-profit-childrens-care"
+    },
+    {
+      "title": "Removing profit from the care of children looked after: newsletter, November 2026 (Welsh Government)",
+      "url": "https://gov.wales/removing-profit-care-children-looked-after-newsletter-november-2026-html"
+    },
+    {
+      "title": "Newport foster carer pay (Fostering Today)",
+      "url": "https://fosteringtoday.com/fostering-allowance/newport/"
+    },
+    {
+      "title": "Fostering agencies in Torfaen (Fostering Today)",
+      "url": "https://fosteringtoday.com/fostering-agencies/torfaen/"
+    },
+    {
+      "title": "Fostering agencies in Caerphilly (Fostering Today)",
+      "url": "https://fosteringtoday.com/fostering-agencies/caerphilly/"
+    },
+    {
+      "title": "Fostering agencies in Monmouthshire (Fostering Today)",
+      "url": "https://fosteringtoday.com/fostering-agencies/monmouthshire/"
+    },
+    {
+      "title": "Fostering agencies in Blaenau Gwent (Fostering Today)",
+      "url": "https://fosteringtoday.com/fostering-agencies/blaenau-gwent/"
+    }
   ]
 }

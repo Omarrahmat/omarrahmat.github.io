@@ -1,22 +1,53 @@
 {
   "slug": "ceredigion",
-  "updatedOn": "2026-12-08",
+  "updatedOn": "2026-12-21",
   "paragraphs": [
-    "Children in care in Ceredigion are looked after by Foster Wales Ceredigion, the county council's not-for-profit fostering service, based at Penmorfa in Aberaeron, and by the services shown above. It belongs to Foster Wales, the network of 22 council fostering services across Wales, and it cares for children from birth to 18, with help for young people beyond 18 as they move towards living independently.",
-    "The council offers short-term and long-term fostering, emergency care and respite, including arrangements as small as one weekend a month, which can suit people with busy careers. It says children in the county need local families for many reasons, from short stays to longer matches. You do not need childcare experience. Carers are usually 21 or over with no upper age limit, can own or rent their home as long as there is a spare room, can be single or in a couple, working or not, and LGBTQ+ people are encouraged to apply. Smokers cannot foster children under five.",
-    "Carers have a dedicated social worker, support at any hour, peer support from experienced carers, and help towards the Level 3 qualification in caring for children and young people. Support groups meet in Aberaeron, Aberystwyth and Cardigan, and there are family activities through the year. The council lists birthday, religious festival and holiday payments, an extra allowance for the emergency rota, recognition of long service, and membership of The Fostering Network and Cadw plus leisure passes. Its website gives weekly allowance and fee figures without saying which year they apply to, so our Ceredigion pay page does not quote them; ask the team what applies now.",
-    "Across Wales the national minimum allowance for 2026-27 runs from £208 to £260 a week depending on the child's age, with any fee paid on top. Talk to the council team and two or three of the services shown above. Nearby, see Pembrokeshire, Carmarthenshire and Powys."
+    "In Ceredigion, children who cannot live at home are cared for by carers with the county council's service, Foster Wales Ceredigion, and with the services shown above. The council's team supports children from birth to 18, and stays involved with young people after 18 as they prepare to live independently.",
+    "You do not have to foster full time here. As well as short-term and long-term fostering, the council offers respite arrangements that can be as light as one weekend a month. It also needs people who can open their door at short notice: in January 2025 it appealed for emergency carers, offering £50 per child per night towards basic needs, a 24-hour helpline staffed by social workers, and equipment such as cots, car seats and pushchairs.",
+    "Carers are typically 21 or over, and there is no formal upper limit. You need a spare room, in a flat or a house, rented or owned. Previous childcare experience is not needed and you can apply whether or not you have a job. If you smoke, you cannot foster a child under five.",
+    "In a large rural county, support close to home matters. The main support group meets in Aberaeron, with guest speakers, and local groups meet in Aberystwyth and Cardigan every other month. The council helps carers work towards a Level 3 qualification in caring for children and young people, recognises long service and gives an extra allowance for joining the emergency rota. It publishes weekly allowance and fee figures without saying which year they are for, so our Ceredigion pay page does not quote them.",
+    "When you speak to an agency, ask how it is preparing for 1 April 2027. From then, profit-making fostering services in Wales cannot approve new carers unless they have re-established as not-for-profit. Our Pembrokeshire, Carmarthenshire and Powys pages may help if you live near the county boundary."
   ],
   "sources": [
-    { "title": "Fostering in Ceredigion (Foster Wales Ceredigion)", "url": "https://ceredigion.fosterwales.gov.wales/" },
-    { "title": "Who can foster? (Foster Wales Ceredigion)", "url": "https://ceredigion.fosterwales.gov.wales/who-can-foster/" },
-    { "title": "How we support you (Foster Wales Ceredigion)", "url": "https://ceredigion.fosterwales.gov.wales/support-and-fostering-allowance-in-ceredigion/" },
-    { "title": "Fostering (Ceredigion County Council)", "url": "https://www.ceredigion.gov.uk/resident/wellbeing-and-care/adoption-and-fostering/fostering" },
-    { "title": "Foster carers in Ceredigion share breakthrough moments for Foster Care Fortnight (Ceredigion County Council, May 2026)", "url": "https://ceredigion.gov.uk/resident/news/2026/foster-carers-in-ceredigion-share-breakthrough-moments-for-foster-care-fortnight/" },
-    { "title": "Guide to foster carer pay (Foster Wales)", "url": "https://fosterwales.gov.wales/?p=1021" },
-    { "title": "Ceredigion foster carer pay (Fostering Today)", "url": "https://fosteringtoday.com/fostering-allowance/ceredigion/" },
-    { "title": "Fostering agencies in Pembrokeshire (Fostering Today)", "url": "https://fosteringtoday.com/fostering-agencies/pembrokeshire/" },
-    { "title": "Fostering agencies in Carmarthenshire (Fostering Today)", "url": "https://fosteringtoday.com/fostering-agencies/carmarthenshire/" },
-    { "title": "Fostering agencies in Powys (Fostering Today)", "url": "https://fosteringtoday.com/fostering-agencies/powys/" }
+    {
+      "title": "Foster with Foster Wales Ceredigion (Ceredigion County Council)",
+      "url": "https://www.ceredigion.gov.uk/resident/wellbeing-and-care/adoption-and-fostering/fostering"
+    },
+    {
+      "title": "Call for emergency foster carers in Ceredigion (Ceredigion County Council, January 2025)",
+      "url": "https://www.ceredigion.gov.uk/resident/news/2025/call-for-emergency-foster-carers-in-ceredigion"
+    },
+    {
+      "title": "Who can foster? (Foster Wales Ceredigion)",
+      "url": "https://ceredigion.fosterwales.gov.wales/who-can-foster/"
+    },
+    {
+      "title": "How we support you (Foster Wales Ceredigion)",
+      "url": "https://ceredigion.fosterwales.gov.wales/support-and-fostering-allowance-in-ceredigion/"
+    },
+    {
+      "title": "Removing profit from children's care (Care Inspectorate Wales)",
+      "url": "https://www.careinspectorate.wales/removing-profit-childrens-care"
+    },
+    {
+      "title": "Removing profit from the care of children looked after: newsletter, November 2026 (Welsh Government)",
+      "url": "https://gov.wales/removing-profit-care-children-looked-after-newsletter-november-2026-html"
+    },
+    {
+      "title": "Ceredigion foster carer pay (Fostering Today)",
+      "url": "https://fosteringtoday.com/fostering-allowance/ceredigion/"
+    },
+    {
+      "title": "Fostering agencies in Pembrokeshire (Fostering Today)",
+      "url": "https://fosteringtoday.com/fostering-agencies/pembrokeshire/"
+    },
+    {
+      "title": "Fostering agencies in Carmarthenshire (Fostering Today)",
+      "url": "https://fosteringtoday.com/fostering-agencies/carmarthenshire/"
+    },
+    {
+      "title": "Fostering agencies in Powys (Fostering Today)",
+      "url": "https://fosteringtoday.com/fostering-agencies/powys/"
+    }
   ]
 }
