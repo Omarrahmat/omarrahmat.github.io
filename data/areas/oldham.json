@@ -1,15 +1,45 @@
 {
   "slug": "oldham",
-  "updatedOn": "2026-12-05",
+  "updatedOn": "2026-12-21",
   "paragraphs": [
-    "Children in care from Oldham live with carers approved by the council's own Oldham Fostering Service or by independent agencies such as the services shown above. The council recruits alongside the other Greater Manchester councils, and it also runs schemes for children whose needs are greater than usual.",
-    "The best known is Stepping Forward, launched in January 2026 and described by the council as a first for Greater Manchester. It matches children who are living in residential homes with foster carers who can give them a family home instead. Carers get specialist training and continuing support, and the council put the financial package at over £75,000 a year. The first carer to join said the process took a few months. To ask about it, quote \"Oldham Stepping Forward Scheme\" when you call 0300 303 0321.",
-    "For ordinary fostering, the council pays a weekly allowance for each child that rises with the child's age, and a separate skills payment that depends on the carer's assessed level, from nothing at the first level to the highest at the fifth. In August 2026 the council approved a 5% rise in both for 2026-27, more than the 3.8% the Department for Education set for its national minimum, and a rise of up to 10% for carers on its specialist schemes, including Mockingbird hub carers and Stepping Forward carers. Mockingbird is the model in which one experienced hub carer supports a small group of fostering households. The council's report also said that a residential place costs it several thousand pounds a week, one reason it wants more family homes.",
-    "Ask the council for its current rates and your likely skills level when you enquire. Speak to the council and two or three of the services above before you choose, and see the Rochdale, Manchester and Greater Manchester pages if you live near the borough's edge."
+    "Oldham Council runs its own fostering service, and the independent agencies shown above recruit in the borough as well. The council says it is desperately short of long-term carers for children aged five to ten. It also offers emergency care, short breaks, and parent and baby fostering.",
+    "Two schemes are for children who need more than ordinary fostering. One2One is mostly for young people aged 10 to 18 and pays at a higher rate. Stepping Forward, launched in January 2026, helps children move out of residential homes and into a family. It is a full-time role, open to new carers as well as experienced ones, and the council gives the combined fee and allowance as £85,800 a year while the child stays with you. Carers on the scheme have regular talks with a clinical psychologist and help from the virtual school.",
+    "For other kinds of fostering, the council's website mentions up to £29,000 a year, depending on skills and experience. In August 2026 it agreed to raise allowances and skills payments by 5% for 2026-27, so ask whether the figure you are quoted includes that rise. Support includes a social worker of your own, an emergency support line, a monthly support group and free FosterTalk membership.",
+    "You need to be over 21 with a spare bedroom. If you rent, privately or from a social landlord, ask first, because you may still be able to foster. The council aims to finish the first stage of checks within two months and the full assessment within four months after that. You will need three referees. Ring 0300 303 0321 for an information pack.",
+    "The council holds a yearly awards evening for its carers. In October 2026 it honoured 22 families who had fostered for 250 years between them. If you live near the boundary, our Rochdale, Tameside and Manchester pages list the services there."
   ],
   "sources": [
-    { "title": "Oldham Council launches pioneering Stepping Forward fostering campaign (Oldham Council, 5 January 2026)", "url": "https://www.oldham.gov.uk/news/article/2884/oldham_council_launches_pioneering_stepping_forward_fostering_campaign" },
-    { "title": "Foster carer skills and allowances annual uplift: Cabinet report (Oldham Council, August 2026)", "url": "https://committees.oldham.gov.uk/documents/s161131/Cabinet%20Report%20Foster%20Carer%20Skills%20and%20Allowances%20Aug%202026.pdf" },
-    { "title": "Fostering allowances: emergency powers decision (Oldham Council, August 2026)", "url": "https://committees.oldham.gov.uk/documents/s161132/Emergency%20Powers%20Report%20Fostering%20Allowances%20August%202026.pdf" }
+    {
+      "title": "Types of fostering (Oldham Council)",
+      "url": "https://www.oldham.gov.uk/info/200381/fostering/575/types_of_fostering"
+    },
+    {
+      "title": "Stepping Forward to Foster Care (Oldham Council)",
+      "url": "https://www.oldham.gov.uk/info/200381/fostering/3307/stepping_forward_to_foster_care"
+    },
+    {
+      "title": "Oldham Council launches pioneering Stepping Forward fostering campaign (Oldham Council, 5 January 2026)",
+      "url": "https://www.oldham.gov.uk/news/article/2884/oldham_council_launches_pioneering_stepping_forward_fostering_campaign"
+    },
+    {
+      "title": "Fostering pay, allowances and support (Oldham Council)",
+      "url": "https://www.oldham.gov.uk/info/200381/fostering/577/fostering_pay_allowances_and_support"
+    },
+    {
+      "title": "Foster carer skills and allowances annual uplift: Cabinet report (Oldham Council, August 2026)",
+      "url": "https://committees.oldham.gov.uk/documents/s161131/Cabinet%20Report%20Foster%20Carer%20Skills%20and%20Allowances%20Aug%202026.pdf"
+    },
+    {
+      "title": "Who can foster? (Oldham Council)",
+      "url": "https://www.oldham.gov.uk/info/200381/fostering/574/who_can_foster"
+    },
+    {
+      "title": "How to become a foster carer (Oldham Council)",
+      "url": "https://www.oldham.gov.uk/info/200381/fostering/578/how_to_become_a_foster_carer"
+    },
+    {
+      "title": "Oldham fostering awards (Oldham Council, 21 October 2026)",
+      "url": "https://www.oldham.gov.uk/news/article/2972/i_stopped_counting_at_200_linda_honoured_for_35_years_of_dedication_at_oldham_fostering_awards"
+    }
   ]
 }
