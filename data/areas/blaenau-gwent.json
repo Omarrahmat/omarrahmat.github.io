@@ -1,24 +1,65 @@
 {
   "slug": "blaenau-gwent",
-  "updatedOn": "2026-12-10",
+  "updatedOn": "2026-12-22",
   "paragraphs": [
-    "In Blaenau Gwent the council's own fostering service is Foster Wales Blaenau Gwent, run from the Family Resource Centre on Beaufort Road in Ebbw Vale. It is one of the 22 not-for-profit council fostering services that make up Foster Wales, and children from across the county borough are looked after by its carers and by the services shown above.",
-    "The service looks for carers for babies, toddlers, teenagers, brothers and sisters, and young parents. Care can be short-term, from a single night to around a year, long-term for children who need a settled home, short breaks of a few hours or a weekend, or parent and child placements that help a mother or father build their skills. It also arranges supported lodgings for young people aged 16 to 21. In a regional appeal across Gwent, the council said that in Blaenau Gwent it particularly wants carers for disabled children and children with complex needs.",
-    "Carers are promised training before a child arrives, a supervising social worker, support around the clock, 14 days of short breaks a year, peer events with other fostering families, membership of The Fostering Network and AFA Cymru, and help from the therapeutic team My Support Team (MyST). The service's website gives a weekly child's allowance of £204 to £255 depending on age, with a fee for the carer of £25 to £125 that rises with experience; ask for the current scale, as our Blaenau Gwent pay page explains we have not found a dated one.",
-    "Our Wales page covers the national picture, and our Merthyr Tydfil, Caerphilly, Torfaen and Monmouthshire pages cover the neighbouring areas. A sensible first step is to request an information pack from Foster Wales Blaenau Gwent and to talk to one or two of the services above about the training, support and pay they offer."
+    "Foster Wales Blaenau Gwent is the county borough council's own fostering service, based at the Family Resource Centre on Beaufort Road in Ebbw Vale. It is one of 22 not-for-profit council fostering services across Wales, and local children are looked after by its carers and by the services shown above.",
+    "Almost anyone over 18 can apply: single or married, renting or owning, in your twenties or well into your seventies. A spare room matters more than a big house, and pets, working full time or not working do not rule you out. Fostering here can mean a few hours, an overnight stay or a long-term home, and the council's regional appeal across Gwent says Blaenau Gwent particularly needs carers for disabled children and children with complex needs, including short breaks.",
+    "Carers get training before a child arrives, a dedicated supervising social worker, support around the clock, 14 days of short breaks a year, peer events with experienced carers, paid membership of The Fostering Network and AFA Cymru, and help from the therapeutic team My Support Team (MyST). The service's own page gives a child's allowance of £204 to £255 a week by age, a carer's fee of £25 to £125 and mileage at 45p a mile, without saying which year these are for. The national minimum allowance in Wales for 2026-27 is £229 a week for a child under five, £208 from 5 to 15 and £260 at 16 or 17. Our Blaenau Gwent pay page explains that we have not found a dated scale, so ask for the current one.",
+    "The rules for independent agencies in Wales change soon, so ask about them before you apply. Care Inspectorate Wales says that from 1 April 2027 existing for-profit fostering agencies cannot approve new foster carers unless they have re-established as not-for-profit organisations. Ask each agency shown above which it is.",
+    "Our Wales, Caerphilly, Torfaen and Merthyr Tydfil pages cover the wider area. Call Foster Wales Blaenau Gwent on 01495 369620 and talk to one or two of the services above before you decide."
   ],
   "sources": [
-    { "title": "Foster Wales Blaenau Gwent", "url": "https://blaenau-gwent.fosterwales.gov.wales/" },
-    { "title": "Foster Wales Blaenau Gwent: why foster with us?", "url": "https://blaenau-gwent.fosterwales.gov.wales/why-choose-us/" },
-    { "title": "Foster Wales Blaenau Gwent: types of fostering", "url": "https://blaenau-gwent.fosterwales.gov.wales/ways-to-foster/" },
-    { "title": "Foster Wales Blaenau Gwent: how we support you", "url": "https://blaenau-gwent.fosterwales.gov.wales/support-and-rewards/" },
-    { "title": "Blaenau Gwent County Borough Council: Foster Wales Blaenau Gwent", "url": "https://blaenau-gwent.gov.uk/en/resident/health-wellbeing-social-care/foster-wales-blaenau-gwent" },
-    { "title": "Blaenau Gwent County Borough Council: Opening Doors, Opening Hearts, a regional welcome for foster families across Gwent", "url": "https://blaenau-gwent.gov.uk/en/news/opening-doors-opening-hearts-a-regional-welcome-for-foster-families-across-gwent" },
-    { "title": "Fostering Today: Blaenau Gwent foster carer pay", "url": "https://fosteringtoday.com/fostering-allowance/blaenau-gwent/" },
-    { "title": "Fostering Today: fostering agencies in Wales", "url": "https://fosteringtoday.com/fostering-agencies/wales/" },
-    { "title": "Fostering Today: fostering agencies in Merthyr Tydfil", "url": "https://fosteringtoday.com/fostering-agencies/merthyr-tydfil/" },
-    { "title": "Fostering Today: fostering agencies in Caerphilly", "url": "https://fosteringtoday.com/fostering-agencies/caerphilly/" },
-    { "title": "Fostering Today: fostering agencies in Torfaen", "url": "https://fosteringtoday.com/fostering-agencies/torfaen/" },
-    { "title": "Fostering Today: fostering agencies in Monmouthshire", "url": "https://fosteringtoday.com/fostering-agencies/monmouthshire/" }
+    {
+      "title": "Foster Wales Blaenau Gwent",
+      "url": "https://blaenau-gwent.fosterwales.gov.wales/"
+    },
+    {
+      "title": "Foster Wales Blaenau Gwent: why foster with us?",
+      "url": "https://blaenau-gwent.fosterwales.gov.wales/why-choose-us/"
+    },
+    {
+      "title": "Foster Wales Blaenau Gwent: how we support you",
+      "url": "https://blaenau-gwent.fosterwales.gov.wales/support-and-rewards/"
+    },
+    {
+      "title": "Foster Wales Blaenau Gwent: who can foster",
+      "url": "https://blaenau-gwent.fosterwales.gov.wales/?p=126"
+    },
+    {
+      "title": "Blaenau Gwent County Borough Council: Opening Doors, Opening Hearts, a regional welcome for foster families across Gwent",
+      "url": "https://blaenau-gwent.gov.uk/en/news/opening-doors-opening-hearts-a-regional-welcome-for-foster-families-across-gwent"
+    },
+    {
+      "title": "Foster Wales: guide to foster carer pay (weekly 2026/2027 allowances)",
+      "url": "https://fosterwales.gov.wales/?p=1021"
+    },
+    {
+      "title": "Care Inspectorate Wales: removing profit from children's care",
+      "url": "https://www.careinspectorate.wales/removing-profit-childrens-care"
+    },
+    {
+      "title": "Welsh Government: removing profit from the care of children looked after, newsletter November 2026",
+      "url": "https://gov.wales/removing-profit-care-children-looked-after-newsletter-november-2026-html"
+    },
+    {
+      "title": "Fostering Today: Blaenau Gwent foster carer pay",
+      "url": "https://fosteringtoday.com/fostering-allowance/blaenau-gwent/"
+    },
+    {
+      "title": "Fostering Today: fostering agencies in Wales",
+      "url": "https://fosteringtoday.com/fostering-agencies/wales/"
+    },
+    {
+      "title": "Fostering Today: fostering agencies in Caerphilly",
+      "url": "https://fosteringtoday.com/fostering-agencies/caerphilly/"
+    },
+    {
+      "title": "Fostering Today: fostering agencies in Torfaen",
+      "url": "https://fosteringtoday.com/fostering-agencies/torfaen/"
+    },
+    {
+      "title": "Fostering Today: fostering agencies in Merthyr Tydfil",
+      "url": "https://fosteringtoday.com/fostering-agencies/merthyr-tydfil/"
+    }
   ]
 }

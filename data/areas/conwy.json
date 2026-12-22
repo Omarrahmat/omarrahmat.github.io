@@ -1,12 +1,12 @@
 {
   "slug": "conwy",
-  "updatedOn": "2026-12-14",
+  "updatedOn": "2026-12-22",
   "paragraphs": [
-    "Children in care in Conwy are looked after by Foster Wales Conwy, the fostering service of Conwy County Borough Council, and by the services shown above. It belongs to Foster Wales, the network of council fostering services across Wales, and every Welsh council has signed the Foster Wales National Commitment, a shared package of training, support and rewards for carers.",
-    "Foster Wales Conwy sets out what it pays. Its child's allowance is £204 to £255 a week depending on the child's age, to cover food, clothes, toiletries and household bills, and it describes an enhanced fee of £250.08. There are further payments for birthdays, holidays, festivals and mileage, an emergency grant and help with essential items. Full-time carers who are between placements keep receiving the enhanced payment. The council does not put a year on these figures, so ask for the current rates when you enquire.",
-    "The extras are generous for a council service. The household gets free FFIT Conwy membership, which covers ten leisure centres and four swimming pools, and carers get a parking permit for council car parks, up to 100% discretionary council tax relief, free membership of The Fostering Network and Cadw, a reimbursed Blue Light Card and a free Max Card. Council staff who foster get five extra days of special leave.",
-    "Support is available around the clock, and carers have a supervising social worker and the help of the team's clinical psychologist. There are coffee mornings, a group for carers of children under five, a group for the sons and daughters of foster carers, and a Men Who Care group. Conwy says people from the LGBTQ+ community are welcome to foster with it, and it pays for gold membership of New Family Social.",
-    "Our North Wales, Gwynedd and Flintshire pages cover neighbouring areas. Talk to Foster Wales Conwy and one or two of the services above, and compare training, support and pay before you choose."
+    "Children in care in Conwy are looked after by Foster Wales Conwy, the county borough council's own fostering service, and by the services shown above. Short-term care can last from a day to up to two years, long-term care gives a child a home into adulthood, and the service also arranges short breaks, including for disabled children who live with their families, and parent and child fostering. Its Step Forward scheme is for full-time, self-employed carers on an enhanced package.",
+    "Conwy publishes a child's allowance of £204 to £255 a week depending on age, plus an enhanced payment of £250.08 that full-time carers keep receiving when no child is living with them. There are extra payments for birthdays, holidays, festivals and mileage, and an emergency grant. No year is given, and our Conwy pay page records that we have not found a dated scale. The national minimum allowance in Wales for 2026-27 is £229 a week for a child under five, £208 from 5 to 15 and £260 at 16 or 17.",
+    "The extras are generous: up to 100% discretionary council tax relief, free FFIT Conwy membership for the household, a permit for council car parks, free Cadw and Fostering Network membership, a Blue Light Card and a MAX Card, and five extra days of special leave for council staff who foster. Support is available around the clock, with a supervising social worker, a clinical psychologist, coffee mornings, a group for under-fives, a group for the children of carers and Men Who Care. Conwy welcomes LGBTQ+ carers and pays for gold membership of New Family Social.",
+    "The rules for independent agencies in Wales change soon, so ask about them before you apply. Care Inspectorate Wales says that from 1 April 2027 existing for-profit fostering agencies cannot approve new foster carers unless they have re-established as not-for-profit organisations. Ask each agency shown above which it is.",
+    "Our North Wales, Denbighshire and Gwynedd pages cover the neighbouring areas. Talk to Foster Wales Conwy and one or two of the services above before you choose."
   ],
   "sources": [
     {
@@ -14,24 +14,44 @@
       "url": "https://conwy.fosterwales.gov.wales/support-and-fostering-allowance-in-conwy/"
     },
     {
-      "title": "Foster Wales Conwy: why foster with us",
+      "title": "Foster Wales Conwy: why foster with us?",
       "url": "https://conwy.fosterwales.gov.wales/support-and-rewards/"
     },
     {
-      "title": "Foster Wales Vale of Glamorgan: support (the Foster Wales National Commitment)",
-      "url": "https://valeofglamorgan.fosterwales.gov.wales/support/"
+      "title": "Foster Wales Conwy: ways to foster",
+      "url": "https://conwy.fosterwales.gov.wales/types-of-fostering/"
+    },
+    {
+      "title": "Foster Wales Conwy: who can foster",
+      "url": "https://conwy.fosterwales.gov.wales/who-can-foster/"
+    },
+    {
+      "title": "Foster Wales: guide to foster carer pay (weekly 2026/2027 allowances)",
+      "url": "https://fosterwales.gov.wales/?p=1021"
+    },
+    {
+      "title": "Care Inspectorate Wales: removing profit from children's care",
+      "url": "https://www.careinspectorate.wales/removing-profit-childrens-care"
+    },
+    {
+      "title": "Welsh Government: removing profit from the care of children looked after, newsletter November 2026",
+      "url": "https://gov.wales/removing-profit-care-children-looked-after-newsletter-november-2026-html"
+    },
+    {
+      "title": "Fostering Today: Conwy foster carer pay",
+      "url": "https://fosteringtoday.com/fostering-allowance/conwy/"
     },
     {
       "title": "Fostering Today: fostering agencies in North Wales",
       "url": "https://fosteringtoday.com/fostering-agencies/north-wales/"
     },
     {
-      "title": "Fostering Today: fostering agencies in Gwynedd",
-      "url": "https://fosteringtoday.com/fostering-agencies/gwynedd/"
+      "title": "Fostering Today: fostering agencies in Denbighshire",
+      "url": "https://fosteringtoday.com/fostering-agencies/denbighshire/"
     },
     {
-      "title": "Fostering Today: fostering agencies in Flintshire",
-      "url": "https://fosteringtoday.com/fostering-agencies/flintshire/"
+      "title": "Fostering Today: fostering agencies in Gwynedd",
+      "url": "https://fosteringtoday.com/fostering-agencies/gwynedd/"
     }
   ]
 }
