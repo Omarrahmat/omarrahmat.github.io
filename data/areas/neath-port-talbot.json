@@ -1,21 +1,56 @@
 {
   "slug": "neath-port-talbot",
-  "updatedOn": "2026-12-14",
+  "updatedOn": "2026-12-22",
   "paragraphs": [
-    "Foster Wales Neath Port Talbot is the council's own fostering service, based on the second floor of Neath Civic Centre. It looks for carers for children from Neath, Port Talbot and Pontardawe, and is part of the national network of 22 council fostering services in Wales. Children in the area are also cared for by the services shown above.",
-    "The council says there is no minimum or maximum age to foster. You can be single, married or in a civil partnership, and own your home or rent it, as long as you have a spare room and a secure home. Having your own children, having pets or working does not rule you out, and not being in work will not affect an application. On smoking, it asks only that you are honest from the start. Fostering can be for a few hours, a weekend or much longer, including short breaks at weekends.",
-    "Pay comes in three parts: a weekly child's allowance of £208 to £260 depending on the child's age, a carer's fee, and extra payments for birthdays, Christmas, summer holidays and mileage. The council gives the example of two older teenagers bringing in £795 a week. It does not put a year on these figures, so check the current rates when you enquire.",
-    "Support includes a supervising social worker, retention officers, help around the clock and a therapeutic team with a psychologist. The household gets a Celtic Leisure pass, which also gives free parking at the Neath multi-storey, and the council pays for membership of The Fostering Network and AFA Cymru. There are long-service awards, IT equipment through the E-Care project and a local foster carer association. In May 2026 the council shared a Foster Wales survey of 120 carers in which 93% said they now feel confident responding to behaviour linked to trauma.",
-    "Our Wales, Swansea and Bridgend pages cover the national picture and neighbouring areas. Contact Foster Wales Neath Port Talbot and one or two of the services above."
+    "Foster Wales Neath Port Talbot is the council's own fostering service, part of the national network of 22 Welsh council fostering services. Its team is on the second floor of Neath Civic Centre (01639 685866). Children in the county borough also live with carers from the services shown above.",
+    "Pay comes in three parts: a child's allowance of £208 to £260 a week depending on age, a carer allowance linked to the type of care, and extra payments for birthdays, Christmas, summer holidays and mileage. The council also gives the example of two older teenagers bringing in £795 a week. No year is attached to these figures. Foster Wales gives the 2026-27 national minimum in Wales as £229 a week under five, £208 from 5 to 15 and £260 at 16 or 17, and says council carers across Wales typically receive around £400 a week in all.",
+    "Support includes a supervising social worker, retention officers, help at any hour and a therapeutic team with a psychologist. The household gets a Celtic Leisure pass, the council pays for membership of The Fostering Network and AFA Cymru, and there are long-service awards, IT equipment through the E-Care project and a local foster carer association. In May 2026 the council shared a Foster Wales survey in which 93% of carers said they now feel confident responding to behaviour linked to trauma.",
+    "The rules for independent agencies in Wales are changing. Care Inspectorate Wales says that from 1 April 2027 existing for-profit fostering agencies will no longer be able to approve new foster carers unless they have re-established as not-for-profit organisations, so ask each agency shown above which it is before you apply. Our Neath, Swansea and Bridgend pages cover nearby areas."
   ],
   "sources": [
-    {"title": "Foster Wales Neath Port Talbot", "url": "https://npt.fosterwales.gov.wales/"},
-    {"title": "Foster Wales Neath Port Talbot: how we support you", "url": "https://npt.fosterwales.gov.wales/support-and-fostering-allowance-in-neath-port-talbot/"},
-    {"title": "Foster Wales Neath Port Talbot: why foster with us", "url": "https://npt.fosterwales.gov.wales/support-and-rewards/"},
-    {"title": "Foster Wales Neath Port Talbot: who can foster", "url": "https://npt.fosterwales.gov.wales/who-can-foster/"},
-    {"title": "Neath Port Talbot Council: foster carers share breakthrough moments (13 May 2026)", "url": "https://www.npt.gov.uk/council/newsroom/press-releases/article/?id=8130"},
-    {"title": "Fostering Today: fostering agencies in Wales", "url": "https://fosteringtoday.com/fostering-agencies/wales/"},
-    {"title": "Fostering Today: fostering agencies in Swansea", "url": "https://fosteringtoday.com/fostering-agencies/swansea/"},
-    {"title": "Fostering Today: fostering agencies in Bridgend", "url": "https://fosteringtoday.com/fostering-agencies/bridgend/"}
+    {
+      "title": "Foster Wales Neath Port Talbot",
+      "url": "https://npt.fosterwales.gov.wales/"
+    },
+    {
+      "title": "Foster Wales Neath Port Talbot: how we support you",
+      "url": "https://npt.fosterwales.gov.wales/support-and-fostering-allowance-in-neath-port-talbot/"
+    },
+    {
+      "title": "Foster Wales Neath Port Talbot: why foster with us",
+      "url": "https://npt.fosterwales.gov.wales/support-and-rewards/"
+    },
+    {
+      "title": "Neath Port Talbot Council: foster carers share breakthrough moments (13 May 2026)",
+      "url": "https://www.npt.gov.uk/council/newsroom/press-releases/article/?id=8130"
+    },
+    {
+      "title": "Foster Wales: guide to foster carer pay (weekly 2026/2027 allowances)",
+      "url": "https://fosterwales.gov.wales/?p=1021"
+    },
+    {
+      "title": "Foster Wales: fostering allowances and support in Wales",
+      "url": "https://fosterwales.gov.wales/fostering-allowances-and-support-in-wales/"
+    },
+    {
+      "title": "Care Inspectorate Wales: removing profit from children's care",
+      "url": "https://www.careinspectorate.wales/removing-profit-childrens-care"
+    },
+    {
+      "title": "Welsh Government: removing profit from the care of children looked after, newsletter November 2026",
+      "url": "https://gov.wales/removing-profit-care-children-looked-after-newsletter-november-2026-html"
+    },
+    {
+      "title": "Fostering Today: fostering agencies in Neath",
+      "url": "https://fosteringtoday.com/fostering-agencies/neath/"
+    },
+    {
+      "title": "Fostering Today: fostering agencies in Swansea",
+      "url": "https://fosteringtoday.com/fostering-agencies/swansea/"
+    },
+    {
+      "title": "Fostering Today: fostering agencies in Bridgend",
+      "url": "https://fosteringtoday.com/fostering-agencies/bridgend/"
+    }
   ]
 }

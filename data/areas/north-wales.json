@@ -1,22 +1,60 @@
 {
   "slug": "north-wales",
-  "updatedOn": "2026-12-14",
+  "updatedOn": "2026-12-22",
   "paragraphs": [
-    "North Wales is a region rather than one council. It covers the Isle of Anglesey, Gwynedd, Conwy, Denbighshire, Flintshire and Wrexham, and each council recruits its own foster carers under the Foster Wales name, alongside the independent services shown above. Foster Wales says its council services make no profit from fostering, and you can talk to them in Welsh or English.",
-    "Pay differs from one council to the next, so it is worth comparing. Foster Wales Anglesey lists a child's allowance of £212.93 to £284.30 a week and a carer's fee of £140 to £220 a week per child. Foster Wales Gwynedd lists an allowance of £229 to £261 a week and a fee of £109 to £438 a week, depending on experience and the type of care. Foster Wales Conwy gives an allowance of £204 to £255 a week and an enhanced fee of £250.08 for full-time carers. None of these pages names the year the rates apply to, so ask each council for its current figures. Across Wales, Foster Wales puts the average child's allowance at £208 to £260 a week and says council carers typically receive around £400 a week in all.",
-    "The extras are local too. Anglesey offers full council tax relief, free council parking and free Môn Actif leisure membership for the family. Conwy offers up to full council tax relief for full-time carers, free family use of its leisure centres and free parking permits. Gwynedd announced in April 2025 a 50% council tax reduction (25% for short break carers), a free parking permit and leisure centre use through the max card.",
-    "See our pages for Gwynedd, Conwy, Flintshire and Wrexham for more on each area, and our Wales page for the national picture. Then contact your own council's Foster Wales team and two or three of the services above, and compare training, support and pay."
+    "North Wales is a region rather than one council. It takes in the Isle of Anglesey, Gwynedd, Conwy, Denbighshire, Flintshire and Wrexham, and each council recruits its own foster carers under the Foster Wales name, alongside the independent services shown above.",
+    "Pay differs from council to council, so compare. Foster Wales Anglesey lists a child's allowance of £212.93 to £284.30 a week and a carer's fee of £140 to £220 a week per child. Foster Wales Gwynedd lists £229 to £261 a week and a fee of £109 to £438, depending on experience and the type of care. Foster Wales Conwy lists £204 to £255 a week and an enhanced fee of £250.08 a week, which continues for full-time carers between children. None of these pages names a year, so ask for current figures. The 2026-27 national minimum allowance in Wales is £229 a week under five, £208 from 5 to 15 and £260 at 16 or 17.",
+    "The extras are local too. Anglesey offers a full council tax discount, free parking in council car parks and free Môn Actif leisure membership for the family. Gwynedd offers up to 50% off council tax, free parking in its car parks and a max card. Conwy offers up to full council tax relief, FFIT Conwy membership for the household, a parking permit and support from a clinical psychologist.",
+    "The rules for independent agencies in Wales are changing. Care Inspectorate Wales says that from 1 April 2027 existing for-profit fostering agencies will no longer be able to approve new foster carers unless they have re-established as not-for-profit organisations, so ask each agency shown above which it is before you apply. See our Gwynedd, Conwy, Flintshire and Wrexham pages for each area, and our Wales page for the national picture."
   ],
   "sources": [
-    { "title": "Foster Wales: fostering allowances and support in Wales", "url": "https://fosterwales.gov.wales/fostering-allowances-and-support-in-wales/" },
-    { "title": "Foster Wales Anglesey: support and fostering allowance", "url": "https://anglesey.fosterwales.gov.wales/?p=2550" },
-    { "title": "Foster Wales Gwynedd: support and fostering allowance", "url": "https://fosterwales.gwynedd.llyw.cymru/support-and-fostering-allowance-in-gwynedd/" },
-    { "title": "Foster Wales Conwy: support and fostering allowance", "url": "https://conwy.fosterwales.gov.wales/?p=2580" },
-    { "title": "Cyngor Gwynedd: new benefits for Gwynedd foster carers (9 April 2025)", "url": "https://gwynedd.llyw.cymru/en/Council/News/Press-releases/April-2025/Buddiannau-newydd-i-Ofalwyr-Maeth-Gwynedd.aspx" },
-    { "title": "Fostering Today: fostering agencies in Gwynedd", "url": "https://fosteringtoday.com/fostering-agencies/gwynedd/" },
-    { "title": "Fostering Today: fostering agencies in Conwy", "url": "https://fosteringtoday.com/fostering-agencies/conwy/" },
-    { "title": "Fostering Today: fostering agencies in Flintshire", "url": "https://fosteringtoday.com/fostering-agencies/flintshire/" },
-    { "title": "Fostering Today: fostering agencies in Wrexham", "url": "https://fosteringtoday.com/fostering-agencies/wrexham/" },
-    { "title": "Fostering Today: fostering agencies in Wales", "url": "https://fosteringtoday.com/fostering-agencies/wales/" }
+    {
+      "title": "Foster Wales Anglesey: how we support you",
+      "url": "https://anglesey.fosterwales.gov.wales/?p=2550"
+    },
+    {
+      "title": "Foster Wales Gwynedd: how we support you",
+      "url": "https://fosterwales.gwynedd.llyw.cymru/?p=2566"
+    },
+    {
+      "title": "Foster Wales Conwy: how we support you",
+      "url": "https://conwy.fosterwales.gov.wales/support-and-fostering-allowance-in-conwy/"
+    },
+    {
+      "title": "Foster Wales Conwy: why foster with us",
+      "url": "https://conwy.fosterwales.gov.wales/support-and-rewards/"
+    },
+    {
+      "title": "Foster Wales: guide to foster carer pay (weekly 2026/2027 allowances)",
+      "url": "https://fosterwales.gov.wales/?p=1021"
+    },
+    {
+      "title": "Care Inspectorate Wales: removing profit from children's care",
+      "url": "https://www.careinspectorate.wales/removing-profit-childrens-care"
+    },
+    {
+      "title": "Welsh Government: removing profit from the care of children looked after, newsletter November 2026",
+      "url": "https://gov.wales/removing-profit-care-children-looked-after-newsletter-november-2026-html"
+    },
+    {
+      "title": "Fostering Today: fostering agencies in Gwynedd",
+      "url": "https://fosteringtoday.com/fostering-agencies/gwynedd/"
+    },
+    {
+      "title": "Fostering Today: fostering agencies in Conwy",
+      "url": "https://fosteringtoday.com/fostering-agencies/conwy/"
+    },
+    {
+      "title": "Fostering Today: fostering agencies in Flintshire",
+      "url": "https://fosteringtoday.com/fostering-agencies/flintshire/"
+    },
+    {
+      "title": "Fostering Today: fostering agencies in Wrexham",
+      "url": "https://fosteringtoday.com/fostering-agencies/wrexham/"
+    },
+    {
+      "title": "Fostering Today: fostering agencies in Wales",
+      "url": "https://fosteringtoday.com/fostering-agencies/wales/"
+    }
   ]
 }
