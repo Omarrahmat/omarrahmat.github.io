@@ -1,80 +1,28 @@
 {
   "slug": "thames-valley",
-  "updatedOn": "2026-12-03",
+  "updatedOn": "2026-12-23",
   "paragraphs": [
-    "The Thames Valley is a region rather than a council. It usually means Berkshire, Oxfordshire and Buckinghamshire, including Milton Keynes. Berkshire alone has six unitary councils: Reading, Wokingham, West Berkshire, Bracknell Forest, Slough and Windsor and Maidenhead. Each council fosters for the children in its care, and independent agencies such as the services shown above recruit across the valley.",
-    "Many of these councils have recruited together since July 2024 through Local Authority Fostering South East, a virtual hub, now of 17 councils, funded by the Department for Education. Its members include Oxfordshire, Milton Keynes, Bracknell Forest, Slough, West Berkshire and Wokingham, with Reading, whose fostering is now run by the council itself as Reading Fostering Service, and Windsor and Maidenhead through Achieving for Children. Oxfordshire described it as the largest of the nine regions in the government's pilot. Its councils say the South East has more than 11,000 children in care and fewer than 3,000 council-approved foster carers.",
-    "The government sets a minimum weekly allowance by region. For 6 April 2026 to 5 April 2027 the South East rate is £195 for a child aged 0 to 2, £203 for 3 to 4, £223 for 5 to 10, £255 for 11 to 15 and £298 for 16 to 17. Most services pay a fee for the carer on top; our pay pages for Slough, Bracknell Forest and Milton Keynes show what those councils pay their own carers.",
-    "For a closer look, see the pages for Reading, Wokingham, Slough, Windsor and Maidenhead, Oxford, Oxfordshire, Buckinghamshire and Milton Keynes. Talk to your council and to two or three of the services above about the ages they most need carers for, the training and the support."
+    "The Thames Valley is a region rather than a council. It usually means Berkshire, Oxfordshire and Buckinghamshire, including Milton Keynes. Berkshire alone has six local fostering services: Reading, Wokingham, West Berkshire, Bracknell Forest, Slough and Windsor and Maidenhead. Each council fosters for the children in its own care, and independent agencies such as the services shown above recruit across the valley.",
+    "Many of these councils recruit together through Local Authority Fostering South East, a virtual hub funded by the Department for Education. It launched on 8 July 2024 with 20 councils, led by Bracknell Forest, and was the largest of the nine regions in the government's pilot. Its members at launch included Oxfordshire, Milton Keynes, Bracknell Forest, Slough, West Berkshire, Wokingham, Reading and, through Achieving for Children, Windsor and Maidenhead. It gives one number for first enquiries, 0300 131 2797, and a fostering ambassador scheme. The councils said the South East then had more than 11,000 children in care and fewer than 3,000 council-approved foster carers.",
+    "The government sets a minimum weekly allowance for each region. For 6 April 2026 to 5 April 2027 the South East rate is £195 for a child aged 0 to 2, £203 for 3 to 4, £223 for 5 to 10, £255 for 11 to 15 and £298 for 16 to 17, rising to between £201 and £307 from April 2027. Most services pay a fee for the carer on top; our pay pages for Slough, Bracknell Forest and Milton Keynes show what those councils pay their own carers for 2026-27.",
+    "For a closer look, see the pages for Berkshire, Reading, Wokingham, Slough, Windsor and Maidenhead, Oxford, Oxfordshire, Buckinghamshire and Milton Keynes. Talk to your council and to two or three of the services above about the ages they most need carers for, the training and the support."
   ],
   "sources": [
-    {
-      "title": "Oxfordshire County Council: joins regional hub to recruit more foster carers",
-      "url": "https://news.oxfordshire.gov.uk/oxfordshire-county-council-joins-regional-hub-to-recruit-more-foster-carers/"
-    },
-    {
-      "title": "Wokingham Borough Council: new fostering hub launched",
-      "url": "https://www.wokingham.gov.uk/news/2024/new-fostering-hub-launched"
-    },
-    {
-      "title": "GOV.UK: help with the cost of fostering",
-      "url": "https://www.gov.uk/support-for-foster-carers/help-with-the-cost-of-fostering"
-    },
-    {
-      "title": "Fostering Today: what Slough Borough Council pays foster carers",
-      "url": "https://fosteringtoday.com/fostering-allowance/slough/"
-    },
-    {
-      "title": "Fostering Today: what Bracknell Forest Council pays foster carers",
-      "url": "https://fosteringtoday.com/fostering-allowance/bracknell-forest/"
-    },
-    {
-      "title": "Fostering Today: what Milton Keynes City Council pays foster carers",
-      "url": "https://fosteringtoday.com/fostering-allowance/milton-keynes/"
-    },
-    {
-      "title": "Fostering Today: fostering agencies in Berkshire",
-      "url": "https://fosteringtoday.com/fostering-agencies/berkshire/"
-    },
-    {
-      "title": "Fostering Today: fostering agencies in Reading",
-      "url": "https://fosteringtoday.com/fostering-agencies/reading/"
-    },
-    {
-      "title": "Fostering Today: fostering agencies in Wokingham",
-      "url": "https://fosteringtoday.com/fostering-agencies/wokingham/"
-    },
-    {
-      "title": "Fostering Today: fostering agencies in Slough",
-      "url": "https://fosteringtoday.com/fostering-agencies/slough/"
-    },
-    {
-      "title": "Fostering Today: fostering agencies in Windsor and Maidenhead",
-      "url": "https://fosteringtoday.com/fostering-agencies/windsor-and-maidenhead/"
-    },
-    {
-      "title": "Fostering Today: fostering agencies in Oxford",
-      "url": "https://fosteringtoday.com/fostering-agencies/oxford/"
-    },
-    {
-      "title": "Fostering Today: fostering agencies in Oxfordshire",
-      "url": "https://fosteringtoday.com/fostering-agencies/oxfordshire/"
-    },
-    {
-      "title": "Fostering Today: fostering agencies in Buckinghamshire",
-      "url": "https://fosteringtoday.com/fostering-agencies/buckinghamshire/"
-    },
-    {
-      "title": "Fostering Today: fostering agencies in Milton Keynes",
-      "url": "https://fosteringtoday.com/fostering-agencies/milton-keynes/"
-    },
-    {
-      "title": "Reading Fostering Service: about us",
-      "url": "https://www.readingfostering.co.uk/your-local-not-for-profit-agency/about-us/"
-    },
-    {
-      "title": "Who we are (Local Authority Fostering South East)",
-      "url": "https://www.lafosteringse.org.uk/who-we-are/"
-    }
+    { "title": "Fostering South East launches (West Berkshire Council, July 2024)", "url": "https://citizen.westberks.gov.uk/fostering-south-east-launches" },
+    { "title": "Local Authority Fostering South East launch (Slough Children First, 8 July 2024)", "url": "https://www.sloughchildrenfirst.co.uk/?p=5699" },
+    { "title": "Official launch of the new South East Fostering Hub (Bracknell Forest Council)", "url": "https://www.bracknell-forest.gov.uk/news/2024/07/official-launch-new-south-east-fostering-hub" },
+    { "title": "Help with the cost of fostering (GOV.UK)", "url": "https://www.gov.uk/support-for-foster-carers/help-with-the-cost-of-fostering" },
+    { "title": "What Slough Borough Council pays foster carers (Fostering Today)", "url": "https://fosteringtoday.com/fostering-allowance/slough/" },
+    { "title": "What Bracknell Forest Council pays foster carers (Fostering Today)", "url": "https://fosteringtoday.com/fostering-allowance/bracknell-forest/" },
+    { "title": "What Milton Keynes City Council pays foster carers (Fostering Today)", "url": "https://fosteringtoday.com/fostering-allowance/milton-keynes/" },
+    { "title": "Fostering agencies in Berkshire (Fostering Today)", "url": "https://fosteringtoday.com/fostering-agencies/berkshire/" },
+    { "title": "Fostering agencies in Reading (Fostering Today)", "url": "https://fosteringtoday.com/fostering-agencies/reading/" },
+    { "title": "Fostering agencies in Wokingham (Fostering Today)", "url": "https://fosteringtoday.com/fostering-agencies/wokingham/" },
+    { "title": "Fostering agencies in Slough (Fostering Today)", "url": "https://fosteringtoday.com/fostering-agencies/slough/" },
+    { "title": "Fostering agencies in Windsor and Maidenhead (Fostering Today)", "url": "https://fosteringtoday.com/fostering-agencies/windsor-and-maidenhead/" },
+    { "title": "Fostering agencies in Oxford (Fostering Today)", "url": "https://fosteringtoday.com/fostering-agencies/oxford/" },
+    { "title": "Fostering agencies in Oxfordshire (Fostering Today)", "url": "https://fosteringtoday.com/fostering-agencies/oxfordshire/" },
+    { "title": "Fostering agencies in Buckinghamshire (Fostering Today)", "url": "https://fosteringtoday.com/fostering-agencies/buckinghamshire/" },
+    { "title": "Fostering agencies in Milton Keynes (Fostering Today)", "url": "https://fosteringtoday.com/fostering-agencies/milton-keynes/" }
   ]
 }
