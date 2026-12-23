@@ -1,12 +1,12 @@
 {
   "slug": "southampton",
-  "updatedOn": "2026-12-10",
+  "updatedOn": "2026-12-23",
   "paragraphs": [
-    "Children in care in Southampton are looked after by Southampton City Council's fostering service and by independent agencies such as the services shown above. The council says the number of children coming into its care keeps rising and that it needs more fostering households from the city and the area around it, so that children can stay near their family, friends and school. Carers for older children and teenagers are the ones it most needs, and it recruits for short-term, long-term and emergency care.",
-    "The pressure is regional as well as local. Southampton is one of 17 councils in Local Authority Fostering South-East, a shared hub that handles first enquiries and offers prospective carers an ambassador scheme to talk with someone who already fosters. Recruiting is still a challenge: the council's corporate parenting report, agreed by full council in February 2026, asked every councillor to promote fostering in the city.",
-    "At Ofsted's last full inspection of the council's children's services, in May and June 2023, children in care were judged good and leaders' impact on social work practice outstanding. Council-approved carers have their own fostering social worker, round-the-clock help from the Emergency Duty Team, support groups and membership of the Southampton Foster Carers Association and FosterTalk, with New Family Social for LGBTQ+ carers. The council has also begun the Mockingbird programme, in which a hub carer supports a small group of nearby fostering families; its first constellation brought together eight Southampton carers. Training covers subjects such as attachment and trauma, carers can move up through fostering skills levels, and specialist fostering brings extra payments. Our Southampton pay page does not yet show the council's 2026-27 rates, because we could not find a current scale, so ask for current fees and allowances when you compare it with an agency.",
-    "Anyone over 21 can apply; marital status, sexuality and education do not decide it. The first checks (references, a DBS check, council checks and a medical with your GP) generally take around two months, then a social worker completes the Form F assessment, usually within four months, alongside Skills to Foster training, before the approval panel. Council staff who foster get flexible working and up to five extra days of paid time off.",
-    "Fostering with the council means caring for Southampton's own children with its team behind you; an agency approves and supports you itself and takes children whom councils, Southampton among them, ask it to care for. Speak to the council and two or three of the services above before you choose. If you live outside the city, see our pages for Hampshire, Portsmouth and the Isle of Wight."
+    "Children in care in Southampton are looked after by Southampton City Council's fostering service and by independent agencies such as the services shown above. The council says more than 400 of its children live with foster families and more than half of them live outside the city, and that the number coming into care keeps rising. What it needs most is carers for older children and teenagers, so that they can stay near their family, friends and school, for both short-term and long-term fostering.",
+    "The shortage is regional too. Southampton is one of 20 councils in Local Authority Fostering South-East, which describes itself as the country's largest partnership of council fostering services. It takes first enquiries in one place and runs an ambassador scheme so that people thinking about fostering can talk to someone who already does it, while local teams guide each applicant through. Across the South East there are more than 11,000 children in care and fewer than 3,000 council-approved foster carers.",
+    "Council carers each have their own fostering social worker, round-the-clock help from the Emergency Duty Team, therapeutic services, support groups and social events, and membership of the Southampton Foster Carers Association, FosterTalk and, for LGBTQ+ carers, New Family Social. Training covers attachment and trauma, special educational needs and adolescence; carers can move up through skills levels, and specialist fostering brings extra payments. The council's first Mockingbird constellation, a group of eight Southampton carers around an experienced hub home, has started and a second is being planned. Our Southampton pay page says we could not find the council's current scale, so ask for its fees and allowances; the government's minimum for the South East runs from £195 a week for a baby to £298 for a 16 or 17 year old in 2026-27, and from £201 to £307 from April 2027.",
+    "Anyone over 21 can apply; sexuality, marital status, education, disability and having children of your own do not rule you out. The first checks (references, a DBS check, council checks and a medical with your GP) generally take around two months; a social worker then completes the Form F assessment, usually within four months, alongside Skills to Foster training, before the approval panel. Carers who already foster elsewhere can transfer with an updated assessment rather than a new one.",
+    "Fostering with the council means caring for Southampton's own children with its team behind you; an agency approves and supports you itself and takes children whom councils, Southampton among them, ask it to care for. Speak to the council and two or three of the services above before you choose. Nearby, see our pages for Hampshire, Portsmouth and the Isle of Wight."
   ],
   "sources": [
     {
@@ -16,14 +16,6 @@
     {
       "title": "Southampton announces collaboration with South-East Fostering Regional Hub (Southampton City Council)",
       "url": "https://www.southampton.gov.uk/news/article/southampton-announces-collaboration-with-south-east-fostering-regional-hub"
-    },
-    {
-      "title": "Ofsted judges Southampton City Council Children's Services \"Good\" with \"Outstanding\" leadership (Southampton City Council)",
-      "url": "https://southampton.gov.uk/news/article/ofsted-judges-scc-good-outstanding"
-    },
-    {
-      "title": "Corporate Parenting Annual Report 2024-25, covering report (Southampton City Council, January 2026)",
-      "url": "https://www.southampton.gov.uk/modernGov/documents/s82974/Corporate%20Parenting%20Annual%20Report%202025.pdf"
     },
     {
       "title": "Why foster with us? (Southampton City Council)",
@@ -38,8 +30,16 @@
       "url": "https://southampton.gov.uk/children-families/fostering/become-a-foster-carer"
     },
     {
-      "title": "Southampton City Council is now a fostering friendly employer (Southampton City Council)",
-      "url": "https://southampton.gov.uk/news/article/southampton-city-council-is-now-a-fostering-friendly-employer"
+      "title": "Transfer to us (Southampton City Council)",
+      "url": "https://southampton.gov.uk/children-families/fostering/transfer-to-us"
+    },
+    {
+      "title": "Help with the cost of fostering: minimum weekly allowances (GOV.UK, updated 15 December 2026)",
+      "url": "https://www.gov.uk/support-for-foster-carers/help-with-the-cost-of-fostering"
+    },
+    {
+      "title": "Southampton foster carer allowances (Fostering Today)",
+      "url": "https://fosteringtoday.com/fostering-allowance/southampton/"
     },
     {
       "title": "Fostering Today: fostering agencies in Hampshire",
@@ -52,14 +52,6 @@
     {
       "title": "Fostering Today: fostering agencies on the Isle of Wight",
       "url": "https://fosteringtoday.com/fostering-agencies/isle-of-wight/"
-    },
-    {
-      "title": "Southampton foster carer allowances (Fostering Today)",
-      "url": "https://fosteringtoday.com/fostering-allowance/southampton/"
-    },
-    {
-      "title": "Who we are (Local Authority Fostering South East)",
-      "url": "https://www.lafosteringse.org.uk/who-we-are/"
     }
   ]
 }
