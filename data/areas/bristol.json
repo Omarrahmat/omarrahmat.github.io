@@ -1,12 +1,12 @@
 {
   "slug": "bristol",
-  "updatedOn": "2026-12-12",
+  "updatedOn": "2026-12-24",
   "paragraphs": [
-    "If you are weighing up fostering agencies in Bristol, the first choice is between Foster with Bristol City Council, the council's own service, and the independent agencies shown above. Council carers look after Bristol's own children; agencies recruit, approve and support their own carers and offer homes to councils, Bristol included. The council's sufficiency strategy puts its own foster carers at approximately 350 households, and says most children in its care live in family-based foster care.",
-    "That strategy, covering 2025 to 2028, shows how the need has shifted towards older children. In March 2025, 753 children were in the council's care and 70% of them were aged 10 or over; 225 were 16 or older. Of the children who came into care in 2024/25, 159, or 59%, were 10 or older. The share of children placed 20 miles or more from home rose from 16% in 2019 to 20% in 2023, against 17% nationally, and the council plans to work with independent fostering agencies to recruit more carers in or close to the city.",
-    "Our Bristol allowance page sets out what the council pays. Every carer receives a weekly Level 1 allowance for each child, from £181.95 for a child up to 2 to £296.16 at 16 or 17 (the same top rate applies under Staying Put). Carers at Level 2 receive a further £160 a week per child and those at Level 3 £250. New mainstream carers may also get up to £500 to help them set up. The council gives no year for these rates, so confirm them with its team, and ask each agency what it pays.",
-    "The council accepts carers from 21 with a spare bedroom (baby-only carers excepted), has no maximum age, and asks for no marriage, home ownership or qualifications. Each Bristol carer gets a supervising social worker, a buddy who has fostered for longer to lean on in year one, an emergency duty team every day of the week, free FosterTalk membership, a therapeutic support team and the Bristol Foster Carers Association. In its 2025 carer survey, 93% rated their supervising social worker's support as good or excellent and 61% would recommend fostering. Bristol launched Mockingbird, in which a hub carer supports a group of fostering families, in 2024.",
-    "Agency carers can transfer to the council in as little as 28 days, usually without new DBS checks. Because Bristol's need is greatest for teenagers, put that question first to the council and to the agencies above. South Gloucestershire, North Somerset and Bath and North East Somerset have their own pages for families close by."
+    "Searching for a fostering agency in Bristol usually means choosing between Foster with Bristol City Council and the independent agencies shown above. The council's carers look after the city's own children, and it says it is not-for-profit and offers its own carers first when a child needs a home. Agencies assess, train and supervise their own carers and take referrals from councils, Bristol among them. The council's sufficiency strategy for 2025 to 2028 counts approximately 350 in-house fostering households and says most children in its care live in family-based foster care.",
+    "The same strategy explains where the need now lies. At March 2025 the council looked after 753 children; 70% were 10 or older and 225 were 16 or older. Of the children who came into care in 2024/25, 159, or 59%, were 10 or over. Between 2019 and 2023 the share living 20 miles or more from home rose from 16% to 20%, above the national 17%, so one stated aim is to work with independent fostering agencies to recruit more carers in or close to Bristol. Its Back to Bristol role, a specialist therapeutic placement, is for children coming home from residential homes elsewhere: the council says more than 90 children aged 6 to 17 live in homes outside the city.",
+    "Our Bristol pay page sets out the council's scale. Every carer receives a weekly allowance for each child, from £181.95 for a child up to 2 to £296.16 at 16 or 17. Carers at Level 2 receive a further £160 a week per child and those at Level 3 £250, and new mainstream carers can get up to £500 to set up. Ask each agency for its own rates in writing so you can compare like with like.",
+    "From the first day a Bristol carer has a supervising social worker, a buddy carer for the first year, an out-of-hours line and emergency duty team seven days a week, free FosterTalk membership and the Bristol Foster Carers Association. The Bristol Therapeutic Support Service steps in when a placement is under strain. In the council's 2025 survey, 93% of its carers rated their social worker's support good or excellent and 61% would recommend fostering. Its first Mockingbird constellations, in which a hub home supports a group of fostering families, began in November 2024 and April 2025.",
+    "Carers approved by an agency can move to the council in as little as 28 days, without repeating checks such as the DBS if they are current. Ask the council and the agencies above how they support teenagers, since that is where Bristol's need is greatest. Families nearby can also look at South Gloucestershire, North Somerset and Bath and North East Somerset."
   ],
   "sources": [
     {
@@ -14,24 +14,44 @@
       "url": "https://www.bristol.gov.uk/files/documents/10476-children-in-care-and-care-leaver-sufficiency-strategy/file"
     },
     {
-      "title": "Fostering Bristol (Foster with Bristol City Council)",
-      "url": "https://www.bristol.gov.uk/foster"
+      "title": "Why foster with Bristol City Council",
+      "url": "https://www.bristol.gov.uk/foster-with-bristol-city-council/why-choose-us/why-foster-with-bristol-city-council"
     },
     {
-      "title": "Support for foster carers (Foster with Bristol City Council)",
+      "title": "Support for foster carers, including the 2025 carer survey (Foster with Bristol City Council)",
       "url": "https://www.bristol.gov.uk/foster-with-bristol-city-council/why-choose-us/support-for-foster-carers"
+    },
+    {
+      "title": "Transfer to us (Foster with Bristol City Council)",
+      "url": "https://www.bristol.gov.uk/foster-with-bristol-city-council/why-choose-us/transfer-to-us"
     },
     {
       "title": "Mockingbird fostering model (Foster with Bristol City Council)",
       "url": "https://bristol.gov.uk/foster-with-bristol-city-council/why-choose-us/mockingbird-fostering-model"
     },
     {
-      "title": "Transfer to us, including the 2025 annual foster carer survey (Foster with Bristol City Council)",
-      "url": "https://www.bristol.gov.uk/foster-with-bristol-city-council/why-choose-us/transfer-to-us"
+      "title": "Back to Bristol fostering (Foster with Bristol City Council)",
+      "url": "https://bristol.gov.uk/foster-with-bristol-city-council/our-carers/types-of-foster-care/back-to-bristol-fostering"
+    },
+    {
+      "title": "Our children who need fostering (Foster with Bristol City Council)",
+      "url": "https://www.bristol.gov.uk/foster-with-bristol-city-council/our-children/our-children-who-need-fostering"
     },
     {
       "title": "Bristol foster carer allowance (Fostering Today)",
       "url": "https://fosteringtoday.com/fostering-allowance/bristol/"
+    },
+    {
+      "title": "Fostering agencies in South Gloucestershire (Fostering Today)",
+      "url": "https://fosteringtoday.com/fostering-agencies/south-gloucestershire/"
+    },
+    {
+      "title": "Fostering agencies in North Somerset (Fostering Today)",
+      "url": "https://fosteringtoday.com/fostering-agencies/north-somerset/"
+    },
+    {
+      "title": "Fostering agencies in Bath and North East Somerset (Fostering Today)",
+      "url": "https://fosteringtoday.com/fostering-agencies/bath-and-north-east-somerset/"
     }
   ]
 }
