@@ -1,21 +1,56 @@
 {
   "slug": "sefton",
-  "updatedOn": "2026-12-05",
+  "updatedOn": "2026-12-24",
   "paragraphs": [
-    "Sefton runs along the coast north of Liverpool, from Bootle through Crosby to Southport. Children in care here are looked after by Sefton Council's own fostering service and by the independent agencies shown above. The council's sufficiency strategy, with figures to March 2025, counted 512 children in its care, about two-thirds of them in foster homes, and called the shortage of foster carers its most pressing challenge. The children hardest to place were brothers and sisters who need to stay together and children with complex health or special educational needs. Its own foster carers fell from 122 to 102 over the year.",
-    "The council's fostering pages say you must be over 21 and in good health, that there is no upper age limit, and that being single, your sexuality or your faith are not barriers. Carers join a network of social workers, other carers and trainers. Long-standing Sefton carers have described the council covering new items when a baby or toddler arrives, and someone always being at the end of the phone.",
-    "Sefton takes recruitment out into the borough. During Foster Care Fortnight in May 2026 its team met people at the Strand Shopping Centre in Bootle and at Tesco Extra in Southport, and said many more carers were urgently needed. In July 2026 the Department for Education confirmed that Sefton will host the new Regional Care Co-operative for Cheshire and Merseyside, which aims to improve the supply of care places across the region.",
-    "For 2026-27 the national minimum weekly allowance for a foster child in this part of England runs from £176 for a child aged 0 to 2 to £267 for a 16 or 17 year old, with a fee for the carer usually paid on top. Our Sefton pay page records that we have not yet found the council's current published scale, so ask the council and two or three of the services above what they pay, and see the Liverpool and Merseyside pages too."
+    "Sefton runs along the coast north of Liverpool, from Bootle through Crosby to Southport. Children in care here are looked after by Sefton Council's own fostering service and by the independent agencies shown above. The council's sufficiency strategy counted 512 children in its care in March 2025, two-thirds of them in foster homes, and called the shortage of foster carers its most pressing challenge. The children hardest to find homes for were brothers and sisters who need to stay together and children with highly complex health or special educational needs. The council's own foster carers fell from 122 to 102 over 2024-25.",
+    "The council says you must be over 21 and in good health, that there is no upper age limit, and that being single, your sexuality or your faith are not barriers. It says its carers are paid for their skills, receive full training and support plus allowances, and that the council covers the cost of new items a child needs. Sefton's foster carers set up their own Sefton Foster Care Association in January 2024.",
+    "The council takes recruitment out into the borough: during Foster Care Fortnight in May 2026 its team met people at the Strand Shopping Centre in Bootle and at Tesco Extra in Southport. Sefton is also part of Foster4, the fostering hub shared by nine councils across Cheshire and Merseyside, and in July 2026 it announced that it would host the new Regional Care Co-operative for the region, which aims to improve the supply of care places.",
+    "For 2026-27 the minimum weekly allowance for a foster child in this part of England runs from £176 for a child aged 0 to 2 to £267 for a 16 or 17 year old, with a fee for the carer often paid on top. Our Sefton pay page explains that we have not found the council's current scale, so ask the council and two or three of the services above what they pay, and see the Liverpool and Merseyside pages too."
   ],
   "sources": [
-    { "title": "Fostering (Sefton Council)", "url": "https://www.sefton.gov.uk/fostering/" },
-    { "title": "Sufficiency strategy 2025-27 (Sefton Council, March 2025)", "url": "https://www.sefton.gov.uk/media/qh2phnnd/sufficiency-strategy-2025-27-final.pdf" },
-    { "title": "This is Fostering: Sefton celebrates carers and calls for more to step forward (Sefton Council, May 2026)", "url": "https://sefton.gov.uk/mysefton-news/latest-news/this-is-fostering-sefton-celebrates-carers-and-calls-for-more-to-step-forward/" },
-    { "title": "Give a loving connection: foster with Sefton (Sefton Council)", "url": "https://sefton.gov.uk/mysefton-news/latest-news/give-a-loving-connection-foster-with-sefton/" },
-    { "title": "Cheshire and Merseyside partners secure Regional Care Cooperative (Sefton Council, 8 July 2026)", "url": "https://sefton.gov.uk/mysefton-news/latest-news/cheshire-and-merseyside-partners-secure-regional-care-cooperative-to-transform-childrens-care-across-the-region/" },
-    { "title": "GOV.UK: help with the cost of fostering", "url": "https://www.gov.uk/support-for-foster-carers/help-with-the-cost-of-fostering" },
-    { "title": "Sefton foster carer pay (Fostering Today)", "url": "https://fosteringtoday.com/fostering-allowance/sefton/" },
-    { "title": "Fostering Today: fostering agencies in Liverpool", "url": "https://fosteringtoday.com/fostering-agencies/liverpool/" },
-    { "title": "Fostering Today: fostering agencies in Merseyside", "url": "https://fosteringtoday.com/fostering-agencies/merseyside/" }
+    {
+      "title": "Fostering (Sefton Council)",
+      "url": "https://www.sefton.gov.uk/fostering/"
+    },
+    {
+      "title": "Sufficiency strategy 2025-27 (Sefton Council, March 2025)",
+      "url": "https://www.sefton.gov.uk/media/qh2phnnd/sufficiency-strategy-2025-27-final.pdf"
+    },
+    {
+      "title": "Give a loving connection: foster with Sefton (Sefton Council)",
+      "url": "https://sefton.gov.uk/mysefton-news/latest-news/give-a-loving-connection-foster-with-sefton/"
+    },
+    {
+      "title": "Sefton Council’s foster carers launch Sefton Foster Care Association (Sefton Council, 23 January 2024)",
+      "url": "https://sefton.gov.uk/mysefton-news/latest-news/sefton-council-s-foster-carers-launch-sefton-foster-care-association"
+    },
+    {
+      "title": "This is Fostering: Sefton celebrates carers and calls for more to step forward (Sefton Council, 11 May 2026)",
+      "url": "https://sefton.gov.uk/mysefton-news/latest-news/this-is-fostering-sefton-celebrates-carers-and-calls-for-more-to-step-forward/"
+    },
+    {
+      "title": "Fostering roadshow heads for St Helens this October (St Helens Council, 30 September 2025)",
+      "url": "https://news.sthelens.gov.uk/article/14074/Fostering-roadshow-heads-for-St-Helens-this-October"
+    },
+    {
+      "title": "Cheshire and Merseyside partners secure Regional Care Cooperative (Sefton Council, 8 July 2026)",
+      "url": "https://sefton.gov.uk/mysefton-news/latest-news/cheshire-and-merseyside-partners-secure-regional-care-cooperative-to-transform-childrens-care-across-the-region/"
+    },
+    {
+      "title": "GOV.UK: help with the cost of fostering",
+      "url": "https://www.gov.uk/support-for-foster-carers/help-with-the-cost-of-fostering"
+    },
+    {
+      "title": "Sefton foster carer pay (Fostering Today)",
+      "url": "https://fosteringtoday.com/fostering-allowance/sefton/"
+    },
+    {
+      "title": "Fostering Today: fostering agencies in Liverpool",
+      "url": "https://fosteringtoday.com/fostering-agencies/liverpool/"
+    },
+    {
+      "title": "Fostering Today: fostering agencies in Merseyside",
+      "url": "https://fosteringtoday.com/fostering-agencies/merseyside/"
+    }
   ]
 }

@@ -1,20 +1,44 @@
 {
   "slug": "east-lothian",
-  "updatedOn": "2026-12-05",
+  "updatedOn": "2026-12-24",
   "paragraphs": [
-    "Children in care in East Lothian are looked after by the council's own service, Foster East Lothian, and by the independent agencies shown above. The council wants children to stay in the county, close to their families, friends and schools, but has said that homes cannot always be found locally.",
-    "In March 2025 the council reported encouraging signs, having run three preparation groups for new carers within a year for the first time in some years, but said it still needed more people, especially carers for teenagers and for unaccompanied asylum-seeking young people. It raised its weekly payments and simplified how carers are paid from April 2024. Across Scotland the Scottish Recommended Allowance sets the least a council should pay towards a child's keep; from April 2026 it is £177.68 a week for a child aged 0 to 4, £206.71 for 5 to 15 and £283.35 for 16 and 17, with any fee for the carer paid on top. Our East Lothian pay page records that we have not yet found the council's current published scale, so ask it and each agency what they pay.",
-    "To foster with the council you need to be over 21 and have a bedroom for a foster child, though younger brothers and sisters may share. You can be single, married, in a civil partnership or in a settled relationship, and experience with children counts. The home must be free of smoking, drug or alcohol problems and dangerous pets. The assessment includes a home study over up to six months, a health and safety check, and checks with Disclosure Scotland, your doctor, employers and personal referees.",
-    "The council holds a relaxed, no-obligation drop-in at John Muir House in Haddington on the last Thursday of each month, from 1pm to 3.30pm. It is worth comparing what the council and two or three of the services above offer, and looking at the Midlothian and Edinburgh pages if you live near the county boundary."
+    "Children in care in East Lothian are looked after by the council's own service, Foster East Lothian, and by the independent agencies shown above. The council says it looks after around 300 children every year and is always trying to recruit more carers locally, so that children can stay close to their schools, friends and wider family.",
+    "Foster East Lothian offers a mix of roles, and carers can take on more than one: interim care for children who cannot live at home for a time, permanent care, continuing care for teenagers and young adults getting ready to live on their own, and short breaks. Short breaks include support carers for children who still live at home and Share the Care, a family-based break service for children with physical or learning disabilities.",
+    "To foster with the council you need to be over 21, fit enough to care for children and have some experience of children and young people. You can be single, married, in a civil partnership or in a long-term relationship; couples both need to be available for training. A foster child needs their own bedroom, although younger brothers and sisters can sometimes share, and the council will not place a child where anyone smokes, has problems with drugs or alcohol or keeps dangerous pets. The assessment is a home study over up to six months, with checks through Disclosure Scotland, a medical, your employers and personal referees.",
+    "Across Scotland, the Scottish Recommended Allowance for 2026-27 is £177.68 a week for a child aged 0 to 4, £206.71 for 5 to 15 and £283.35 for 16 and 17; a fee for the carer may be paid on top. Our East Lothian pay page explains that we have not found the council's current scale, so ask the council and two or three of the services above what they pay. The team is based at John Muir House in Haddington; see the Midlothian and Edinburgh pages too if you live near the boundary."
   ],
   "sources": [
-    { "title": "Positive signs in foster care recruitment but plea for more carers (East Lothian Council, 18 March 2025)", "url": "https://www.eastlothian.gov.uk/news/article/14480/positive_signs_in_foster_care_recruitment_but_plea_for_more_carers" },
-    { "title": "Fostering (East Lothian Council)", "url": "https://www.eastlothian.gov.uk/fostering" },
-    { "title": "Why we need foster carers (East Lothian Council)", "url": "https://www.eastlothian.gov.uk/fosteringfees" },
-    { "title": "Who can foster? (Foster East Lothian)", "url": "https://www.eastlothian.gov.uk/foster-east-lothian/who-can-foster" },
-    { "title": "Foster and kinship carers payment rise (Scottish Government, 25 March 2026)", "url": "https://www.gov.scot/news/foster-and-kinship-carers-payment-rise/" },
-    { "title": "East Lothian foster carer pay (Fostering Today)", "url": "https://fosteringtoday.com/fostering-allowance/east-lothian/" },
-    { "title": "Fostering Today: fostering agencies in Midlothian", "url": "https://fosteringtoday.com/fostering-agencies/midlothian/" },
-    { "title": "Fostering Today: fostering agencies in Edinburgh", "url": "https://fosteringtoday.com/fostering-agencies/edinburgh/" }
+    {
+      "title": "Why we need foster carers (Foster East Lothian)",
+      "url": "https://www.eastlothian.gov.uk/info/210706/fostering_adoption_and_looked_after_children/12235/foster_east_lothian"
+    },
+    {
+      "title": "What are the different types of fostering? (Foster East Lothian)",
+      "url": "https://www.eastlothian.gov.uk/foster-east-lothian/what-are-different-types-fostering"
+    },
+    {
+      "title": "Who can foster? (Foster East Lothian)",
+      "url": "https://www.eastlothian.gov.uk/foster-east-lothian/who-can-foster"
+    },
+    {
+      "title": "Fostering (East Lothian Council)",
+      "url": "https://www.eastlothian.gov.uk/fostering"
+    },
+    {
+      "title": "Foster and kinship carers payment rise (Scottish Government, 25 March 2026)",
+      "url": "https://www.gov.scot/news/foster-and-kinship-carers-payment-rise/"
+    },
+    {
+      "title": "East Lothian foster carer pay (Fostering Today)",
+      "url": "https://fosteringtoday.com/fostering-allowance/east-lothian/"
+    },
+    {
+      "title": "Fostering Today: fostering agencies in Midlothian",
+      "url": "https://fosteringtoday.com/fostering-agencies/midlothian/"
+    },
+    {
+      "title": "Fostering Today: fostering agencies in Edinburgh",
+      "url": "https://fosteringtoday.com/fostering-agencies/edinburgh/"
+    }
   ]
 }

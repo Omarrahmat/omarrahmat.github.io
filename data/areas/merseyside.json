@@ -1,33 +1,29 @@
 {
   "slug": "merseyside",
-  "updatedOn": "2026-12-05",
+  "updatedOn": "2026-12-24",
   "paragraphs": [
-    "Merseyside takes in Liverpool, Knowsley, Sefton, St Helens and Wirral. Each council runs its own fostering service, and alongside the independent agencies shown above they recruit through Foster4, a hub shared with Cheshire East, Cheshire West and Chester, Halton and Warrington.",
-    "Foster4 opened in 2024, paid for from more than £2.3 million won from the Department for Education by the Cheshire and Merseyside councils: over £1 million for the hub and around £1 million to grow Mockingbird, in which six to ten fostering households are supported by an experienced hub carer. New applicants are offered a buddy who already fosters locally. By September 2025 Sefton had joined, and the nine councils said they had more than 5,000 children in care but only just over 1,200 approved council foster carers. St Helens alone said it had more than 430 children in its care.",
-    "St Helens says you need to be 21 or over, with the time and patience to give a child a safe and loving home, and it welcomes people from all backgrounds, including LGBTQ+ people, single people and couples, whether they own or rent. In July 2026 the government confirmed a new Regional Care Co-operative for Cheshire and Merseyside, one of seven in England, to plan care for children across council boundaries.",
-    "For 2026-27 the minimum weekly allowance for a foster child in this part of England is £176 for a child aged 0 to 2, £182 for 3 to 4, £201 for 5 to 10, £227 for 11 to 15 and £267 for 16 to 17; many services add a fee for the carer on top.",
+    "Merseyside takes in Liverpool, Knowsley, Sefton, St Helens and Wirral. Each council runs its own fostering service, and alongside the independent agencies shown above they recruit through Foster4, a shared fostering hub with Cheshire East, Cheshire West and Chester, Halton and Warrington.",
+    "Foster4 was launched in May 2024 by eight councils, with a buddy scheme pairing new applicants with experienced local carers and Mockingbird groups in which fostering households are supported by a hub carer. Sefton has since joined: in September 2025 the nine councils said they had more than 5,000 children in care but only just over 1,200 approved council foster carers. St Helens said it had more than 430 children in its care.",
+    "St Helens says you need to be 21 or over and able to give a child a safe, supportive and loving home, and that carers are needed from all backgrounds, single or in a couple, whether you own or rent. In Sefton, the council's sufficiency strategy, with figures to March 2025, called the shortage of foster carers its most pressing challenge. In July 2026 Sefton announced that it would host a new Regional Care Co-operative for Cheshire and Merseyside, with Department for Education funding, to improve the supply of care places across the region.",
+    "For 2026-27 the minimum weekly allowance for a foster child in this part of England is £176 for a child aged 0 to 2, £182 for 3 to 4, £201 for 5 to 10, £227 for 11 to 15 and £267 for 16 to 17, rising in April 2027 to between £181 and £275. Many services pay a fee for the carer on top.",
     "Look at the page for your own borough, such as Liverpool, Knowsley, Sefton, St Helens or Wirral, then speak to your council and to two or three of the services above, asking which children they most need homes for and what training and support they give."
   ],
   "sources": [
+    {
+      "title": "Foster4 launches to urgently recruit foster carers in Cheshire and Merseyside (St Helens Council, May 2024)",
+      "url": "https://www.sthelens.gov.uk/article/10839/Foster4-launches-to-urgently-recruit-foster-carers-in-Cheshire-and-Merseyside"
+    },
     {
       "title": "Fostering roadshow heads for St Helens this October (St Helens Council, 30 September 2025)",
       "url": "https://news.sthelens.gov.uk/article/14074/Fostering-roadshow-heads-for-St-Helens-this-October"
     },
     {
-      "title": "North West local authorities launch fostering recruitment hub (Liverpool Express, 27 May 2024)",
-      "url": "https://liverpoolexpress.co.uk/northwest-local-authorities-launch-fostering-recruitment-hub/"
+      "title": "Sufficiency strategy 2025-27 (Sefton Council, March 2025)",
+      "url": "https://www.sefton.gov.uk/media/qh2phnnd/sufficiency-strategy-2025-27-final.pdf"
     },
     {
-      "title": "Funding boost for fostering across Cheshire and Merseyside (Liverpool Express, 18 December 2023)",
-      "url": "https://liverpoolexpress.co.uk/funding-boost-for-fostering-across-cheshire-and-merseyside/"
-    },
-    {
-      "title": "Funding boost for fostering across Cheshire and Merseyside (Cheshire East Council, 19 December 2023)",
-      "url": "https://cheshireeast.gov.uk/council_and_democracy/council_information/media_hub/media_releases/funding-boost-for-fostering-across-cheshire-and-merseyside.aspx"
-    },
-    {
-      "title": "Department for Education confirms five new Regional Care Co-operatives (Local Government Lawyer, 9 July 2026)",
-      "url": "https://localgovernmentlawyer.co.uk/child-protection/392-children-protection-news/101039-department-for-education-confirms-five-new-regional-care-co-operatives-bringing-total-to-seven"
+      "title": "Cheshire and Merseyside partners secure Regional Care Cooperative (Sefton Council, 8 July 2026)",
+      "url": "https://sefton.gov.uk/mysefton-news/latest-news/cheshire-and-merseyside-partners-secure-regional-care-cooperative-to-transform-childrens-care-across-the-region/"
     },
     {
       "title": "GOV.UK: help with the cost of fostering",

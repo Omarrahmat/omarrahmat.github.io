@@ -1,15 +1,36 @@
 {
   "slug": "dundee",
-  "updatedOn": "2026-12-05",
+  "updatedOn": "2026-12-24",
   "paragraphs": [
-    "In Dundee you can foster with Dundee City Council's Fostering and Adoption service or with one of the independent agencies shown above. The council says it is always looking for foster carers, and especially for people who can care for groups of brothers and sisters and for children and young people with additional needs. Its leaflet also asks for carers for babies and toddlers, and it wants carers from a range of backgrounds.",
-    "The city offers several kinds of fostering: emergency care for a few nights; short breaks at weekends or in the holidays, including for children who still live with their own families; interim care lasting from weeks up to two years; long-term care, usually for more than two years; and permanent care for the rest of childhood, until at least 18. You need to be over 21, in good health and with a spare bedroom; there is no upper age limit and no qualifications are needed.",
-    "Approved carers have a named social worker, a 24-hour out-of-hours service, regular training including e-learning, support groups, help with start-up costs and 21 days of paid leave a year. Carers are self-employed for tax and receive a fee and an allowance for each child. The council's fostering page still shows a table of rates dated April 2024, and our Dundee City pay page says we could not find a current scale, so ask the council for this year's figures when you enquire.",
-    "The council says an assessment takes up to six months. Speak to the council and two or three of the services above before you decide, and see the Angus, Perth and Kinross and Fife pages if you live near the city's edge or across the Tay."
+    "In Dundee you can foster with Dundee City Council's Fostering and Adoption service or with one of the independent agencies shown above. The council says it is especially looking for carers for groups of brothers and sisters and for children and young people with additional needs, and its leaflet also mentions babies and toddlers.",
+    "Several kinds of fostering are offered: emergency care for a few nights, short breaks at weekends and in the holidays, interim care of up to two years, long-term care of usually more than two years, and permanent care to 18 and often beyond. You need to be over 21 and have a spare bedroom; there is no upper age limit, but good health and mobility are essential, and no particular qualifications are needed. How many children you can look after depends on their ages and on any children already at home.",
+    "Council carers have a named social worker, an out-of-hours service around the clock, face-to-face and online training, support groups, help with start-up costs, equipment and travel, and 21 days of paid leave a year. The council's fostering page now shows weekly allowances headed as from September 2026, from £177.68 for a child under five to £283.35 for a 16 to 18 year old, and a carer's fee of £271.74 a week for a first or second placement, which is also paid as a retainer. There are extra payments for birthdays, holidays and Christmas. Our Dundee City pay page has not yet been updated with these figures, so check the current rates with the council when you enquire.",
+    "The council says assessment takes up to six months. Talk to the council and to two or three of the services above before you decide, and look at the Angus, Perth and Kinross and Fife pages if you live near the edge of the city or across the Tay."
   ],
   "sources": [
-    { "title": "Dundee Fostering and Adoption (Dundee City Council)", "url": "https://dundeecity.gov.uk/fostering-and-adoption" },
-    { "title": "Fostering leaflet (Dundee City Council)", "url": "https://www.dundeecity.gov.uk/sites/default/files/publications/fostering_leaflet.pdf" },
-    { "title": "Dundee City pay page (Fostering Today)", "url": "https://fosteringtoday.com/fostering-allowance/dundee-city/" }
+    {
+      "title": "Dundee Fostering and Adoption (Dundee City Council)",
+      "url": "https://dundeecity.gov.uk/fostering-and-adoption"
+    },
+    {
+      "title": "Fostering leaflet (Dundee City Council)",
+      "url": "https://www.dundeecity.gov.uk/sites/default/files/publications/fostering_leaflet.pdf"
+    },
+    {
+      "title": "Dundee City pay page (Fostering Today)",
+      "url": "https://fosteringtoday.com/fostering-allowance/dundee-city/"
+    },
+    {
+      "title": "Fostering Today: fostering agencies in Angus",
+      "url": "https://fosteringtoday.com/fostering-agencies/angus/"
+    },
+    {
+      "title": "Fostering Today: fostering agencies in Perth and Kinross",
+      "url": "https://fosteringtoday.com/fostering-agencies/perth-and-kinross/"
+    },
+    {
+      "title": "Fostering Today: fostering agencies in Fife",
+      "url": "https://fosteringtoday.com/fostering-agencies/fife/"
+    }
   ]
 }
