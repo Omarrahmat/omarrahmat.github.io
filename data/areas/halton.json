@@ -1,23 +1,48 @@
 {
   "slug": "halton",
-  "updatedOn": "2026-12-06",
+  "updatedOn": "2026-12-24",
   "paragraphs": [
-    "Halton is the borough made up of Widnes and Runcorn, either side of the Mersey. Children in care here are looked after by foster carers approved by Halton Borough Council and by the independent agencies shown above. The council recruits through Foster4, the fostering service it shares with seven neighbouring councils across Cheshire and Merseyside, and enquiries to foster for the council go through Foster4.",
-    "When Foster4 launched its support packages at an afternoon tea in Widnes during Foster Care Fortnight in 2022, it listed 24-hour local out-of-hours support, the equipment carers need, swimming passes for fostering families, a seven-seater pool car carers can borrow, and a trauma-informed way of working, with more than 450 households then fostering across the three councils it covered at the time.",
-    "Halton's own decisions show it has been raising what it pays. In March 2026 its Executive Board approved a 2% uplift for foster carers, staying put carers and special guardians, backdated to April 2024, a further 2.5% for 2025-26 and another 2.5% for 2026-27. The report also mentions a mobile phone allowance and council tax relief for fostering households, which it said was under review. The decision page gives percentages rather than a full scale.",
-    "For 2026-27 the national minimum weekly allowance for a foster child in this part of England runs from £176 for a child aged 0 to 2 to £267 for a 16 or 17 year old, with a fee for the carer usually paid on top. Our Halton pay page records that we have not yet found the council's current published scale, so ask Foster4 and two or three of the services above what they pay and what support comes with it. The Widnes, Runcorn, Warrington and Cheshire West and Chester pages cover the same part of the region."
+    "Halton is the borough made up of Widnes and Runcorn, either side of the Mersey. Children in care here are looked after by foster carers approved by Halton Borough Council and by independent agencies such as those shown above. The council recruits through Foster4, which it calls its regional support hub, and enquiries to foster for the council go through foster4.co.uk or Foster4's phone line.",
+    "For Foster Care Fortnight in May 2026 the council opened Fostering Moments, a free exhibition of photographs, artwork and poetry by local foster carers and care-experienced children and young people, in the gallery at Widnes Library. Alongside it the council said it wants carers from all backgrounds: people aged 21 or over, single or in a couple, renting or owning their home, including LGBTQ+ people, who can offer a safe and loving home, time and patience.",
+    "Foster4 began as a partnership between Halton, Warrington and Cheshire West and Chester. When it launched its support packages at an afternoon tea in Widnes in May 2022, it listed 24-hour local out-of-hours support, equipment for carers, swimming passes for fostering families and a seven-seater pool car carers can borrow. Cheshire East reports that it joined in May 2024, by which point Foster4 also included Liverpool, Knowsley, St Helens and Wirral.",
+    "For 2026-27 GOV.UK's minimum weekly allowance for a foster child outside London and the South East runs from £176 for a child aged 0 to 2 to £267 for a 16 or 17 year old, rising to £181 to £275 from April 2027, with a fee for the carer usually paid on top. Our Halton pay page records that we have not found the council's current published scale, so ask Foster4 and two or three of the services above what they pay and what support comes with it. The Widnes, Runcorn, Warrington and Cheshire West and Chester pages cover the same part of the region."
   ],
   "sources": [
     {
-      "title": "Foster4: fostering in Halton",
-      "url": "https://www.foster4.co.uk/halton/"
+      "title": "Halton fostering families share fostering moments through powerful new exhibition (Halton Borough Council, 11 May 2026)",
+      "url": "https://hbcnewsroom.co.uk/halton-fostering-families-share-fostering-moments-through-powerful-new-exhibition/"
     },
-    { "title": "Foster4 launch sector-leading support packages (Cheshire West and Chester Council, 10 May 2022)", "url": "https://www.cheshirewestandchester.gov.uk/news/issued-on-behalf-of-foster4-foster4-launch-sector-leading-support-packages" },
-    { "title": "Fostering and Special Guardianship Carers Uplift Payment: decision (Halton Borough Council, 12 March 2026)", "url": "https://moderngov.halton.gov.uk/ieDecisionDetails.aspx?AIId=63619" },
-    { "title": "GOV.UK: help with the cost of fostering", "url": "https://www.gov.uk/support-for-foster-carers/help-with-the-cost-of-fostering" },
-    { "title": "Halton foster carer pay (Fostering Today)", "url": "https://fosteringtoday.com/fostering-allowance/halton/" },
-    { "title": "Fostering Today: fostering agencies in Widnes", "url": "https://fosteringtoday.com/fostering-agencies/widnes/" },
-    { "title": "Fostering Today: fostering agencies in Runcorn", "url": "https://fosteringtoday.com/fostering-agencies/runcorn/" },
-    { "title": "Fostering Today: fostering agencies in Warrington", "url": "https://fosteringtoday.com/fostering-agencies/warrington/" }
+    {
+      "title": "Foster4 launch sector-leading support packages (Cheshire West and Chester Council, 10 May 2022)",
+      "url": "https://www.cheshirewestandchester.gov.uk/news/issued-on-behalf-of-foster4-foster4-launch-sector-leading-support-packages"
+    },
+    {
+      "title": "Fostering Service Annual Report 2024-2025 (Cheshire East Council)",
+      "url": "https://moderngov.cheshireeast.gov.uk/documents/s125460/Fostering+Service+Annual+Report+2024+-+2025.pdf"
+    },
+    {
+      "title": "GOV.UK: help with the cost of fostering (weekly allowances 2026 to 2027 and 2027 to 2028)",
+      "url": "https://www.gov.uk/support-for-foster-carers/help-with-the-cost-of-fostering"
+    },
+    {
+      "title": "Halton foster carer pay (Fostering Today)",
+      "url": "https://fosteringtoday.com/fostering-allowance/halton/"
+    },
+    {
+      "title": "Fostering Today: fostering agencies in Widnes",
+      "url": "https://fosteringtoday.com/fostering-agencies/widnes/"
+    },
+    {
+      "title": "Fostering Today: fostering agencies in Runcorn",
+      "url": "https://fosteringtoday.com/fostering-agencies/runcorn/"
+    },
+    {
+      "title": "Fostering Today: fostering agencies in Warrington",
+      "url": "https://fosteringtoday.com/fostering-agencies/warrington/"
+    },
+    {
+      "title": "Fostering Today: fostering agencies in Cheshire West and Chester",
+      "url": "https://fosteringtoday.com/fostering-agencies/cheshire-west-and-chester/"
+    }
   ]
 }
