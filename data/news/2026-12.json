@@ -653,5 +653,39 @@
         "date": "2026-12-22"
       }
     ]
+  },
+  {
+    "slug": "dfe-analysis-movement-foster-care-childrens-homes-december-2026",
+    "title": "Most children who start care in foster homes never move to a children's home, DfE analysis finds",
+    "standfirst": "A Department for Education report published on 9 December 2026 traces how children in England move between foster care and children's homes, and what marks out those who do.",
+    "publishedOn": "2026-12-24",
+    "eventDate": "2026-12-09",
+    "topics": [
+      "research",
+      "england",
+      "policy"
+    ],
+    "body": [
+      "The Department for Education has published an analysis of how children in care in England move between foster care and children's homes. The report, released on 9 December 2026 alongside the government's plans for children's homes, follows the care histories of children who left care in 2024-25 and whose first placement was either with foster carers who were not relatives or friends, or in a children's home or secure home. Of the 34,450 children who left care that year, 15,770 started in one of those two settings.",
+      "The main finding is that most children who start in foster care stay in family-based care. Some 82% of the group (12,860 children) began in foster care and never lived in a children's home. A further 11% (1,700) started in foster care and later moved to a children's home, 7% (1,060) started in a children's home and never moved to foster care, and 1% (150) went from a children's home into foster care.",
+      "The children who moved from foster care to a children's home had much more unsettled care journeys. They had eight placements on average and spent over five years in care, compared with an average of two placements for children who stayed in one type of setting. About two thirds of them moved to a children's home by their fourth placement, but one in three (33%) had more than four foster placements first. Moves the other way were often not lasting: of children who started in a children's home and moved to foster care, 47% of those leaving care in 2025 went back to a children's home. A quarter of children who went from foster care into a children's home later returned to foster care.",
+      "The report describes the children involved. Those whose journeys included a children's home were mostly aged 10 to 15 when they first came into care, and far more had an education, health and care plan (69% to 83%, against 20% of children who stayed in foster care) or a recorded disability (23% to 42%, against 6%). Children who started in foster care were placed 14 to 20 miles from home on average at first, rising to 26 to 48 miles by their last placement. The authors stress that these are associations, not causes, and that some measures, such as recorded assessment factors, should be treated with caution.",
+      "The analysis does not compare council and agency foster care, and it makes no recommendations. The department says the findings have been shared with the expert-led review of the children's homes workforce.",
+      "For people thinking about fostering, the figures show where the need is sharpest. Children who come into care aged 10 to 15, and children with additional needs or disabilities, are the ones most likely to move between settings, and carers who can offer them a stable home, with the training and support that services provide, can help them avoid repeated moves."
+    ],
+    "sources": [
+      {
+        "title": "Children looked after: analysis of movement between foster care and children's homes",
+        "url": "https://www.gov.uk/government/publications/children-looked-after-analysis-of-movement-between-foster-care-and-childrens-homes",
+        "publisher": "Department for Education",
+        "date": "2026-12-09"
+      },
+      {
+        "title": "Children looked after: analysis of movement between foster care and children's homes (full report, PDF)",
+        "url": "https://assets.publishing.service.gov.uk/media/6b1806ed8f1d95dc3c10418e/Analytical_pathways_report_December_2026.pdf",
+        "publisher": "Department for Education",
+        "date": "2026-12-09"
+      }
+    ]
   }
 ]
