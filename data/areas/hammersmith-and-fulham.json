@@ -1,11 +1,11 @@
 {
   "slug": "hammersmith-and-fulham",
-  "updatedOn": "2026-12-07",
+  "updatedOn": "2026-12-25",
   "paragraphs": [
-    "Hammersmith and Fulham Council runs its fostering service jointly with the Royal Borough of Kensington and Chelsea and Westminster City Council, and independent services such as those shown above also care for children from the borough. First enquiries go through Foster with West London, the recruitment service shared by eight west London councils. The council's fostering enquiry officer said in May 2025 that the biggest challenge was a shortage of carers in west London, with more than 700 needed.",
-    "When you get in touch, the enquiry team talks you through what fostering involves and passes your details to the council you choose within the partnership. The assessment that follows takes about six months. The council runs online information sessions for anyone who wants to find out more before applying.",
-    "In May 2024 Ofsted rated the borough's children's services Outstanding after an inspection in March, up from Good, saying children in the borough receive excellent services. Since January 2024, when the cabinet agreed it, foster carers in Hammersmith and Fulham have been exempt from council tax.",
-    "For 2026-27 the government's minimum weekly allowance in London runs from £205 for a child aged 0 to 2 to £309 for a 16 or 17 year old. Our Hammersmith and Fulham pay page records that we have not found the council's current published scale, so ask the shared fostering service and two or three of the services above what they pay, and compare their training and out-of-hours support. The Kensington and Chelsea, Westminster, Ealing, Hounslow and Wandsworth pages cover neighbouring boroughs."
+    "Hammersmith and Fulham Council runs its fostering service jointly with the Royal Borough of Kensington and Chelsea and Westminster City Council, and independent services such as those shown above also care for children from the borough. The council says it needs foster carers for children who need care, and welcomes people from all walks of life for both long-term and short-term fostering.",
+    "First enquiries go through Foster with West London, a partnership of eight councils: Brent, Ealing, Hammersmith and Fulham, Harrow, Hillingdon, Hounslow, Kensington and Chelsea, and Westminster. It acts as one front door for enquiries and applications, then passes you to the council you choose. The borough's fostering enquiry officer said in May 2025 that west London needs more than 700 extra carers, and that the assessment takes about six months. Checks include a DBS check, references from people who know you and from employers, past partners, and a medical, and the same checks apply to any other adult living in your home.",
+    "Each carer has their own social worker as well as the wider fostering team, and the council holds regular online information sessions for anyone who wants to learn more first. Since January 2024 foster carers in the borough have not had to pay council tax. In May 2024 Ofsted rated the borough's children's services Outstanding, up from Good, after an inspection in March.",
+    "For 2026-27 the government's minimum weekly allowance in London runs from £205 for a child aged 0 to 2 to £309 for a 16 or 17 year old, rising to £211 to £318 from April 2027. Our Hammersmith and Fulham pay page says we could not find the council's current published scale, so ask the shared fostering service and two or three of the services above what they pay. The Kensington and Chelsea, Westminster, Ealing and Hounslow pages cover neighbouring boroughs."
   ],
   "sources": [
     {
@@ -17,6 +17,14 @@
       "url": "https://www.lbhf.gov.uk/news/2025/05/qa-denise-frost-hfs-fostering-enquiry-officer"
     },
     {
+      "title": "Foster with West London privacy notice (Hammersmith and Fulham Council)",
+      "url": "https://www.lbhf.gov.uk/councillors-and-democracy/data-and-information/foster-west-london-privacy-notice"
+    },
+    {
+      "title": "Meet the Shepherds Bush foster carer looking after local teens (Hammersmith and Fulham Council, February 2024)",
+      "url": "https://www.lbhf.gov.uk/news/2024/02/meet-shepherds-bush-foster-carer-looking-after-local-teens"
+    },
+    {
       "title": "H&F foster carers exempt from local council tax (Hammersmith and Fulham Council, January 2024)",
       "url": "https://www.lbhf.gov.uk/news/2024/01/hf-foster-carers-exempt-local-council-tax"
     },
@@ -25,11 +33,7 @@
       "url": "https://www.lbhf.gov.uk/news/2024/05/ofsted-gives-outstanding-rating-hf-childrens-services-team"
     },
     {
-      "title": "Fostering in Hillingdon (Hillingdon Council; Foster with West London's eight councils)",
-      "url": "https://pre.hillingdon.gov.uk/fostering"
-    },
-    {
-      "title": "GOV.UK: help with the cost of fostering (weekly allowances 2026 to 2027)",
+      "title": "GOV.UK: help with the cost of fostering (weekly allowances 2026 to 2027 and 2027 to 2028)",
       "url": "https://www.gov.uk/support-for-foster-carers/help-with-the-cost-of-fostering"
     },
     {
@@ -51,10 +55,6 @@
     {
       "title": "Fostering Today: fostering agencies in Hounslow",
       "url": "https://fosteringtoday.com/fostering-agencies/hounslow/"
-    },
-    {
-      "title": "Fostering Today: fostering agencies in Wandsworth",
-      "url": "https://fosteringtoday.com/fostering-agencies/wandsworth/"
     }
   ]
 }
