@@ -687,5 +687,51 @@
         "date": "2026-12-09"
       }
     ]
+  },
+  {
+    "slug": "national-protocol-criminalisation-care-experienced-children-revised-december-2026",
+    "title": "Revised national protocol aims to stop children in care being criminalised for minor incidents",
+    "standfirst": "The government has published an updated protocol for England, taking effect on 1 July 2027, that asks carers, councils and police to respond to challenging behaviour by children in care in a proportionate way and to involve the police only when necessary.",
+    "publishedOn": "2026-12-25",
+    "eventDate": "2026-12-15",
+    "topics": [
+      "policy",
+      "england",
+      "regulation"
+    ],
+    "body": [
+      "The Ministry of Justice, the Department for Education and the Home Office have published a revised National Protocol to safeguard care-experienced children and young people from criminalisation. The updated statutory guidance appeared on GOV.UK on 15 December 2026, replacing the version first published in 2018. Alongside it, ministers announced plans for a new legal duty requiring public bodies, including councils, police and health services, to work together to stop children in care and care leavers being drawn into the justice system.",
+      "The government's case rests on stark figures. Its announcement says nearly two thirds of children in youth custody have been in care, and that by the age of 24 people who were in care are more than ten times as likely to have been in prison as those who were not. The protocol itself reports that 52% of care-experienced people have a conviction by 24, against 13% of those who were never in care, and that 15% have received a custodial sentence by that age, against 1%.",
+      "The protocol covers England and applies to children known to children's social care up to 18, including those in foster care, kinship care and children's homes, and to care leavers up to 25. It says it should be followed by everyone with responsibility for a child, and names care providers and carers among them. Wales has its own All-Wales Protocol. The central question it asks of every professional and carer is whether a response would be right for their own child.",
+      "For foster carers, the practical message is that ordinary family difficulties should be handled as a parent would handle them, not passed to the police. The announcement says services must respond to challenging behaviour in a proportionate and restorative way, with police involved only when necessary, and gives minor damage during an argument as the kind of mistake that should not lead to a criminal record. The protocol sets out how incidents of different seriousness should be dealt with, when to involve the child's social worker or out-of-hours service, and when the police must be called. Every local authority area in England must keep its own local protocol and monitor it regularly, so carers should expect their fostering service to explain how it works locally.",
+      "Justice Minister Jake Richards said vulnerable children are being let down, and Children's Minister Josh MacAlister said no child should be pushed towards the justice system. The Children's Commissioner for England, Dame Rachel de Souza, welcomed the plan to put the framework on a statutory footing.",
+      "The revised protocol comes into effect on 1 July 2027. The legal duty on public bodies is not yet law: the government says it will legislate for it, and the protocol's foreword says this will happen when parliamentary time allows. Foster carers who want to know how the changes will affect them can ask their supervising social worker or fostering service about their area's local protocol."
+    ],
+    "sources": [
+      {
+        "title": "New measures will help stop vulnerable children being drawn into crime",
+        "url": "https://www.gov.uk/government/news/new-measures-will-help-stop-vulnerable-children-being-drawn-into-crime",
+        "publisher": "Ministry of Justice and Department for Education",
+        "date": "2026-12-15"
+      },
+      {
+        "title": "National protocol to safeguard care-experienced children and young people from criminalisation",
+        "url": "https://www.gov.uk/government/publications/national-protocol-to-safeguard-care-experienced-children-and-young-people-from-criminalisation",
+        "publisher": "Ministry of Justice, Department for Education and Home Office",
+        "date": "2026-12-15"
+      },
+      {
+        "title": "National protocol to safeguard care-experienced children and young people from criminalisation (December 2026, PDF)",
+        "url": "https://assets.publishing.service.gov.uk/media/6b21743ee5a4867a05ed26c9/national-protocol-care-experienced-children.pdf",
+        "publisher": "GOV.UK",
+        "date": "2026-12-15"
+      },
+      {
+        "title": "Government revises national protocol safeguarding care-experienced young people from criminalisation",
+        "url": "https://localgovernmentlawyer.co.uk/child-protection/392-children-protection-news/102562-government-revises-national-protocol-safeguarding-care-experienced-young-people-from-criminalisation",
+        "publisher": "Local Government Lawyer",
+        "date": "2026-12-15"
+      }
+    ]
   }
 ]
