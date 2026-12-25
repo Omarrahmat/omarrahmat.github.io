@@ -1,20 +1,44 @@
 {
   "slug": "west-lothian",
-  "updatedOn": "2026-12-06",
+  "updatedOn": "2026-12-25",
   "paragraphs": [
-    "Children in care in West Lothian, from Livingston and Bathgate to Linlithgow, Broxburn and Fauldhouse, are looked after by West Lothian Council's fostering service and by the independent agencies shown above. As well as longer-term care, the council offers short-break fostering and an intensive fostering scheme for children, generally aged 10 and over, whose needs are significant and complex.",
-    "The council publishes its rates. Its fees and allowances page gives the figures that took effect from 1 April 2025: a fee of £238.82 per child per week, paid every four weeks, on top of a weekly allowance for the child's costs that rises with age, from £168.31 for a child up to four to £268.41 for a young person aged 16 to 18. Carers also receive an extra week's allowance at Christmas and for the child's birthday, and two weeks' allowance for holidays, paid in May. Short-break carers get £300 during the summer school holidays.",
-    "Across Scotland, the Scottish Recommended Allowance rose by 3.8% for 2026-27, backdated to 1 April 2026: £177.68 a week for a child aged 0 to 4, £206.71 for ages 5 to 15 and £283.35 for 16 and over. The Scottish Government says carers should receive whichever is higher, their current allowance or the recommended one, and that any fee is paid on top and set by each fostering service. Because the council's page still shows the April 2025 figures, our West Lothian pay page records that we have not yet found its current scale, so ask the council what it pays now.",
-    "Speak to the council and two or three of the services above, and compare training, out-of-hours help and pay before choosing. The Edinburgh and Falkirk pages cover neighbouring areas, and our Scotland page explains how fostering works across the country."
+    "Children in care across West Lothian, from Livingston and Bathgate to Linlithgow, Broxburn and Whitburn, are looked after by West Lothian Council's own fostering service and by the independent services shown above. Alongside longer-term care, the council runs an intensive fostering scheme for children and young people, generally aged 10 and over, with significant and complex needs.",
+    "The council's criteria are short. You must be over 21, have a spare bedroom and be willing to go through checks and a full assessment. It welcomes single people, married and cohabiting couples, people of any sexual orientation or background, people who rent as well as those who own, people with or without children of their own, and those who are themselves care experienced. You can work full-time, part-time or not at all, as long as you can give a child the time they need, including daytime meetings. Carers approved by other services can also transfer.",
+    "The council publishes its pay. Its fees and allowances page gives a fee of £238.82 per child a week, paid every four weeks, with a weekly allowance for the child's costs from £168.31 for under-fives to £268.41 for 16 to 18 year olds, plus an extra week's allowance at Christmas and for birthdays and two weeks' for holidays. Those figures are stated as applying from 1 April 2025. Its separate kinship allowances page for 2026/27 lists £177.68 a week for a child up to four, £206.71 from five to 15 and £283.35 from 16. Because the fostering page has not been updated for 2026/27, our West Lothian pay page says we have not found a current scale, so ask the council what it pays now.",
+    "Speak to the council and two or three of the services above about training, support and pay before you choose. The Edinburgh and Falkirk pages cover neighbouring areas, and our Scotland page explains how fostering works across the country."
   ],
   "sources": [
-    { "title": "Foster with us (West Lothian Council)", "url": "https://fosteringandadoption.westlothian.gov.uk:443/article/80117/Foster-with-Us" },
-    { "title": "Fees and allowances (West Lothian Council)", "url": "https://fosteringandadoption.westlothian.gov.uk:443/article/80128/Fees-and-Allowances" },
-    { "title": "Foster and kinship carers payment rise (Scottish Government, 25 March 2026)", "url": "https://www.gov.scot/news/foster-and-kinship-carers-payment-rise/" },
-    { "title": "Scottish Recommended Allowance: information for carers and professionals (Scottish Government)", "url": "https://www.gov.scot/publications/scottish-recommended-allowance-for-foster-and-kinship-carers-information-for-carers-and-professionals/" },
-    { "title": "West Lothian foster carer pay (Fostering Today)", "url": "https://fosteringtoday.com/fostering-allowance/west-lothian/" },
-    { "title": "Fostering Today: fostering agencies in Edinburgh", "url": "https://fosteringtoday.com/fostering-agencies/edinburgh/" },
-    { "title": "Fostering Today: fostering agencies in Falkirk", "url": "https://fosteringtoday.com/fostering-agencies/falkirk/" },
-    { "title": "Fostering Today: fostering agencies in Scotland", "url": "https://fosteringtoday.com/fostering-agencies/scotland/" }
+    {
+      "title": "Fees and allowances (West Lothian Council)",
+      "url": "https://fosteringandadoption.westlothian.gov.uk:443/article/80128/Fees-and-Allowances"
+    },
+    {
+      "title": "Kinship allowances 2026/27 (West Lothian Council)",
+      "url": "https://fosteringandadoption.westlothian.gov.uk:443/article/82675/Allowances"
+    },
+    {
+      "title": "Foster with us (West Lothian Council)",
+      "url": "https://fosteringandadoption.westlothian.gov.uk:443/article/80117/Foster-with-Us"
+    },
+    {
+      "title": "Fostering criteria (West Lothian Council)",
+      "url": "https://westlothian.gov.uk/article/37650/Fostering-criteria"
+    },
+    {
+      "title": "West Lothian foster carer pay (Fostering Today)",
+      "url": "https://fosteringtoday.com/fostering-allowance/west-lothian/"
+    },
+    {
+      "title": "Fostering Today: fostering agencies in Edinburgh",
+      "url": "https://fosteringtoday.com/fostering-agencies/edinburgh/"
+    },
+    {
+      "title": "Fostering Today: fostering agencies in Falkirk",
+      "url": "https://fosteringtoday.com/fostering-agencies/falkirk/"
+    },
+    {
+      "title": "Fostering Today: fostering agencies in Scotland",
+      "url": "https://fosteringtoday.com/fostering-agencies/scotland/"
+    }
   ]
 }
