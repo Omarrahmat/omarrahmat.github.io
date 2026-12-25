@@ -1,20 +1,44 @@
 {
   "slug": "south-gloucestershire",
-  "updatedOn": "2026-12-06",
+  "updatedOn": "2026-12-25",
   "paragraphs": [
-    "South Gloucestershire wraps around the north and east of Bristol, from Thornbury and Yate down to Kingswood and Bradley Stoke. Children in care here are looked after by South Gloucestershire Council's own fostering service, Foster South Glos, and by the independent agencies shown above. The council's newsroom shows it recruiting carers for well over a decade, and in October 2024 it announced a council fostering partnership across the south west.",
-    "The council is keen to say what its carers get. Speaking during Children of Foster Carers Week in October 2025, Councillor Simon Johnson described comprehensive training, substantial financial support, a dedicated social worker, an out-of-hours phone line and peer mentoring for local authority foster carers. That week also put the spotlight on the sons and daughters of foster carers, whose part in fostering is easy to overlook.",
-    "Long service is a feature of fostering here. At the council's Foster Carer Awards at Eastwood Park in May 2026, held during Foster Care Fortnight, 25 carers were recognised for more than ten years each, adding up to 356 years of fostering between them, and a couple from Pilning were named Foster Carer of the Year.",
-    "For the year from April 2026, the national minimum weekly allowance for a foster child in this part of England runs from £176 for a child aged 0 to 2 to £267 for a 16 or 17 year old, with a fee for the carer usually paid on top. Our South Gloucestershire pay page records that we have not yet found the council's current published scale, so ask the council and two or three of the services above what they pay, what training comes before approval, and what help is there at night and at weekends. The Bristol, Bath and North East Somerset and Gloucestershire pages cover neighbouring areas."
+    "South Gloucestershire wraps around the north and east of Bristol, from Thornbury and Yate down to Kingswood and Bradley Stoke. Children in care here are looked after by the council's own fostering service, Foster South Glos, and by the independent agencies shown above. The council's newsroom shows it recruiting carers for well over a decade, and in October 2024 it announced a council fostering partnership across the south west.",
+    "Speaking during Children of Foster Carers Week in October 2025, Councillor Simon Johnson, cabinet member for children and young people, said the council's foster carers receive comprehensive training, substantial financial support, a dedicated social worker, an out-of-hours phone line and peer mentoring. The week put the spotlight on carers' own sons and daughters, and the council's WAYPOINT service supports them as well as foster children.",
+    "Long service is a feature of fostering here. At the Foster Carer Awards at Eastwood Park on 14 May 2026, held during Foster Care Fortnight, 25 carers were recognised for more than ten years each, adding up to 356 years of fostering between them, from ten years to 23. A couple from Pilning were named Foster Carer of the Year, chosen by their fellow carers.",
+    "For 2026-27 the government's national minimum weekly allowance for a foster child outside London and the South East runs from £176 for a child aged 0 to 2 up to £267 for a 16 or 17 year old, rising from April 2027 to £181 and £275. Services usually pay a fee for the carer on top. Our South Gloucestershire pay page records that we have not yet found the council's current published scale, so ask the council and two or three of the services above what they pay, what training comes before approval, and what help is there at night and at weekends. The Bristol, Bath and North East Somerset and Gloucestershire pages cover neighbouring areas."
   ],
   "sources": [
-    { "title": "From big sister to published poet: Children of Foster Carers Week (South Gloucestershire Council, 13 October 2025)", "url": "https://sites.southglos.gov.uk/newsroom/wp-json/wp/v2/posts/25912" },
-    { "title": "356 years of fostering celebrated at South Gloucestershire Foster Carer Awards (South Gloucestershire Council, 18 May 2026)", "url": "https://sites.southglos.gov.uk/newsroom/wp-json/wp/v2/posts/26230" },
-    { "title": "Fostering news (South Gloucestershire Council newsroom)", "url": "https://sites.southglos.gov.uk/newsroom/tag/fostering/" },
-    { "title": "GOV.UK: help with the cost of fostering", "url": "https://www.gov.uk/support-for-foster-carers/help-with-the-cost-of-fostering" },
-    { "title": "South Gloucestershire foster carer pay (Fostering Today)", "url": "https://fosteringtoday.com/fostering-allowance/south-gloucestershire/" },
-    { "title": "Fostering Today: fostering agencies in Bristol", "url": "https://fosteringtoday.com/fostering-agencies/bristol/" },
-    { "title": "Fostering Today: fostering agencies in Bath and North East Somerset", "url": "https://fosteringtoday.com/fostering-agencies/bath-and-north-east-somerset/" },
-    { "title": "Fostering Today: fostering agencies in Gloucestershire", "url": "https://fosteringtoday.com/fostering-agencies/gloucestershire/" }
+    {
+      "title": "From big sister to published poet: Children of Foster Carers Week (South Gloucestershire Council, 13 October 2025)",
+      "url": "https://sites.southglos.gov.uk/newsroom/wp-json/wp/v2/posts/25912"
+    },
+    {
+      "title": "356 years of fostering celebrated at South Gloucestershire Foster Carer Awards (South Gloucestershire Council, 18 May 2026)",
+      "url": "https://sites.southglos.gov.uk/newsroom/wp-json/wp/v2/posts/26230"
+    },
+    {
+      "title": "Fostering news (South Gloucestershire Council newsroom)",
+      "url": "https://sites.southglos.gov.uk/newsroom/tag/fostering/"
+    },
+    {
+      "title": "GOV.UK: help with the cost of fostering (weekly allowances 2026 to 2027 and 2027 to 2028)",
+      "url": "https://www.gov.uk/support-for-foster-carers/help-with-the-cost-of-fostering"
+    },
+    {
+      "title": "South Gloucestershire foster carer pay (Fostering Today)",
+      "url": "https://fosteringtoday.com/fostering-allowance/south-gloucestershire/"
+    },
+    {
+      "title": "Fostering Today: fostering agencies in Bristol",
+      "url": "https://fosteringtoday.com/fostering-agencies/bristol/"
+    },
+    {
+      "title": "Fostering Today: fostering agencies in Bath and North East Somerset",
+      "url": "https://fosteringtoday.com/fostering-agencies/bath-and-north-east-somerset/"
+    },
+    {
+      "title": "Fostering Today: fostering agencies in Gloucestershire",
+      "url": "https://fosteringtoday.com/fostering-agencies/gloucestershire/"
+    }
   ]
 }
