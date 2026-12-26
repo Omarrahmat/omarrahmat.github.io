@@ -1,13 +1,28 @@
 {
   "slug": "redbridge",
-  "updatedOn": "2026-12-08",
+  "updatedOn": "2026-12-26",
   "paragraphs": [
-    "Redbridge Council recruits foster carers through Local Community Fostering, a partnership it runs with Havering, Tower Hamlets and Waltham Forest councils, so your first enquiry goes to that shared team. The council says it places children with its own carers first and asks an independent fostering agency, such as those shown above, when none of its carers can take a child. It is looking for carers for teenagers, brothers and sisters, short breaks and shared care, emergencies, and three specialist routes: children with complex needs, parents with their babies, and young people stepping down from residential care into a family.",
-    "You need to be 21 or over, with no upper age limit, and to have a spare bedroom, although a child under three can sleep in a cot in your room. Renters need their landlord's agreement, and the council cannot accept applicants in temporary accommodation or with lodgers or overseas students. You do not need to be a British citizen, but you need settled status or at least three years' leave to remain, and to communicate well in English.",
-    "The council's fostering page lists weekly payments per child of £376.96 to £560.48 depending on age, £656.96 to £840.48 for children who need a high level of care, £806.96 to £1,140.48 for young people moving from residential care, and £1,000 for parent and child placements. It adds a 60% council tax discount, rising to 80% where occupancy conditions are met, a training bonus of up to £200 a year after the first year, and extra payments for birthdays, festivals and holidays.",
-    "After a phone call and a home visit of about two hours, applicants take a two-day Skills to Foster course. The assessment usually takes three to six months, with eight to ten visits from a social worker. Approved carers get a supervising social worker, a buddy in their first year, monthly peer groups, a male carers' group, a clinical psychologist and the Mockingbird family model. Compare the council with two or three of the agencies above before you decide; Havering and Waltham Forest have their own pages here."
+    "Redbridge Council recruits foster carers through Local Community Fostering, a partnership with Havering, Tower Hamlets and Waltham Forest councils, so a first enquiry goes to that shared team. Independent agencies, such as the services shown above, also look after Redbridge children. The council wants carers for teenagers, brothers and sisters, emergencies, short breaks of up to 21 days and shared care, and has three specialist routes: children with severe needs or disabilities, parents with their babies, and young people stepping down from residential care into a family.",
+    "You need to be 21 or over, with no upper age limit, and to have a spare bedroom, although a child under three can sleep in a cot in your room. Renters need their landlord's permission, and the council cannot accept applicants in temporary accommodation or with lodgers or overseas students. You need to communicate well in English and to be a permanent resident, have indefinite leave to remain or at least three years' leave to remain.",
+    "The council's fostering page lists weekly payments per child of £376.96 to £560.48 depending on age, £656.96 to £840.48 for children who need a high level of care, £806.96 to £1,140.48 for young people moving from residential care, and £1,000 for parent and child placements. It adds a 60% council tax discount, rising to 80% where occupancy conditions are met, a training bonus of up to £200 a year after the first year, and allowances for birthdays, festivals, holidays and school uniform. The page does not say which year these figures are for.",
+    "Applicants take a two-day Skills to Foster course, and the council says approval usually takes three to six months. Carers get a supervising social worker, 24-hour help through the Emergency Duty Team, a buddy in the first year, monthly support groups, a male carers' group, a clinical psychologist and the Mockingbird scheme. Information stands are planned at King George Hospital and the Exchange in Ilford in January and February 2027. Havering and Waltham Forest have their own pages here."
   ],
   "sources": [
-    { "title": "Fostering (Redbridge Council)", "url": "https://www.redbridge.gov.uk/adult-and-childrens-services/childrens-services/fostering/" }
+    {
+      "title": "Fostering (Redbridge Council)",
+      "url": "https://www.redbridge.gov.uk/adult-and-childrens-services/childrens-services/fostering/"
+    },
+    {
+      "title": "Fostering and adoption service privacy notice (Redbridge Council)",
+      "url": "https://www.redbridge.gov.uk/about-the-council/privacy-notices/fostering-and-adoption-service"
+    },
+    {
+      "title": "Fostering Today: fostering agencies in Havering",
+      "url": "https://fosteringtoday.com/fostering-agencies/havering/"
+    },
+    {
+      "title": "Fostering Today: fostering agencies in Waltham Forest",
+      "url": "https://fosteringtoday.com/fostering-agencies/waltham-forest/"
+    }
   ]
 }

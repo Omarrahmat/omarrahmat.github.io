@@ -1,24 +1,16 @@
 {
   "slug": "burnley",
-  "updatedOn": "2026-12-09",
+  "updatedOn": "2026-12-26",
   "paragraphs": [
-    "Children in care in Burnley are looked after by Lancashire County Council's fostering service and by independent agencies, including the services shown above. Burnley stands out in the council's own figures. Its agency foster care market position statement of April 2025 names Burnley, with Preston, West Lancashire and Lancaster, as the districts with the most requests for homes that are hard to find, and says these four made up 69% of its requests to agencies in 2024-25. More than half of all requests were for children over 11, and 14% were for brothers and sisters to live together.",
-    "The council's 2026 Foster Care Fortnight appeal says the same: it most needs homes for siblings who should stay together and for teenagers, for anything from one night to several years. It has piloted fostering communities in Burnley, Pendle and the Ribble Valley, where very experienced carers support a small group of carers with few family and friends nearby. Its 'talk to the team' drop-ins in East Lancashire are held at Charter Walk in Burnley and at Marl Pitts in Rawtenstall, with new dates posted on its events page.",
-    "To foster for Lancashire you need to be over 21, have a spare room and live in or close to the county. Council carers get a supervising social worker, support around the clock, an in-house therapeutic team, an induction academy and a mentoring scheme. The council says it has raised its allowances; our Lancashire pay page explains that we have not yet found its current published scale. In England every carer must get at least the national minimum allowance, which outside London and the South East is £176 to £267 a week per child in 2026-27, depending on age.",
-    "If you live in Burnley, speak to the council and two or three of the services above, and ask each about support for older children, sibling groups and parent and child care. The Lancashire and Blackburn with Darwen pages cover nearby areas."
+    "Children in care in Burnley are looked after by Lancashire County Council's fostering service and by independent agencies, including the services shown above. Burnley stands out in the council's own figures: its agency foster care market position statement of April 2025 names Burnley, with Preston, West Lancashire and Lancaster, as the districts with the most requests for homes that are hard to find, and says these four made up 69% of its requests to agencies in 2024-25. More than half of all requests were for children aged 11 or over, and 14% were for brothers and sisters.",
+    "The council's 2026 Foster Care Fortnight appeal says the same: it urgently needs carers for children of all ages, particularly siblings who should stay together and teenagers. To foster for Lancashire you need to be over 21, have a spare room and live in or close to the county; no qualifications or formal experience are needed, and you do not have to own your home.",
+    "Council carers get a supervising social worker, help around the clock, an in-house therapeutic team, an induction academy, a mentoring scheme and fostering communities, small local groups led by a carer co-ordinator that offer peer support and informal babysitting. There are county-wide, local and online support groups, holiday activities for carers' own children and counselling for household members aged 16 and over. The council says it has recently reviewed its payments; our Lancashire pay page explains that we have not yet found its current published scale. In England every carer must get at least the national minimum allowance, which outside London and the South East is £176 to £267 a week per child in 2026-27, depending on age, rising to £181 to £275 from April 2027.",
+    "If you live in Burnley, call the council on 0300 019 0200 and speak to two or three of the services above, asking each about support for older children and sibling groups. The Lancashire and Blackburn with Darwen pages cover nearby areas."
   ],
   "sources": [
     {
-      "title": "Agency Foster Care Market Position Statement April 2025 (Lancashire County Council)",
+      "title": "Agency foster care market position statement, April 2025 (Lancashire County Council)",
       "url": "https://www.lancashire.gov.uk/council/strategies-policies-plans/children-education-and-families/agency-foster-care-market-position-statement"
-    },
-    {
-      "title": "Foster carers wanted in Burnley, Pendle and Ribble Valley (Pendle Today)",
-      "url": "https://pendletoday.co.uk/news/people/foster-carers-wanted-in-burnley-pendle-and-ribble-valley-3233446"
-    },
-    {
-      "title": "Community events (Lancashire County Council)",
-      "url": "https://lancashire.gov.uk/fostering/information-and-events/community-events"
     },
     {
       "title": "Foster Care Fortnight 2026 (Lancashire County Council)",
@@ -29,12 +21,36 @@
       "url": "https://www.lancashire.gov.uk/fostering/foster-for-lancashire"
     },
     {
-      "title": "Help with the cost of fostering (GOV.UK)",
+      "title": "Fostering communities (Lancashire County Council)",
+      "url": "https://lancashire.gov.uk/fostering/foster-for-lancashire/benefits-and-support/fostering-communities"
+    },
+    {
+      "title": "Groups and keeping in touch (Lancashire County Council)",
+      "url": "https://lancashire.gov.uk/fostering/foster-for-lancashire/benefits-and-support/groups-and-keeping-in-touch"
+    },
+    {
+      "title": "Transfer to us (Lancashire County Council)",
+      "url": "https://lancashire.gov.uk/fostering/foster-for-lancashire/transfer-to-us/"
+    },
+    {
+      "title": "Fostering stories (Lancashire County Council)",
+      "url": "https://www.lancashire.gov.uk/fostering/fostering-stories/"
+    },
+    {
+      "title": "Help with the cost of fostering (GOV.UK, updated 15 December 2026)",
       "url": "https://www.gov.uk/support-for-foster-carers/help-with-the-cost-of-fostering"
     },
     {
-      "title": "Fostering Today: Lancashire County Council fostering allowances",
+      "title": "Lancashire foster carer pay (Fostering Today)",
       "url": "https://fosteringtoday.com/fostering-allowance/lancashire/"
+    },
+    {
+      "title": "Fostering Today: fostering agencies in Lancashire",
+      "url": "https://fosteringtoday.com/fostering-agencies/lancashire/"
+    },
+    {
+      "title": "Fostering Today: fostering agencies in Blackburn with Darwen",
+      "url": "https://fosteringtoday.com/fostering-agencies/blackburn-with-darwen/"
     }
   ]
 }
