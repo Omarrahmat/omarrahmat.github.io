@@ -1,15 +1,20 @@
 {
   "slug": "renfrewshire",
-  "updatedOn": "2026-12-10",
+  "updatedOn": "2026-12-29",
   "paragraphs": [
-    "Renfrewshire Council runs its own fostering service for children in care across the council area, and it is shown above with the independent agencies that cover Renfrewshire. The council's pages, updated in April 2026, say it needs homes for younger children, teenagers, brothers and sisters, disabled children, black and minority ethnic children and unaccompanied asylum-seeking children. Carers can offer stay-over care for a night or a weekend, interim care lasting from a few days to several months, or long-term care for a number of years, up to the age of 18.",
-    "To apply you need to be over 21, in good health and have a spare bedroom. You can be employed, self-employed or not working, single, married or living together, with or without children of your own, of any faith or none and any sexual orientation, and you can rent or own your home.",
-    "The council's allowances page, dated 17 April 2026, sets out a weekly fostering payment of £330.46 for each child, plus an allowance by age: £178.56 for a child aged 0 to 4, £207.73 for 5 to 15 and £284.75 for 16 and 17. Carers who keep a young person on in continuing care from 18 to 21 receive £206 a week plus the same fostering payment. The page does not name the year, so confirm the current rates with the team. Carers already with an agency can ask to transfer to the council.",
-    "There are three stages: information, six compulsory preparation modules, and a formal application with a home study assessment that the council says can take 6 to 9 months before panel. Approved carers have a dedicated social worker, ongoing training, access to an educational psychology team, the local carers' network and support group, and free Fostering Network membership. Call the team on 0300 300 1199 or use the council's online form, and speak to two or three of the services above. The Scotland page sets out the national allowance."
+    "Renfrewshire Council runs its own fostering service for children in care across the council area, and it is shown above with the independent agencies that cover Renfrewshire. In January 2024 the council said it had 75 fostering households and wanted more, so that brothers and sisters could stay together where possible. Its types of fostering page, dated April 2026, lists younger children, teenagers, siblings, disabled children, Black and minority ethnic children and unaccompanied asylum-seeking children among those who need homes, with care ranging from a night or a weekend to long-term homes up to 18.",
+    "To apply you need to be over 21, in good health and have a spare bedroom. You can be employed, self-employed or not working, single, married or living together, of any faith or none and any sexual orientation, and you can rent or own.",
+    "The process has three stages: information, six compulsory preparation modules, and a formal application with a home study assessment, which the council says can take 6 to 9 months before the fostering panel. Approved carers have a dedicated social worker, ongoing training, access to an educational psychology team, a local carers' network and support group, and free Fostering Network membership.",
+    "The council says carers can receive up to £581.92 a week for each child, though the page does not give the year. Across Scotland, the Scottish Recommended Allowance for 2026-27 is £177.68 a week for a child aged 0 to 4, £206.71 for 5 to 15 and £283.35 for 16 and 17.",
+    "Call the fostering team on 0300 300 1199 or email childrenandfamilies@renfrewshire.gov.uk, and speak to two or three of the services above. The Glasgow and Scotland pages list services nearby."
   ],
   "sources": [
     {
-      "title": "Renfrewshire Council: types of fostering",
+      "title": "Renfrewshire Council: more foster carers are needed (12 January 2024)",
+      "url": "https://www.renfrewshire.gov.uk/article/13721/More-foster-carers-are-needed-to-provide-safe-loving-homes-in-Renfrewshire"
+    },
+    {
+      "title": "Renfrewshire Council: types of fostering (17 April 2026)",
       "url": "https://www.renfrewshire.gov.uk/children-young-people-and-families/fostering-adoption-supported-care-and-kinship-care/fostering-renfrewshire/types-fostering"
     },
     {
@@ -17,24 +22,20 @@
       "url": "https://www.renfrewshire.gov.uk/children-young-people-and-families/fostering-adoption-supported-care-and-kinship-care/fostering-renfrewshire/become-foster-carer-renfrewshire-council"
     },
     {
-      "title": "Renfrewshire Council: allowances and payments (17 April 2026)",
-      "url": "https://www.renfrewshire.gov.uk/children-young-people-and-families/fostering-adoption-supported-care-and-kinship-care/fostering-renfrewshire/allowances-and-payments-renfrewshire-foster-carers"
-    },
-    {
-      "title": "Renfrewshire Council: transfer from a fostering agency",
-      "url": "https://www.renfrewshire.gov.uk/children-young-people-and-families/fostering-adoption-supported-care-and-kinship-care/fostering-renfrewshire/transfer-fostering-agency-renfrewshire-council"
-    },
-    {
-      "title": "Renfrewshire Council: stages to becoming a foster carer",
+      "title": "Renfrewshire Council: stages to becoming a foster carer (17 April 2026)",
       "url": "https://www.renfrewshire.gov.uk/children-young-people-and-families/fostering-adoption-supported-care-and-kinship-care/fostering-renfrewshire/stages-becoming-foster-carer"
     },
     {
-      "title": "Renfrewshire Council: support and training",
+      "title": "Renfrewshire Council: support and training for foster carers (17 April 2026)",
       "url": "https://www.renfrewshire.gov.uk/children-young-people-and-families/fostering-adoption-supported-care-and-kinship-care/fostering-renfrewshire/support-and-training-foster-carers"
     },
     {
-      "title": "Fostering Today: fostering agencies in Scotland",
-      "url": "https://fosteringtoday.com/fostering-agencies/scotland/"
+      "title": "Scottish Government: foster and kinship carers payment rise (25 March 2026)",
+      "url": "https://www.gov.scot/news/foster-and-kinship-carers-payment-rise/"
+    },
+    {
+      "title": "Fostering Today: fostering agencies in Glasgow",
+      "url": "https://fosteringtoday.com/fostering-agencies/glasgow/"
     }
   ]
 }
