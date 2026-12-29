@@ -1,12 +1,12 @@
 {
   "slug": "wokingham",
-  "updatedOn": "2026-12-11",
+  "updatedOn": "2026-12-29",
   "paragraphs": [
-    "Children in care from Wokingham borough live with Wokingham Borough Council's own foster carers or with independent agencies such as the services shown above. The council says there is an urgent need for more people in the borough to become foster carers, and it is looking to add local residents to its pool of carers.",
-    "Its fostering pages ask for people over 21 with life experience, good communication, patience and a sense of humour, who live in the borough or within 20 miles of it. You need a spare room and enough time: flexible working hours or full-time availability.",
-    "In May 2025 the council said its carers' fees start from £140 a week for each child, on top of allowances for the child's living costs and extra money for summer activities, birthdays and Christmas, and that an experienced level two carer looking after two children all year could earn over £25,000. It also mentions help with council tax and 24-hour support from the fostering team, with local training and social events through the year. Our Wokingham pay page says we could not find a current published scale, so check today's rates with the council.",
-    "Wokingham also runs the Mockingbird programme, which links foster families in small support networks around an experienced hub carer. When the Minister for Children and Families visited in July 2024, a year after it started in the borough, she met Wokingham hub carers and praised how it brings families together.",
-    "Since July 2024 first enquiries go through Local Authority Fostering South East, a partnership now of 17 councils, funded by the Department for Education and, at its launch, the largest of the nine regions in its pilot. When it began, the region had over 2,800 council foster carers. Ask for Wokingham when you call, and compare the council with two or three of the agencies above."
+    "Children in care from Wokingham borough live with Wokingham Borough Council's own foster carers or with independent agencies such as the services shown above. The council says it urgently needs more people to foster local children, and that it always looks first to its own local carers when finding a home.",
+    "Its pages ask for people over 21 with a spare room available all year and enough time, who live in the borough or within 20 miles of it. Patience and good communication matter more than qualifications. The route has six steps: an enquiry, an informal home visit, the Skills to Foster course, the assessment, the fostering panel and approval.",
+    "The council's foster carer page lists fees for each child of £140 a week at level one, £245 at level two and £322 at level three, with extra money for summer activities, birthdays and Christmas, but it states no year, so check today's rates. Carers also receive a contribution towards council tax, 24-hour support, local training and social events. Our Wokingham pay page explains that we could not find a current published scale. Every service in the South East must pay at least £195 to £298 a week by age from April 2026, rising to £201 to £307 from April 2027.",
+    "Wokingham runs the Mockingbird programme, which links foster families around an experienced hub carer; it began in the borough in 2023, and the Minister for Children and Families visited its hub carers in July 2024.",
+    "First enquiries go through Local Authority Fostering South East, a hub of 20 councils launched on 8 July 2024. At its launch the region had over 11,000 children in care and fewer than 3,000 council foster carers. Ask for Wokingham, and compare the council with two or three of the agencies above."
   ],
   "sources": [
     {
@@ -14,28 +14,32 @@
       "url": "https://www.wokingham.gov.uk/foster-carer"
     },
     {
-      "title": "Wokingham Borough Council: Foster Care Fortnight (12 May 2025)",
-      "url": "https://www.wokingham.gov.uk/news/2025/foster-care-fortnight-how-relationships-make-difference-young-people"
+      "title": "Fostering in Wokingham",
+      "url": "https://fostering.wokingham.gov.uk/"
     },
     {
-      "title": "Wokingham Borough Council: Wokingham joins the country's largest local authority partnership (8 July 2024)",
-      "url": "https://fostering.wokingham.gov.uk/news/2024/wokingham-joins-countrys-largest-local-authority-partnership"
+      "title": "Fostering in Wokingham: step 1, initial enquiry",
+      "url": "https://fostering.wokingham.gov.uk/fostering-us/become-foster-carer/step-1-initial-enquiry"
+    },
+    {
+      "title": "Fostering in Wokingham: step 5, fostering panel",
+      "url": "https://fostering.wokingham.gov.uk/fostering-us/become-foster-carer/step-5-fostering-panel"
+    },
+    {
+      "title": "Wokingham Borough Council: new fostering hub launched (18 July 2024)",
+      "url": "https://wokingham.gov.uk/news/2024/new-fostering-hub-launched"
     },
     {
       "title": "Wokingham Borough Council: fostering service gets visit from new minister (1 August 2024)",
-      "url": "https://www.wokingham.gov.uk/news/2024/fostering-service-gets-visit-new-minister"
+      "url": "https://wokingham.gov.uk/news/2024/fostering-service-gets-visit-new-minister"
     },
     {
-      "title": "Fostering in Wokingham: contact us",
-      "url": "https://fostering.wokingham.gov.uk/contact-us"
+      "title": "GOV.UK: help with the cost of fostering (updated 15 December 2026)",
+      "url": "https://www.gov.uk/support-for-foster-carers/help-with-the-cost-of-fostering"
     },
     {
       "title": "Fostering Today: Wokingham foster carer pay",
       "url": "https://fosteringtoday.com/fostering-allowance/wokingham/"
-    },
-    {
-      "title": "Who we are (Local Authority Fostering South East)",
-      "url": "https://www.lafosteringse.org.uk/who-we-are/"
     }
   ]
 }

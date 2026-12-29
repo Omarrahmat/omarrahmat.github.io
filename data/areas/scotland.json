@@ -1,11 +1,11 @@
 {
   "slug": "scotland",
-  "updatedOn": "2026-12-11",
+  "updatedOn": "2026-12-29",
   "paragraphs": [
-    "This page covers services that foster across Scotland. Scotland's councils run their own fostering services, and independent agencies and charities, including those shown above, also assess and support carers. Many council areas have their own page on this site, including Glasgow, Edinburgh, Fife, Aberdeen, Renfrewshire, Inverclyde, Argyll and Bute, North Lanarkshire and South Lanarkshire.",
-    "Scotland sets a national minimum for what foster and kinship carers receive to cover a child's costs, the Scottish Recommended Allowance. It rose by 3.8 per cent from April 2026, in line with inflation, and for 2026-27 it is £177.68 a week for a child aged 0 to 4, £206.71 for ages 5 to 15 and £283.35 for young people of 16 and over. The Scottish Government says it covers items such as food, clothes, pocket money, a mobile phone, holidays and birthdays. Where a carer was already paid more, the higher amount stays.",
-    "The allowance is not a wage. The Scottish Government's guidance, last updated in November 2026, says any fee for the carer comes on top and is set by each fostering service, and that independent agencies have always decided both their own allowance and fee. So what carers are paid can differ a good deal from one service to the next.",
-    "The system is changing. In December 2025 the Minister for Children said the allowance had supported more than 9,000 children since it began in 2023, and set out next steps from a review: raising it with inflation each year, looking again at the age bands, considering how to close the gap between councils and independent agencies, and reviewing extra payments to foster carers. In March 2026 ministers agreed to the yearly inflation rise.",
+    "This page covers services that foster across Scotland. Scotland's councils run their own fostering services, and independent agencies and charities, including those shown above, also assess and support carers. Many council areas have their own page on this site, including Glasgow, Edinburgh, Fife, Aberdeen, Dundee, Renfrewshire, Inverclyde, Argyll and Bute, North Lanarkshire and South Lanarkshire.",
+    "Scotland sets a national level for what foster and kinship carers receive towards a child's costs, the Scottish Recommended Allowance. It rose by 3.8 per cent for 2026-27, in line with inflation, and from 1 April 2026 it is £177.68 a week for a child aged 0 to 4, £206.71 for ages 5 to 15 and £283.35 for young people of 16 and over. The Scottish Government's guidance lists what it is meant to cover, from food and clothes to pocket money and a mobile phone, and says no family should be worse off because of it.",
+    "The allowance is not a wage. For foster carers it covers the allowance only; any fee comes on top and is decided by each fostering service, and independent agencies may pay a different allowance. So what carers receive can differ a good deal from one service to the next.",
+    "The system is still changing. In December 2025 the Minister for Children said the allowance had supported more than 9,000 children, and set out next steps: reconsidering the age bands, looking at how to make sure carers receive at least the allowance, and reviewing additional payments to foster carers. In March 2026 ministers agreed to raise it each year in line with inflation.",
     "Wherever you live in Scotland, speak to your own council and to two or three of the services above. Ask what fee they pay on top of the allowance, what training and out-of-hours support you would get, and which children most need homes near you."
   ],
   "sources": [
@@ -22,6 +22,10 @@
       "url": "https://www.gov.scot/publications/scottish-recommended-allowance-sra-review-ministerial-statement/"
     },
     {
+      "title": "mygov.scot: financial support for foster carers (updated 22 October 2026)",
+      "url": "https://www.mygov.scot/foster-care/financial-support"
+    },
+    {
       "title": "Fostering Today: fostering agencies in Glasgow",
       "url": "https://fosteringtoday.com/fostering-agencies/glasgow/"
     },
@@ -36,6 +40,10 @@
     {
       "title": "Fostering Today: fostering agencies in Aberdeen",
       "url": "https://fosteringtoday.com/fostering-agencies/aberdeen/"
+    },
+    {
+      "title": "Fostering Today: fostering agencies in Dundee",
+      "url": "https://fosteringtoday.com/fostering-agencies/dundee/"
     },
     {
       "title": "Fostering Today: fostering agencies in Renfrewshire",
