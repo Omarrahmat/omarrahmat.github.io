@@ -1,17 +1,33 @@
 {
   "slug": "colchester",
-  "updatedOn": "2026-12-11",
+  "updatedOn": "2026-12-29",
   "paragraphs": [
-    "Children in care in Colchester are looked after by Essex County Council, which runs the fostering service for the whole county, alongside independent agencies such as the services shown above. Essex says its fostering service is rated Outstanding by Ofsted.",
-    "Essex gives an example of what its carers receive: for one child aged 11 to 15, an average of £537.12 a week, most of it tax-free. On top of that there are extra payments for birthdays, Christmas and summer holiday days out, and expenses for travel to training, family visits and specialist equipment. What you are paid depends on the child and on the service, so ask every service the same question.",
-    "Support from the county includes a supervising social worker with a low caseload, a line for emergencies at any hour, an experienced carer as a buddy from the start of your application, a training plan built around you, and monthly local support groups, some for male carers and for carers of babies. Oasis networks led by experienced carers offer respite sleepovers, and an in-house mental health team supports carers, their own children and children in care. Carers can also join the Essex Foster Carers Association, an independent charity, and the council pays for membership of The Fostering Network.",
-    "If you already foster with another service, Essex has a team that helps carers transfer and says an approved carer could start fostering for it in as little as 12 weeks. The county council is also a Fostering Friendly employer, giving its own staff who foster up to five extra days of leave for training and meetings.",
-    "Talk to Essex and to two or three of the services listed here before you choose."
+    "Children in care in Colchester are looked after by Essex County Council, which runs fostering for the whole county, and by independent agencies such as the services shown above. Essex says Ofsted rates its fostering service Outstanding.",
+    "The county says you can foster if you are over 21 and have a spare bedroom. You can be single, married or in a couple, have children or pets of your own, rent your home, be retired, disabled or LGBTQ+, and you can foster for one weekend a month, full time or something in between.",
+    "On pay, Essex gives an example rather than a scale: carers looking after one child aged 11 to 15 receive £537.12 a week on average, most of it tax-free, with extra payments for birthdays, Christmas and summer holiday days out, and expenses for travel to training, family visits and specialist equipment. Its pages state no year for these figures, so ask for the current amounts. Every service must pay at least the national minimum, which in the East of England is £176 to £267 a week by age for 2026-27 and £181 to £275 from 6 April 2027.",
+    "Support includes a supervising social worker with a low caseload, a 24/7 line for local emergencies, a buddy carer from the application stage, and casual groups, including ones for male carers and for carers of babies. Oasis networks led by experienced carers offer company and short stays that give families breathing room, and an in-house mental health team supports carers, their own children and the children they foster. Essex pays for membership of The Fostering Network, and carers can join the Essex Foster Carers Association, a charity run by carers.",
+    "Carers already approved elsewhere can talk to Essex's transfer team, which says they could start fostering for the county in as little as 12 weeks. Talk to Essex and two or three of the services here before you choose."
   ],
   "sources": [
-    { "title": "Essex County Council: why foster with Essex?", "url": "https://www.essex.gov.uk/children-young-people-and-families/fostering/foster-your-local-council/why-foster-essex" },
-    { "title": "Essex County Council: support for foster carers and your family", "url": "https://www.essex.gov.uk/children-young-people-and-families/fostering/training-and-support/support-foster-carers-and-your" },
-    { "title": "Essex County Council: transfer to us", "url": "https://www.essex.gov.uk/children-young-people-and-families/fostering/transfer-us" },
-    { "title": "Essex County Council: becoming a Fostering Friendly employer", "url": "https://www.essex.gov.uk/fostering-friendly" }
+    {
+      "title": "Essex County Council: why foster with Essex?",
+      "url": "https://www.essex.gov.uk/children-young-people-and-families/fostering/foster-your-local-council/why-foster-essex"
+    },
+    {
+      "title": "Essex County Council: how fostering works",
+      "url": "https://essex.gov.uk/children-young-people-and-families/fostering/how-fostering-works"
+    },
+    {
+      "title": "Essex County Council: support for foster carers and your family",
+      "url": "https://www.essex.gov.uk/children-young-people-and-families/fostering/training-and-support/support-foster-carers-and-your"
+    },
+    {
+      "title": "Essex County Council: transfer to us",
+      "url": "https://www.essex.gov.uk/children-young-people-and-families/fostering/transfer-us"
+    },
+    {
+      "title": "GOV.UK: help with the cost of fostering",
+      "url": "https://www.gov.uk/support-for-foster-carers/help-with-the-cost-of-fostering"
+    }
   ]
 }

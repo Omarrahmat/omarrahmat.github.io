@@ -1,12 +1,11 @@
 {
   "slug": "east-london",
-  "updatedOn": "2026-12-11",
+  "updatedOn": "2026-12-29",
   "paragraphs": [
-    "East London is covered by several borough fostering services rather than one council. Six north-east London boroughs, Barking and Dagenham, Havering, Newham, Redbridge, Tower Hamlets and Waltham Forest, joined together in 2024 as Local Community Fostering to recruit and support new carers across the area. Havering and Redbridge now describe it as a partnership of four, without Newham or Barking and Dagenham, so in those two boroughs go to the council's own fostering team first. The independent agencies shown above also approve and support carers here, and each borough has its own page on this site.",
-    "The need is plain. When the partnership launched, Havering said more than 9,700 children in London needed a foster home, while approved fostering households in the capital had fallen from 3,685 in 2014 to 2,560 by March 2023, and about seven in ten people who contacted a council about fostering dropped out before finishing. In February 2026 Havering said children in care in the borough had risen while fewer people were coming forward to foster.",
-    "In July 2026 Newham asked in particular for carers from Bangladeshi and Black African communities. It needs homes for babies and toddlers, teenagers, brothers and sisters, and children with disabilities or who have been through trauma, as well as parent and child placements, and it offers a 24-hour advice line. Newham's children's services were judged Outstanding by Ofsted in January 2026.",
-    "You do not need to own your home or be married to foster: Havering points out that single people, part-time workers and renters can all apply. Every service in London must pay at least the national minimum allowance, which for 2026-27 runs from £205 a week for a child aged 0 to 2 to £309 for a young person of 16 or 17; most add a fee for the carer.",
-    "Speak to your own borough and to two or three of the agencies above, and compare their training, support and pay before you decide."
+    "East London has no single fostering service: each borough approves its own carers, and the independent agencies shown above work across the area. In May 2024 six north-east London boroughs, Barking and Dagenham, Havering, Newham, Redbridge, Tower Hamlets and Waltham Forest, launched Local Community Fostering as a shared front door for first enquiries. Waltham Forest's privacy notice, updated in March 2026, still names all six, while Havering and Redbridge now describe a partnership of four (Havering, Redbridge, Tower Hamlets and Waltham Forest), so people in Newham or Barking and Dagenham may do best to contact their own borough first.",
+    "The need is large. At the launch the boroughs said more than 9,700 children in London needed a foster home, approved fostering households in the capital had fallen from 3,685 in 2014 to 2,560 by March 2023, and seven in ten people who approached a council dropped out before finishing.",
+    "In July 2026 Newham appealed for carers of Bangladeshi and Black African heritage, and for homes for babies and toddlers, teenagers, brothers and sisters, and children with disabilities or complex trauma. It offers a 24-hour advice line, and Ofsted judged its children's services Outstanding in all areas in January 2026. Redbridge's current page asks for applicants aged 21 or over, with no upper age limit and a spare room, says renters need their landlord's permission, and says a criminal record is not an automatic bar. Havering's pages list council tax relief, leisure access and a referral reward for carers.",
+    "Every London service must pay at least the national minimum: £205 to £309 a week by age for 2026-27, and £211 to £318 from 6 April 2027. Most add a fee for the carer, so compare your borough with two or three of the agencies above."
   ],
   "sources": [
     {
@@ -14,8 +13,24 @@
       "url": "https://www.havering.gov.uk/news/article/1365/fostering-change"
     },
     {
+      "title": "Tower Hamlets Council: fourteen local authorities pull together to launch new fostering service (24 May 2024)",
+      "url": "https://www.towerhamlets.gov.uk/News_events/2024/May/Fourteen-local-authorities-pull-together-to-launch-new-fostering-service.aspx"
+    },
+    {
+      "title": "Waltham Forest Council: Local Community Fostering privacy notice (updated 30 March 2026)",
+      "url": "https://www.walthamforest.gov.uk/council-and-elections/your-data-and-privacy/our-privacy-notices/local-community-fostering-privacy-notice"
+    },
+    {
       "title": "Havering Council: Havering welcomes government plans for more foster carers (5 February 2026)",
       "url": "https://www.havering.gov.uk/news/article/1696/havering-welcomes-government-plans-for-more-foster-carers"
+    },
+    {
+      "title": "Havering Council: fostering",
+      "url": "https://www.havering.gov.uk/steps2foster"
+    },
+    {
+      "title": "Redbridge Council: fostering",
+      "url": "https://www.redbridge.gov.uk/fosteringschools"
     },
     {
       "title": "Newham Council: Be the missing piece, foster in Newham (16 July 2026)",
@@ -30,36 +45,8 @@
       "url": "https://www.gov.uk/support-for-foster-carers/help-with-the-cost-of-fostering"
     },
     {
-      "title": "Fostering Today: fostering agencies in Barking and Dagenham",
-      "url": "https://fosteringtoday.com/fostering-agencies/barking-and-dagenham/"
-    },
-    {
-      "title": "Fostering Today: fostering agencies in Havering",
-      "url": "https://fosteringtoday.com/fostering-agencies/havering/"
-    },
-    {
-      "title": "Fostering Today: fostering agencies in Newham",
-      "url": "https://fosteringtoday.com/fostering-agencies/newham/"
-    },
-    {
-      "title": "Fostering Today: fostering agencies in Redbridge",
-      "url": "https://fosteringtoday.com/fostering-agencies/redbridge/"
-    },
-    {
-      "title": "Fostering Today: fostering agencies in Tower Hamlets",
-      "url": "https://fosteringtoday.com/fostering-agencies/tower-hamlets/"
-    },
-    {
-      "title": "Fostering Today: fostering agencies in Waltham Forest",
-      "url": "https://fosteringtoday.com/fostering-agencies/waltham-forest/"
-    },
-    {
       "title": "Fostering Today: fostering agencies in London",
       "url": "https://fosteringtoday.com/fostering-agencies/london/"
-    },
-    {
-      "title": "Redbridge Council: fostering (Local Community Fostering partners)",
-      "url": "https://www.redbridge.gov.uk/fosteringschools"
     }
   ]
 }

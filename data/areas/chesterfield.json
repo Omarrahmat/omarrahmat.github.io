@@ -1,18 +1,36 @@
 {
   "slug": "chesterfield",
-  "updatedOn": "2026-12-11",
+  "updatedOn": "2026-12-29",
   "paragraphs": [
-    "In Chesterfield, children's social care is the job of Derbyshire County Council, so the county's fostering service is the council option for people living in and around the town, alongside the independent agencies shown above. Derbyshire takes first enquiries through Foster for East Midlands, a regional partnership funded by the Department for Education that aims to place children with carers so they can stay in their own community.",
-    "In March 2026 the council set out to dispel common myths. You need to be over 21 and physically able to care for a child, and there is no upper age limit. Single people, renters, people in social housing and disabled people are not ruled out, and neither are people who work full time. You do not need to drive, though you do need reliable transport. Smokers and vapers can foster with some restrictions, and a minor or old conviction is not an automatic bar. A spare bedroom is ideal, although a baby under two would sleep in the carer's room.",
-    "Carers' stories published by the council in September 2026 show the range of the role, from looking after children up to the age of two to offering short breaks and caring for children for six to 18 months while longer-term plans are made. In July 2026 Derbyshire's cabinet agreed to join the national fostering hubs programme, which promises extra training, support groups and mentoring by experienced fostering families.",
-    "Every fostering service in England must pay at least the national minimum allowance. Outside London and the South East, for the year from 6 April 2026 that is £176 a week for a child aged 0 to 2, £182 for 3 to 4, £201 for 5 to 10, £227 for 11 to 15 and £267 for 16 to 17. Many services add a fee for the carer, so ask the county and two or three of the agencies above what they pay and how they support carers."
+    "Children's social care in Chesterfield is run by Derbyshire County Council, so the county's fostering service is the council route for people in and around the town, alongside the independent agencies shown above. Derbyshire takes first enquiries through Foster for East Midlands, a regional partnership funded by the Department for Education. Since its launch in March 2024 it has had almost 2,700 enquiries and approved 75 new fostering households. In July 2026 Derbyshire's cabinet agreed to join the government's End-to-End Fostering Hubs programme, under which the regional hub brings recruitment, assessment and approval together and promises extra training, support groups and mentoring from experienced fostering families.",
+    "Derbyshire's March 2026 myth-busting guide is clear on who can apply. You need to be over 21 and physically able to care for a child, with no upper age limit. Renters, people in social or housing association homes, single people, most disabled people and people in work are not ruled out. You do not need to drive, though reliable transport matters. Smokers and vapers can foster, with limits for children under five and some other placements, and a minor or old conviction is not an automatic bar. Ideally the child has a bedroom of their own, while babies up to two sleep in the carer's room.",
+    "Stories the council published in September 2026 show carers looking after babies and toddlers, offering short breaks, and caring for children for six to 18 months while longer-term plans are made. During Foster Care Fortnight in May 2026 the council said more carers are urgently needed so that children can stay close to their schools and friends.",
+    "Every service in England must pay at least the national minimum allowance. Outside London and the South East it is £176 to £267 a week by age for 2026-27, rising to £181 to £275 from 6 April 2027. Ask the county and two or three of the agencies above what they add and how they support carers."
   ],
   "sources": [
-    { "title": "Derbyshire County Council: dispelling myths, count yourself in to foster", "url": "https://www.derbyshire.gov.uk/council/news-events/news-updates/news/dispelling-myths---count-yourself-in-to-foster.aspx" },
-    { "title": "Derbyshire County Council: meet our foster carers and be inspired", "url": "https://www.derbyshire.gov.uk/council/news-events/news-updates/news/meet-our-foster-carers-and-be-inspired.aspx" },
-    { "title": "Derbyshire County Council: regional fostering partnership to be strengthened", "url": "https://www.derbyshire.gov.uk/council/news-events/news-updates/news/regional-fostering-partnership-to-be-strengthened.aspx" },
-    { "title": "Derbyshire County Council: Derbyshire celebrates Foster Care Fortnight 2026", "url": "https://www.derbyshire.gov.uk/council/news-events/news-updates/news/derbyshire-celebrates-foster-care-fortnight-2026.aspx" },
-    { "title": "GOV.UK: help with the cost of fostering", "url": "https://www.gov.uk/support-for-foster-carers/help-with-the-cost-of-fostering" },
-    { "title": "Fostering Today: fostering agencies in Derbyshire", "url": "https://fosteringtoday.com/fostering-agencies/derbyshire/" }
+    {
+      "title": "Derbyshire County Council: dispelling myths, count yourself in to foster (17 March 2026)",
+      "url": "https://www.derbyshire.gov.uk/council/news-events/news-updates/news/dispelling-myths---count-yourself-in-to-foster.aspx"
+    },
+    {
+      "title": "Derbyshire County Council: meet our foster carers and be inspired (4 September 2026)",
+      "url": "https://www.derbyshire.gov.uk/council/news-events/news-updates/news/meet-our-foster-carers-and-be-inspired.aspx"
+    },
+    {
+      "title": "Derbyshire County Council: regional fostering partnership to be strengthened (2 July 2026)",
+      "url": "https://www.derbyshire.gov.uk/council/news-events/news-updates/news/regional-fostering-partnership-to-be-strengthened.aspx"
+    },
+    {
+      "title": "Derbyshire County Council: Derbyshire celebrates Foster Care Fortnight 2026",
+      "url": "https://www.derbyshire.gov.uk/council/news-events/news-updates/news/derbyshire-celebrates-foster-care-fortnight-2026.aspx"
+    },
+    {
+      "title": "GOV.UK: help with the cost of fostering",
+      "url": "https://www.gov.uk/support-for-foster-carers/help-with-the-cost-of-fostering"
+    },
+    {
+      "title": "Fostering Today: fostering agencies in Derbyshire",
+      "url": "https://fosteringtoday.com/fostering-agencies/derbyshire/"
+    }
   ]
 }
