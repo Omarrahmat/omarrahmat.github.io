@@ -1,19 +1,40 @@
 {
   "slug": "dunstable",
-  "updatedOn": "2026-12-12",
+  "updatedOn": "2026-12-30",
   "paragraphs": [
-    "Dunstable Town Council looks after parks, allotments, markets, events, youth work and Priory House, and says it is completely independent of Central Bedfordshire Council. Fostering is not one of its services: children in care in and around Dunstable are looked after by Central Bedfordshire Council, whose own fostering service Ofsted has rated Good. The independent agencies shown above also approve carers who live in the town.",
-    "Central Bedfordshire says children come into its care every week and it needs more carers. It recruits alongside ten other councils through the Foster East partnership, which shares training and support for carers across the region.",
-    "To foster with the council you need a spare bedroom, to be over 21 and to live in or near Central Bedfordshire. There is no upper age limit. You can rent, as long as you have a secure tenancy of at least two years and your landlord agrees, and the council asks carers to drive and have use of a car (couples where only one partner drives can call to talk it through). Single people foster with the council, as do people with and without children of their own, and it says it would like to hear from the LGBTQ community. Whether you can keep working depends on the kind of fostering you choose; respite care is one option for people with jobs.",
-    "Carers are supported by social workers based in the same team as the children's social workers, with phone support around the clock, a yearly training programme, therapeutic support and foster carer mentors. Our Central Bedfordshire pay page shows a weekly allowance of £189 to £278 per child by age, plus a carer fee of £100 a week rising to £175 after two years; the council does not say which year these apply to, so check with its team. Speak to the council and to two or three of the agencies above before you decide, and see our Luton page if you live on that side of town."
+    "Dunstable sits in Central Bedfordshire, so children in care in the town are the responsibility of Central Bedfordshire Council. Its fostering service, rated Good by Ofsted, describes itself as not-for-profit, and when a child comes into care it looks to its own carers before independent agencies. The agencies shown above also approve carers who live in and around the town. The council recruits as part of Foster East, working with ten other councils.",
+    "To foster with the council you need a spare bedroom, to be over 21 and to live in or near Central Bedfordshire; there is no upper age limit, though you need to be in good health. Renting is fine with a secure tenancy of at least two years and your landlord's agreement. The council asks carers to drive and have a car, and couples where only one partner drives are asked to call to talk it through. You do not need a partner, LGBTQ applicants are welcome, pets are assessed and whether you can keep working depends on the type of fostering, with respite care one option for people in jobs.",
+    "Supervising social workers sit in the same team as the children's social workers, and carers have phone support day and night, a yearly training programme with local courses and e-learning, therapeutic support, peer mentors, social events and discounts on days out. Carers who transfer from an agency have their current fees and allowances matched for children already with them, 14 nights' paid respite a year and extra supervision in their first year.",
+    "Our Central Bedfordshire pay page sets out the council's weekly allowances and carer fee; check the current figures with the team on 0300 300 8181 or at one of its regular drop-ins. Speak to the council and two or three of the agencies above, and see our Luton page if you live on that side of town."
   ],
   "sources": [
-    { "title": "Dunstable Town Council: your council", "url": "https://www.dunstable.gov.uk/your-council" },
-    { "title": "Central Bedfordshire Council: fostering in Bedfordshire", "url": "https://www.centralbedfordshire.gov.uk/fostering-bedfordshire" },
-    { "title": "Central Bedfordshire Council: who can foster a child with us", "url": "https://www.centralbedfordshire.gov.uk/who-can-foster" },
-    { "title": "Central Bedfordshire Council: why foster with us?", "url": "https://www.centralbedfordshire.gov.uk/why-foster-with-us" },
-    { "title": "Central Bedfordshire Council: fostering myths", "url": "https://www.centralbedfordshire.gov.uk/foster-myths" },
-    { "title": "Fostering Today: Central Bedfordshire Council fostering allowances", "url": "https://fosteringtoday.com/fostering-allowance/central-bedfordshire/" },
-    { "title": "Fostering Today: fostering agencies in Luton", "url": "https://fosteringtoday.com/fostering-agencies/luton/" }
+    {
+      "title": "Central Bedfordshire Council: who can foster a child with us",
+      "url": "https://www.centralbedfordshire.gov.uk/who-can-foster"
+    },
+    {
+      "title": "Central Bedfordshire Council: fostering in Bedfordshire",
+      "url": "https://www.centralbedfordshire.gov.uk/fostering-bedfordshire"
+    },
+    {
+      "title": "Central Bedfordshire Council: why foster with us?",
+      "url": "https://www.centralbedfordshire.gov.uk/fostering-bedfordshire/fostering-why-foster-us"
+    },
+    {
+      "title": "Central Bedfordshire Council: benefits of transferring to us",
+      "url": "https://www.centralbedfordshire.gov.uk/transfer-to-us"
+    },
+    {
+      "title": "Central Bedfordshire Council: fostering myths",
+      "url": "https://www.centralbedfordshire.gov.uk/foster-myths"
+    },
+    {
+      "title": "Fostering Today: Central Bedfordshire Council fostering allowances",
+      "url": "https://fosteringtoday.com/fostering-allowance/central-bedfordshire/"
+    },
+    {
+      "title": "Fostering Today: fostering agencies in Luton",
+      "url": "https://fosteringtoday.com/fostering-agencies/luton/"
+    }
   ]
 }
