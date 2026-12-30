@@ -1,57 +1,22 @@
 {
   "slug": "oxford",
-  "updatedOn": "2026-12-20",
+  "updatedOn": "2026-12-30",
   "paragraphs": [
-    "Children in care from Oxford are looked after by Oxfordshire County Council, not the city council, so the county's fostering service and the independent agencies shown above are your choices. The council has its recruitment team in the city, at Knights Court, and support teams in Oxford, Banbury and Abingdon, so help is close by if you live here.",
-    "The council says about 500 Oxfordshire children are living in foster homes, with nearly 200 placed in a single year. Their average age is just under ten. It is looking for homes for teenagers, brothers and sisters, disabled children, babies and young people who have arrived in the country alone seeking asylum.",
-    "Carers with the council have a supervising social worker and can join a Mockingbird hub, where six to ten fostering households support each other. Perks include leisure discounts and Oxford United tickets. If you work for the council, you get five extra days of leave a year to foster. Its therapeutic programme, for children who need more intensive care, pays up to £30,576 a year for looking after an 11-year-old.",
-    "You need a spare room unless you are offering care to a child under two, and you can rent if your tenancy is stable. The assessment can take four to six months and includes a two-day or four-evening workshop, six written references and a fostering panel. The council holds a monthly online session at 12.30pm, though no dates were listed when we checked on 20 December 2026. Call 0300 131 2797 to ask for the next one.",
-    "Our Oxfordshire pay page explains that we could not find the council's current scale. Until 5 April 2027 every service here must pay at least the South East minimum: £195 a week for a child under three, up to £298 at 16 or 17. Ask each service what it adds in fees. Our Oxfordshire, Buckinghamshire and Thames Valley pages cover the places around the city."
+    "Children in care from Oxford are the responsibility of Oxfordshire County Council, not the city council, so your choice is between the county's fostering service and the independent agencies shown above. The county's recruitment team works from Knights Court in Oxford, and its 2023-24 statement of purpose describes three fostering teams, North, South and City, so the city has a team of its own.",
+    "The council says about 500 Oxfordshire children live in foster homes, with nearly 200 placed in a single year, and that their average age is just under ten. It also says many of the 250 children under 11 have had to move out of the county because there were not enough local carers, and that it urgently needs homes for 11 to 17-year-olds. Brothers and sisters, disabled children, babies, children from different cultural and faith backgrounds and young people seeking asylum alone are on its list too.",
+    "Oxfordshire was one of seven councils chosen in 2015 to pilot the Mockingbird model, and one of its first hubs served Oxford city; by 2023-24 four were running. In each, six to ten fostering households gather round an experienced hub carer. Carers also have a supervising social worker, experienced carers as coordinators from the moment they apply, the Oxfordshire Foster Care Association, Fostering Network membership, the Max Card and Oxford United tickets. The county is one of 20 councils in Local Authority Fostering South East.",
+    "You must be over 18, with no upper age limit, and you can be single or in a couple. Renting is fine with a stable tenancy. You need a spare room unless you are offering to care for a child under two. The statement of purpose aims to complete assessments within six months, with around eight home visits and a Skills to Foster course. The council runs a monthly one-hour online session at 12.30pm; call 0300 131 2797 for the next date.",
+    "Our Oxfordshire pay page explains that we could not find the council's current scale. The council quotes up to £30,576 a year for caring for an 11-year-old on its therapeutic programme. Every service must pay at least the South East minimum: £195 to £298 a week by age until 5 April 2027, then £201 to £307. Ask each service what it adds in fees, and see our Oxfordshire, Buckinghamshire and Thames Valley pages for places around the city."
   ],
   "sources": [
-    {
-      "title": "Support you will receive (Oxfordshire County Council)",
-      "url": "https://www.oxfordshire.gov.uk/residents/children-education-and-families/fostering/support"
-    },
-    {
-      "title": "Who you can foster (Oxfordshire County Council)",
-      "url": "https://www.oxfordshire.gov.uk/node/6973"
-    },
-    {
-      "title": "Fostering with Oxfordshire County Council",
-      "url": "https://www.oxfordshire.gov.uk/node/6972"
-    },
-    {
-      "title": "Fostering in Oxfordshire: who can foster and contact details",
-      "url": "https://www.oxfordshire.gov.uk/node/6977"
-    },
-    {
-      "title": "Fostering: what happens next (Oxfordshire County Council)",
-      "url": "https://oxfordshire.gov.uk/children-and-families/fostering/become-foster-carer/fostering-what-happens-next"
-    },
-    {
-      "title": "Find out more about fostering (Oxfordshire County Council)",
-      "url": "https://www.oxfordshire.gov.uk/children-and-families/fostering/find-out-more-about-fostering"
-    },
-    {
-      "title": "GOV.UK: help with the cost of fostering",
-      "url": "https://www.gov.uk/support-for-foster-carers/help-with-the-cost-of-fostering"
-    },
-    {
-      "title": "Oxfordshire foster carer allowances (Fostering Today)",
-      "url": "https://fosteringtoday.com/fostering-allowance/oxfordshire/"
-    },
-    {
-      "title": "Fostering Today: fostering agencies in Oxfordshire",
-      "url": "https://fosteringtoday.com/fostering-agencies/oxfordshire/"
-    },
-    {
-      "title": "Fostering Today: fostering agencies in Buckinghamshire",
-      "url": "https://fosteringtoday.com/fostering-agencies/buckinghamshire/"
-    },
-    {
-      "title": "Fostering Today: fostering agencies in Thames Valley",
-      "url": "https://fosteringtoday.com/fostering-agencies/thames-valley/"
-    }
+    { "title": "Oxfordshire County Council: Who you can foster", "url": "https://www.oxfordshire.gov.uk/node/6973" },
+    { "title": "Oxfordshire County Council: Support for foster carers", "url": "https://www.oxfordshire.gov.uk/residents/children-education-and-families/fostering/support" },
+    { "title": "Oxfordshire County Council: Fostering, what you get", "url": "https://www.oxfordshire.gov.uk/node/6972" },
+    { "title": "Oxfordshire County Council: Can I foster?", "url": "https://www.oxfordshire.gov.uk/node/6977" },
+    { "title": "Oxfordshire County Council: Find out more about fostering", "url": "https://www.oxfordshire.gov.uk/children-and-families/fostering/find-out-more-about-fostering" },
+    { "title": "Oxfordshire County Council: Fostering Service statement of purpose 2023-2024", "url": "https://oxfordshire.gov.uk/sites/default/files/file/fostering/Fostering%20-StatementofPurpose.pdf" },
+    { "title": "Oxfordshire County Council: Innovative foster care support scheme to expand (11 May 2017)", "url": "https://news.oxfordshire.gov.uk/innovative-foster-care-support-scheme-to-expand/" },
+    { "title": "GOV.UK: Help with the cost of fostering", "url": "https://www.gov.uk/support-for-foster-carers/help-with-the-cost-of-fostering" },
+    { "title": "Fostering Today: Oxfordshire foster carer pay", "url": "https://fosteringtoday.com/fostering-allowance/oxfordshire/" }
   ]
 }
