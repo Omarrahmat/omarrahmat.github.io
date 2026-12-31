@@ -1,33 +1,37 @@
 {
   "slug": "lewisham",
-  "updatedOn": "2026-12-21",
+  "updatedOn": "2026-12-31",
   "paragraphs": [
-    "Only a third of the children Lewisham looks after live in the borough. On 31 March 2025 that was 147 of 439 children, while 79 were more than 20 miles from home. The council's strategy for 2025 to 2028 aims to bring children closer: 32% were in a Lewisham foster home in April 2025, and it wants at least 40%.",
-    "Lewisham now recruits its carers through Foster South East London, a partnership it shares with Bexley, Bromley, Greenwich and Southwark. To meet the people behind it, visit the Fostering Hub at 45 Bromley Road in Catford, open to callers from 10am to noon on Mondays, Wednesdays and Fridays, or join an online information event, held every other Wednesday evening. The independent agencies shown above are the other way in: they recruit and support their own carers, whom councils can ask to take a child.",
-    "The council is urgently looking for people who can care for children with complex and developmental needs. It also needs homes for teenagers, for parents with babies and for groups of two to six brothers and sisters, and emergency carers for stays of up to seven days.",
-    "You can apply from the age of 21, with no upper limit, and you can rent if your landlord agrees in writing. Smokers cannot foster children under five. Approval can take up to eight months and includes the three-day Skills to Foster course. Afterwards you have a supervising social worker, a mentor, support groups and Fostering Network membership paid for you.",
-    "Lewisham gives £350 to £500 a week as its usual payment for a child, and up to £650 for complex needs, but the page is not dated and still quotes 2023/24 tax figures. Our Lewisham pay page therefore shows no current scale. Ask the council and a few of the agencies what they pay today. Our Southwark, Greenwich and Bromley pages cover the neighbouring boroughs."
+    "Only a third of the children Lewisham looks after live in the borough. The council's corporate parenting strategy for 2025 to 2028 counts 439 children in care on 31 March 2025: 147 of them (33%) were living in Lewisham, and 79 (18%) were more than 20 miles from home. It wants more of them in Lewisham foster homes, up from 32% in April 2025 to at least 40%, and fewer than 15% placed beyond 20 miles.",
+    "Lewisham now recruits through Foster South East London, a partnership of Bexley, Bromley, Greenwich, Lewisham and Southwark councils. You can drop in or book a time at the Fostering Hub, 45 Bromley Road in Catford, on Monday, Wednesday and Friday mornings, or join an online information session held every other Wednesday evening. The independent agencies shown above are the other route: each recruits, trains and supports its own carers, and councils ask them to take a child when they have no suitable home of their own.",
+    "The council says it is urgently looking for carers for children with complex and developmental needs. It also wants two-adult households for teenagers, people with large homes for groups of two to six brothers and sisters, and carers for a new parent and their baby.",
+    "You can apply from 21, with no upper age limit. You do not need to own your home, though renters need written permission from their landlord, and you need a spare bedroom for each child over five. Smokers cannot foster babies or children under five. Approval takes up to eight months and includes a three-day preparation course. Once approved you have a supervising social worker, a mentor who has fostered for longer, support groups (including ones for new carers, male carers and carers of teenagers) and Fostering Network membership paid by the council. An out-of-hours line runs on weekday evenings and weekend days, with the emergency duty social worker at other times.",
+    "The council's own pages give payment examples without saying which year they are for, so our Lewisham pay page shows no current scale; ask the council and the agencies what they would pay you today. No one in London may be paid less than the government minimum, which is £205 to £309 a week by age in 2026-27, rising to £211 to £318 from April 2027. For the other boroughs in the partnership, see our Southwark, Greenwich, Bromley and Bexley pages."
   ],
   "sources": [
     {
-      "title": "Fostering information events (Lewisham Council, December 2026)",
+      "title": "Corporate Parenting Strategy 2025-28 (Lewisham Council)",
+      "url": "https://lewisham.gov.uk/-/media/mayor-and-council/about-us/strategies/corporate-parenting-strategy-2025-28.pdf"
+    },
+    {
+      "title": "Fostering information events (Lewisham Council, published 15 December 2026)",
       "url": "https://lewisham.gov.uk/fosteringevents"
     },
     {
-      "title": "Fostering (Lewisham Council)",
-      "url": "https://lewisham.gov.uk/myservices/children-and-young-people-service/looking-after-someone-elses-child/fostering"
-    },
-    {
-      "title": "Fostering with us (Lewisham Council)",
-      "url": "https://lewisham.gov.uk/myservices/children-and-young-people-service/looking-after-someone-elses-child/fostering/why-choose-lewisham/why-foster-with-us"
+      "title": "Fostering with us (Lewisham Council, published 15 December 2026)",
+      "url": "https://lewisham.gov.uk/myservices/socialcare/children/fostering/why-choose-lewisham"
     },
     {
       "title": "Fostering: frequently asked questions (Lewisham Council)",
       "url": "https://lewisham.gov.uk/myservices/children-and-young-people-service/looking-after-someone-elses-child/fostering/frequently-asked-questions"
     },
     {
-      "title": "Corporate Parenting Strategy 2025-28 (Lewisham Council)",
-      "url": "https://lewisham.gov.uk/-/media/mayor-and-council/about-us/strategies/corporate-parenting-strategy-2025-28.pdf"
+      "title": "Launch of foster carer recruiters at revamped Fostering Hub in Catford (Lewisham Council)",
+      "url": "https://lewisham.gov.uk/articles/news/launch-of-foster-carer-recruiters-at-revamped-fostering-hub-in-catford"
+    },
+    {
+      "title": "Help with the cost of fostering: minimum weekly allowances (GOV.UK, updated 15 December 2026)",
+      "url": "https://www.gov.uk/support-for-foster-carers/help-with-the-cost-of-fostering"
     },
     {
       "title": "Fostering Today: Lewisham foster carer pay",
@@ -44,6 +48,10 @@
     {
       "title": "Fostering Today: fostering agencies in Bromley",
       "url": "https://fosteringtoday.com/fostering-agencies/bromley/"
+    },
+    {
+      "title": "Fostering Today: fostering agencies in Bexley",
+      "url": "https://fosteringtoday.com/fostering-agencies/bexley/"
     }
   ]
 }

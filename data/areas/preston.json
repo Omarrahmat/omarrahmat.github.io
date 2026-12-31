@@ -1,12 +1,12 @@
 {
   "slug": "preston",
-  "updatedOn": "2026-12-21",
+  "updatedOn": "2026-12-31",
   "paragraphs": [
-    "Preston is one of the places in Lancashire where a foster home is hardest to find. The county council's statement to fostering agencies, dated April 2025, names Preston, West Lancashire, Lancaster and Burnley as the areas with the most requests for hard-to-find homes, and says those four districts made up 69% of everything it asked agencies for in 2024/25. More than half of its requests were for children aged 11 and over; those aged 11 to 13 alone accounted for 27%.",
-    "There is no separate Preston council fostering service. Lancashire County Council is responsible for children in care from the city, and its fostering recruitment and assessment team works from County Hall. The independent services shown above approve and support their own carers and take children when councils ask them to. During Foster Care Fortnight in May 2026 the council said carers were urgently needed, above all for teenagers and for brothers and sisters who need to stay together. It makes a one-off payment when three or more siblings are placed together and have been fostered for two months.",
-    "The council's plan for where children in care live, approved in July 2025 and running to 2028, sets out to have more children living with foster families by strengthening its own service. Ofsted, which inspected in May 2026, said that service had been strengthened significantly since the last inspection, with many more people enquiring and being approved each year. It graded the council good for children in care and outstanding for care leavers, and said finding homes for children with complex needs remained a significant challenge.",
-    "You can apply to the council if you are over 21, have a spare room kept for fostering and have lived in the UK for the last six months. Smokers can care only for children aged five and over. It describes a journey of four to six months, with a three-day Skills to Foster course at County Hall, so the training is in the city itself. Approved carers have a social worker, a mentor, support groups and a phone line open day and night.",
-    "On pay, the council's website gives a weekly range for each child but not a table by age, so our Lancashire pay page has no full scale; ask what you would receive for the age you hope to foster. The government minimum that applies in Preston in 2026-27 is £176 to £267 a week by age. Our Lancashire, Chorley, Blackpool, Blackburn with Darwen and Lancaster pages show who else covers the area."
+    "Preston is one of the places in Lancashire where a foster home is hardest to find. The county council's statement to fostering agencies, dated April 2025, names Preston, West Lancashire, Lancaster and Burnley as the districts with the most requests for hard-to-find homes, together 69% of the homes it asked agencies for in 2024/25. More than half of those requests were for children aged 11 and over, 27% for children aged 11 to 13, and 14% for brothers and sisters. Only 11% of the children living with agency carers in March 2025 were aged eight or under.",
+    "There is no separate Preston council fostering service: Lancashire County Council looks after children in care from the city, and the independent services shown above approve and support their own carers and take children when the council asks. During Foster Care Fortnight in May 2026 the council said it most needed carers for teenagers and for brothers and sisters who need to stay together. When three or more siblings are matched and placed together, it makes a one-off payment once they have been fostered for two months.",
+    "Much of the council's fostering happens in the city itself. Its three-day Skills to Foster course is held at County Hall in Preston, and its last in-person information evening of 2026 was there too, in October; online evenings run through the year, and the events page is updated when new dates are set.",
+    "To apply to the council you need to be over 21, have lived in the UK for the last six months and have a spare room for the child alone. Smokers can care only for children aged five and over. The council describes a journey of four to six months, with at least six home visits and the checks paid for. Approved carers have their own social worker, a mentor through the first year, support groups, therapeutic advice and a telephone advice line open day and night.",
+    "On pay, the council's money page gives a weekly range for each child from 1 April 2026 but no table by age, so our Lancashire pay page has no full scale; ask what you would receive for the age you hope to foster. The government minimum that applies in Preston is £176 to £267 a week by age in 2026-27 and £181 to £275 from April 2027. Our Lancashire, Chorley, Blackpool, Blackburn with Darwen and Lancaster pages show who else covers the area."
   ],
   "sources": [
     {
@@ -14,31 +14,27 @@
       "url": "https://www.lancashire.gov.uk/council/strategies-policies-plans/children-education-and-families/agency-foster-care-market-position-statement"
     },
     {
-      "title": "Fostering Statement of Purpose 2023-26 (Lancashire County Council)",
-      "url": "https://www.lancashire.gov.uk/council/strategies-policies-plans/children-education-and-families/fostering-statement-of-purpose-2023-26"
-    },
-    {
       "title": "Foster Care Fortnight 2026 (Lancashire County Council)",
       "url": "https://lancashire.gov.uk/fostering/information-and-events/foster-care-fortnight/"
     },
     {
-      "title": "Foster carer allowances and rewards (Lancashire County Council)",
-      "url": "https://www.lancashire.gov.uk/fostering/foster-for-lancashire/benefits-and-support/money/foster-carer-allowances-and-rewards/"
+      "title": "Foster siblings (Lancashire County Council)",
+      "url": "https://lancashire.gov.uk/fostering/types-of-fostering/foster-siblings/"
     },
     {
-      "title": "New plan approved for improving homes for children in care in Lancashire (Lancashire County Council, 11 July 2025)",
-      "url": "https://news.lancashire.gov.uk/news/new-plan-approved-for-improving-homes-for-children-in-care-in-lancashire"
-    },
-    {
-      "title": "Inspection of Lancashire local authority children's services, 11 to 22 May 2026 (Ofsted)",
-      "url": "https://files.ofsted.gov.uk/v1/file/50309857"
+      "title": "Information and events (Lancashire County Council)",
+      "url": "https://lancashire.gov.uk/fostering/information-and-events/"
     },
     {
       "title": "Fostering information pack (Lancashire County Council)",
       "url": "https://www.lancashire.gov.uk/media/969509/10576-fostering-info-packa4_25.pdf"
     },
     {
-      "title": "Help with the cost of fostering: minimum weekly allowances (GOV.UK)",
+      "title": "Money: benefits and support for foster carers (Lancashire County Council)",
+      "url": "https://lancashire.gov.uk/fostering/foster-for-lancashire/benefits-and-support/money/"
+    },
+    {
+      "title": "Help with the cost of fostering: minimum weekly allowances (GOV.UK, updated 15 December 2026)",
       "url": "https://www.gov.uk/support-for-foster-carers/help-with-the-cost-of-fostering"
     },
     {
