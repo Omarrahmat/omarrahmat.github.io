@@ -1,53 +1,45 @@
 {
   "slug": "enfield",
-  "updatedOn": "2026-12-21",
+  "updatedOn": "2026-12-31",
   "paragraphs": [
-    "There are two routes into fostering in Enfield: the council, or an independent agency that covers the borough. The services shown above include both. With the council you look after Enfield's own children and work with its social workers. With an agency, the agency approves, trains and supervises you, and councils come to it when they need a home for a child.",
-    "The council's route changed in autumn 2026. Recruitment for Enfield, Barnet, Camden, Hackney, Haringey and Islington now runs through one service, Foster North London, hosted by Camden. It answers first questions and checks whether you are eligible, on 020 7974 0125. The six boroughs have worked together on fostering since 2012.",
-    "Local homes are the point of it. In July 2026 the cabinet member for children's services, Chris Dey, said that without foster carers children may be placed far from the borough, their friends and their support network, and that the council is always looking for more. Its fostering statement of purpose for 2024 to 2027 makes carers who live in or close to Enfield a priority. The council needs homes for babies and under-twos, disabled children, brothers and sisters together, teenagers, young parents, and 10 to 17-year-olds on remand. When Ofsted last inspected, in July 2024, it judged children's services good overall and the experiences of children in care outstanding, and noted a successful recruitment strategy but still a shortage of carers.",
-    "Enfield welcomes enquiries from UK residents over 21, single or in a couple, with a reasonably sized spare room: space for a bed, wardrobe, chest of drawers and a desk. Expect security, medical and reference checks, a Skills to Foster course, then about eight home meetings over four to five months before a panel. If you already foster for an agency or another council, you have the right to move.",
-    "The council says its allowances can amount to over £500 a week, and explains the breakdown during assessment. They are made up of a maintenance allowance in five age bands and a skills fee, with extra for birthdays, festivities and holidays. It does not publish a current scale, as our Enfield pay page explains, so compare figures with two or three of the services above. Council carers also have a named supervising social worker, a 24-hour emergency team, a psychologist and the Enfield Fostering Association. For places nearby, see Barnet, Haringey, Waltham Forest, Hertfordshire and London."
+    "Searching for a fostering agency in Enfield usually means choosing between two routes: the council's own fostering service, or an independent agency that covers the borough. The services shown above include both. With the council you care for Enfield's own children alongside its social workers; with an agency, the agency approves, trains and supervises you, and councils turn to it when they need a home for a child.",
+    "The council's front door has moved. Recruitment for Barnet, Camden, Enfield, Hackney, Haringey and Islington now runs through the North London Fostering Hub, Foster North London, on 020 7974 0125. The six boroughs already share a fostering and permanence consortium, which runs the four-day Skills to Foster preparation course. Enfield's statement of purpose for 2024 to 2027 says carers who live in or close to the borough remain a priority, so that children can stay near school and family.",
+    "The children who most need homes are babies and under-twos, disabled children, including those with autism or complex health needs, brothers and sisters, who the council says must be placed together, teenagers, and young parents who need a carer for themselves and their baby. Ofsted's area page currently gives 376 children looked after in Enfield. At the council's last full inspection, in July 2024, children's services were judged good overall and the experience of children in care outstanding.",
+    "The council welcomes enquiries from UK residents over 21, single or in a couple, including unmarried couples in long-term relationships. You need a spare room with space for a bed, wardrobe, chest of drawers and desk. After checks, references and the preparation course, the second stage is seven to ten home visits over about four months before panel.",
+    "Council carers receive a maintenance allowance for the child in five age bands and a fee linked to training, with extra for birthdays, festivals and holidays. The council says this can come to over £500 a week but does not state a year, so our Enfield pay page says we could not find a current scale. The legal floor in London for 2026-27 is £205 to £309 a week by age. Support includes a supervising social worker, a 24-hour emergency duty team, a psychologist and therapeutic group, and the carer-run Enfield Fostering Association. Nearby, see our Barnet, Haringey, Waltham Forest, Hertfordshire and London pages."
   ],
   "sources": [
     {
-      "title": "Foster North London (Enfield Council)",
-      "url": "https://www.enfield.gov.uk/fostering/what-is-fostering/foster-north-london"
-    },
-    {
-      "title": "Camden chosen to host new North London Fostering Hub (Camden Council)",
-      "url": "https://fostering.camden.gov.uk/fostering-news-events-stories/north-london-fostering-hub/"
-    },
-    {
-      "title": "Long-term foster carers celebrated for their 102 years of combined dedication (Enfield Council, 7 July 2026)",
-      "url": "https://www.enfield.gov.uk/news-and-events/2026/07/long-term-foster-carers-celebrated-for-their-102-years-of-combined-dedication"
-    },
-    {
-      "title": "Fostering Statement of Purpose 2024-27 (Enfield Council)",
-      "url": "https://www.enfield.gov.uk/__data/assets/pdf_file/0027/53973/Fostering-Statement-of-Purpose-2024-27.pdf"
-    },
-    {
-      "title": "Inspection of Enfield local authority children's services, 22 to 26 July 2024 (Ofsted)",
-      "url": "https://files.ofsted.gov.uk/v1/file/50256007"
-    },
-    {
       "title": "Children who need fostering (Enfield Council)",
       "url": "https://www.enfield.gov.uk/fostering/what-is-fostering/children-who-need-fostering"
-    },
-    {
-      "title": "Becoming a foster carer (Enfield Council)",
-      "url": "https://www.enfield.gov.uk/fostering/what-is-fostering/becoming-a-foster-carer"
     },
     {
       "title": "Why foster with Enfield Council",
       "url": "https://www.enfield.gov.uk/fostering/what-is-fostering/why-foster-with-enfield-council"
     },
     {
-      "title": "Financial assistance when fostering (Enfield Council)",
-      "url": "https://www.enfield.gov.uk/fostering/what-is-fostering/financial-assistance-when-fostering"
+      "title": "Supporting foster carers (Enfield Council)",
+      "url": "https://www.enfield.gov.uk/fostering/what-is-fostering/fostering-support-and-events"
     },
     {
-      "title": "Fostering support and events (Enfield Council)",
-      "url": "https://www.enfield.gov.uk/fostering/what-is-fostering/fostering-support-and-events"
+      "title": "Fostering (Enfield Council)",
+      "url": "https://enfield.gov.uk/fostering"
+    },
+    {
+      "title": "Fostering Statement of Purpose 2024-27 (Enfield Council)",
+      "url": "https://www.enfield.gov.uk/__data/assets/pdf_file/0027/53973/Fostering-Statement-of-Purpose-2024-27.pdf"
+    },
+    {
+      "title": "Enfield: children looked after and inspections (Ofsted: explore an area)",
+      "url": "https://explore.ofsted.gov.uk/local-authorities/E09000010/"
+    },
+    {
+      "title": "Ofsted inspection confirms good service for Enfield's children and families (Enfield Council, September 2024)",
+      "url": "https://www.enfield.gov.uk/news-and-events/2024/09/ofsted-inspection-confirms-good-service-for-enfields-children-and-families"
+    },
+    {
+      "title": "Help with the cost of fostering: minimum weekly allowances (GOV.UK)",
+      "url": "https://www.gov.uk/support-for-foster-carers/help-with-the-cost-of-fostering"
     },
     {
       "title": "Enfield foster carer allowance (Fostering Today)",
