@@ -1,20 +1,57 @@
 {
   "slug": "wolverhampton",
-  "updatedOn": "2026-12-22",
+  "updatedOn": "2027-01-01",
   "paragraphs": [
-    "City of Wolverhampton Council recruits and supports its own carers through Fostering for Wolverhampton, and the agencies shown above also list the city among the places they cover. On 18 June 2026 the council published the result of Ofsted's short inspection that January: its children's services remain good overall, and the experiences and progress of children in care and of care leavers were judged outstanding. The council says children who come into its care benefit from well matched placements, backed by significant and sustained investment.",
-    "The council keeps looking for new carers across the city. In January 2026 its team held drop-ins at the Wulfrun Centre and the Mander Centre, with an online session on the assessment, training and financial support. In May 2026, for Foster Care Fortnight, it took the message from the Wulfrun Centre to Bilston Indoor Market and other local venues, alongside online information sessions.",
-    "You do not need to be married, own your home or have children of your own; the council says what matters most is giving a child a safe, nurturing home. New foster parents get intensive support for their first six weeks and monthly visits from a supervising social worker after that, guidance around the clock, a buddy who already fosters, and a regular, tax-exempt fee and allowance. Our Wolverhampton pay page explains that we could not find the council's current published rates, so ask for them when you enquire, on 01902 551133 or through fosteringforwolverhampton.com.",
-    "Wolverhampton is one of four Black Country councils, with Dudley, Sandwell and Walsall, chosen by the government for one of four new regional fostering hubs in England. The hub is meant to give anyone thinking about fostering a single point of contact, and to offer training, advice and support to carers already fostering for the four councils.",
-    "Fostering for the council means caring for Wolverhampton's own children with the team that plans for them; an agency recruits, trains and supervises its own carers and offers homes to councils across the region. If you live near the city's edge, the Dudley, Walsall, Sandwell, Birmingham, West Midlands and Staffordshire pages may help too. Speak to the council and two or three of the services above before you choose."
+    "City of Wolverhampton Council recruits and supports its own carers through Fostering for Wolverhampton, and the agencies shown above also list the city among the places they cover. On 18 June 2026 the council published the result of Ofsted's short inspection that January: its children's services remain good overall, and the experiences and progress of children in care and care leavers were judged outstanding. Inspectors found that most children in care benefit from well matched placements, and named placement stability among the service's achievements.",
+    "The council wants more carers from every community. When a Wolverhampton foster parent was made an MBE in June 2026, the council said a more diverse group of foster parents is key to meeting local children's needs, because children benefit from carers who reflect their cultural backgrounds, and that it wants children to be able to stay in the city. Its team runs drop-ins through the year, at the Wulfrun and Mander Centres in January 2026 and at Bilston Indoor Market and other venues for Foster Care Fortnight in May, with online information sessions alongside.",
+    "You need to be at least 21, live within 20 miles of Wolverhampton and have a spare bedroom; you do not need to be married, own your home or have children of your own. New foster parents get intensive support for their first six weeks, then monthly visits from a supervising social worker, advice around the clock, a buddy who already fosters, and a regular, tax-exempt fee and allowance. Our Wolverhampton pay page explains that we could not find the council's current published rates, so ask for them on 01902 551133 or through fosteringforwolverhampton.com.",
+    "The service also looks after its carers as a community. It holds a yearly wellbeing conference, a kinship care tea party for family and friends carers, the For the Love of Fostering Awards at Molineux each December, and a Christmas party there in December 2025 that more than 160 foster families attended.",
+    "Wolverhampton is one of four Black Country councils, with Dudley, Sandwell and Walsall, chosen for one of England's new regional fostering hubs, meant to give anyone thinking about fostering a single point of contact. If you live near the city's edge, the Dudley, Walsall, Sandwell, Birmingham, West Midlands and Staffordshire pages may help. Speak to the council and two or three of the services above before you choose."
   ],
   "sources": [
-    { "title": "Children's social care services rated good by Ofsted (City of Wolverhampton Council, 18 June 2026)", "url": "https://www.wolverhampton.gov.uk/news/childrens-social-care-services-rated-good-ofsted" },
-    { "title": "Fostering for Wolverhampton meets residents at January fostering events (City of Wolverhampton Council, 20 January 2026)", "url": "https://www.wolverhampton.gov.uk/news/fostering-wolverhampton-meets-residents-january-fostering-events" },
-    { "title": "Wolverhampton celebrates fostering (City of Wolverhampton Council, 12 May 2026)", "url": "https://www.wolverhampton.gov.uk/news/wolverhampton-celebrates-fostering" },
-    { "title": "Change a child's life with Fostering for Wolverhampton (City of Wolverhampton Council, 4 September 2025)", "url": "https://www.wolverhampton.gov.uk/news/change-childs-life-fostering-wolverhampton-0" },
-    { "title": "Fostering and adoption (City of Wolverhampton Council)", "url": "https://wolverhampton.gov.uk/health-and-social-care/children-social-care/fostering-and-adoption" },
-    { "title": "Black Country councils unite to establish regional fostering hub (Sandwell Children's Trust)", "url": "https://www.sandwellchildrenstrust.org/?p=64391" },
-    { "title": "Wolverhampton foster carer allowance (Fostering Today)", "url": "https://fosteringtoday.com/fostering-allowance/wolverhampton/" }
+    {
+      "title": "Children's social care services rated good by Ofsted (City of Wolverhampton Council, 18 June 2026)",
+      "url": "https://www.wolverhampton.gov.uk/news/childrens-social-care-services-rated-good-ofsted"
+    },
+    {
+      "title": "Wolverhampton foster parent awarded MBE as city calls for more local families (City of Wolverhampton Council, 19 June 2026)",
+      "url": "https://www.wolverhampton.gov.uk/news/wolverhampton-foster-parent-awarded-mbe-city-calls-more-local-families"
+    },
+    {
+      "title": "Fostering for Wolverhampton meets residents at January fostering events (City of Wolverhampton Council, 20 January 2026)",
+      "url": "https://www.wolverhampton.gov.uk/news/fostering-wolverhampton-meets-residents-january-fostering-events"
+    },
+    {
+      "title": "Wolverhampton celebrates fostering (City of Wolverhampton Council, 12 May 2026)",
+      "url": "https://www.wolverhampton.gov.uk/news/wolverhampton-celebrates-fostering"
+    },
+    {
+      "title": "Wolverhampton honours its foster parents at heartfelt awards celebration (City of Wolverhampton Council, 17 December 2025)",
+      "url": "https://www.wolverhampton.gov.uk/news/wolverhampton-honours-its-foster-parents-heartfelt-awards-celebration"
+    },
+    {
+      "title": "Change a child's life with Fostering for Wolverhampton (City of Wolverhampton Council, 4 September 2025)",
+      "url": "https://www.wolverhampton.gov.uk/news/change-childs-life-fostering-wolverhampton-0"
+    },
+    {
+      "title": "Fostering for Wolverhampton hosts annual conference (City of Wolverhampton Council, 8 July 2025)",
+      "url": "https://www.wolverhampton.gov.uk/news/fostering-wolverhampton-hosts-annual-conference"
+    },
+    {
+      "title": "Wolverhampton celebrates kinship care at heartfelt event (City of Wolverhampton Council, 9 October 2025)",
+      "url": "https://www.wolverhampton.gov.uk/news/wolverhampton-celebrates-kinship-care-heartfelt-event"
+    },
+    {
+      "title": "Fostering Christmas celebration delivered with community support (City of Wolverhampton Council, 18 December 2025)",
+      "url": "https://www.wolverhampton.gov.uk/news/fostering-christmas-celebration-delivered-community-support"
+    },
+    {
+      "title": "Black Country councils unite to establish regional fostering hub (Sandwell Children's Trust)",
+      "url": "https://www.sandwellchildrenstrust.org/?p=64391"
+    },
+    {
+      "title": "Wolverhampton foster carer allowance (Fostering Today)",
+      "url": "https://fosteringtoday.com/fostering-allowance/wolverhampton/"
+    }
   ]
 }
