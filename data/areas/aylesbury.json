@@ -1,57 +1,41 @@
 {
   "slug": "aylesbury",
-  "updatedOn": "2026-12-17",
+  "updatedOn": "2027-01-02",
   "paragraphs": [
-    "Aylesbury is the county town of Buckinghamshire, and children in care from the town are looked after by carers approved by Buckinghamshire Council and by the agencies shown above. The council says more than 500 children in the county need a caring home. In May 2026 it said many more of those in its care would benefit from living with a foster family.",
-    "It is keen to hear from people who could care for children with more complex needs. An appeal for therapeutic foster carers in April 2026 was aimed at those who have worked in health, education, special needs, emergency services, youth justice or similar fields, and promised extra training, closer support and higher allowances.",
-    "Several of the extras the council gives its carers are easy to use from Aylesbury. They include gym membership at participating leisure centres, with Aqua Vale in the town on the list, theatre vouchers that can be spent at the Waterside, free Carousel bus travel, and free parking in council car parks, for which carers fill in a short survey every three months. There are also allowances towards holidays. Since April 2026 the council tax refund has been worked out in line with the days a child was with you during the year, so ask what that would mean for your household.",
-    "The council's next information evenings are online on 6 January 2027 and in person on 3 February, from 6.30pm to 8.30pm at a venue still to be confirmed. More online sessions follow on 10 March and 14 April. You can book on its fostering website or ring 01296 674 973, Monday to Friday, 9am to 5pm.",
-    "Our Buckinghamshire pay page explains what we could and could not find about the council's current rates. Agencies set their own fees and support, so talk to two or three of those above as well. If you live towards the edge of the county, our High Wycombe, Milton Keynes and Oxfordshire pages may also help."
+    "Aylesbury is Buckinghamshire's county town, and children in care from here are looked after by carers approved by Buckinghamshire Council, whose service is called Foster with Bucks, and by the agencies shown above. The council says it has more than 500 children in care and is looking for more local foster carers.",
+    "Many of them are older. The council's homes strategy for 2026 to 2030 says there are too few foster carers for teenagers, for brothers and sisters who need to stay together, and for children whose behaviour is complex. It also notes that 45% of the children in its care are from ethnic groups other than white British, compared with 35% of all under-18s in the county, so carers from a range of backgrounds are welcome.",
+    "Fostering can fit around a job. The council launched its Fostering Friendly scheme for local businesses with a brunch in Aylesbury in January 2026, saying nearly 40% of its carers also work. Employers who join get a welcome pack, newsletters and a mention on the council's fostering website.",
+    "The council celebrates its carers each year. At its annual awards at Weston Turville Golf Club, near the town, prizes went to newcomers, short-break carers and family and friends carers, and long-service awards marked five, ten and 15 years. A cabinet member said the council's package of perks for carers was worth over £13,000.",
+    "The next information evenings are online on 6 January, 10 March and 14 April 2027, from 7pm to 8.30pm, with an in-person evening in High Wycombe on 3 February and another on 12 May at a venue still to be confirmed. Book on the council's fostering website or ring 01296 674 973, Monday to Friday, 9am to 5pm. Agencies set their own fees and support, so talk to two or three of those above as well. Our Buckinghamshire page has more on the council's rules and support, and our Buckinghamshire pay page explains what we found about its rates."
   ],
   "sources": [
     {
-      "title": "Foster with Bucks: home page",
-      "url": "https://fostering.buckinghamshire.gov.uk"
+      "title": "Annual Fostering Awards celebrate dedicated Bucks foster carers (Buckinghamshire Council)",
+      "url": "https://www.buckinghamshire.gov.uk/news/annual-fostering-awards-celebrate-dedicated-bucks-foster-carers"
     },
     {
-      "title": "Foster with Bucks: perks for our foster carers",
-      "url": "https://fostering.buckinghamshire.gov.uk/perks-for-our-foster-carers"
+      "title": "Placement and homes strategy 2026 to 2030: needs and sufficiency challenges (Buckinghamshire Council)",
+      "url": "https://www.buckinghamshire.gov.uk/care-children-and-families/childrens-services-strategies/placement-homes-strategy-for-children-and-young-people-2026-to-2030/understanding-our-needs-and-sufficiency-challenges/"
     },
     {
-      "title": "Foster with Bucks: terms and conditions for perks",
-      "url": "https://fostering.buckinghamshire.gov.uk/perks-terms"
+      "title": "Buckinghamshire businesses invited to join Fostering Friendly initiative (Buckinghamshire Council, 9 January 2026)",
+      "url": "https://www.buckinghamshire.gov.uk/news/buckinghamshire-businesses-invited-to-join-fostering-friendly-initiative"
     },
     {
-      "title": "Foster with Bucks: book a fostering event",
+      "title": "Fostering information events (Foster with Bucks)",
+      "url": "https://fostering.buckinghamshire.gov.uk/fostering-information-events"
+    },
+    {
+      "title": "Book a fostering event (Foster with Bucks)",
       "url": "https://fostering.buckinghamshire.gov.uk/book-a-fostering-event"
     },
     {
-      "title": "Buckinghamshire Council: therapeutic foster carers (17 April 2026)",
-      "url": "https://www.buckinghamshire.gov.uk/news/could-you-become-a-therapeutic-foster-carer-and-help-some-of-buckinghamshires-most-vulnerable-children/"
-    },
-    {
-      "title": "Buckinghamshire Council: Foster Care Fortnight (14 May 2026)",
-      "url": "https://www.buckinghamshire.gov.uk/news/buckinghamshire-council-urges-residents-to-consider-fostering-during-foster-care-fortnight/"
-    },
-    {
-      "title": "Fostering Today: Buckinghamshire Council foster carer pay",
+      "title": "Buckinghamshire foster carer pay (Fostering Today)",
       "url": "https://fosteringtoday.com/fostering-allowance/buckinghamshire/"
     },
     {
       "title": "Fostering Today: fostering agencies in Buckinghamshire",
       "url": "https://fosteringtoday.com/fostering-agencies/buckinghamshire/"
-    },
-    {
-      "title": "Fostering Today: fostering agencies in High Wycombe",
-      "url": "https://fosteringtoday.com/fostering-agencies/high-wycombe/"
-    },
-    {
-      "title": "Fostering Today: fostering agencies in Milton Keynes",
-      "url": "https://fosteringtoday.com/fostering-agencies/milton-keynes/"
-    },
-    {
-      "title": "Fostering Today: fostering agencies in Oxfordshire",
-      "url": "https://fosteringtoday.com/fostering-agencies/oxfordshire/"
     }
   ]
 }
