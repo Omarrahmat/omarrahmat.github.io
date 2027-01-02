@@ -1,12 +1,12 @@
 {
   "slug": "newcastle",
-  "updatedOn": "2026-12-22",
+  "updatedOn": "2027-01-02",
   "paragraphs": [
-    "If you live in Newcastle upon Tyne, you can foster for Newcastle City Council or for one of the independent agencies shown above. The council is one of twelve North East councils in the regional partnership Foster with North East, and first enquiries can go to its freephone line, 0800 917 7771, or through the partnership's website.",
-    "The council's plan for children in care for 2024 to 2027 says 635 children were in its care at 31 March 2023, down from 670 a year earlier. 76% of them lived in foster homes, and 56% were placed inside the city's boundary. The plan says the need for placements continues to outstrip supply, and that carers are hardest to find for older children and teenagers, with further need for children with disabilities and young people seeking asylum aged 16 and over. When Ofsted last inspected the council's children's services in full, at the end of 2021, it judged them good overall and good for children in care, and found that most children lived locally with Newcastle foster carers.",
-    "Our Newcastle pay page sets out the council's rates. A mainstream carer receives a weekly allowance for the child, from £182 for under-fives to £267 for those aged 16 and over, plus a fee, so £288.65 to £426.98 a week for one child. Higher fees apply for complex needs and for a third tier of care, Build a Future and parent and child placements pay £760 a week, and Change a Future pays £1,015. Change a Future, which follows on from Build a Future, was set up to give a family home to young people who would otherwise live in secure or residential units, and it looks for carers with experience of working with vulnerable children or adults.",
-    "Council carers have a supervising social worker, a duty team to call day or night, a placements team, resource workers and a team of therapeutic professionals, with a training programme, support sessions and a calendar of activities. The council also runs the Mockingbird programme of carer support and a buddy mentor scheme.",
-    "A council approves carers for its own children; an agency approves and supports you itself. Ask the council and two or three of the services above how they would support you. Nearby, see our pages for Gateshead, North Tyneside, Northumberland, Sunderland and Tyne and Wear."
+    "If you live in Newcastle upon Tyne, you can foster for Newcastle City Council or for one of the independent agencies shown above. The council recruits carers living within 50 miles of the city through Foster with North East, its partnership with eleven other councils in the region, and first enquiries go to the freephone line, 0800 917 7771.",
+    "The council's children in care sufficiency statement for 2024 to 2027 counted 635 children in its care at 31 March 2023, down from 670 a year earlier, a rate of 101.8 for every 10,000 children against 70 across England. 76% lived in foster households and 56% were placed inside the city's boundary. The statement says the need for placements continues to outstrip supply, that carers are harder to find for older children, that the supply of carers is not keeping pace with the number of young people seeking asylum, most of them over 16, and that the council will keep recruiting carers with the skills to look after disabled children.",
+    "To apply you need to be over 21. The route has six steps, from enquiry and a home visit to an invitation to apply, an assessment of four to six months that includes the Skills to Foster course, an independent panel and a decision by the agency decision maker. Council carers have a supervising social worker, a duty team to call day or night, a placements team, resource workers and a team of therapeutic professionals, with a training programme, support sessions led by a team manager and a calendar of activities. The North East was the first region in the UK to sign up fully to the Mockingbird programme; Newcastle's first group, launched in March 2023, linked eight fostering families to an experienced hub carer. There is also a buddy mentor scheme.",
+    "Our Newcastle pay page sets out the council's rates: a mainstream carer receives £288.65 to £426.98 a week for one child, allowance and fee together, depending on age. Fees are higher for complex needs and for a third tier of care, Build a Future and parent and child placements pay £760 a week, and Change a Future pays £1,015.",
+    "A council approves carers for its own children; an agency approves and supports you itself and cares for children placed by councils, Newcastle among them. Ask the council and two or three of the services above how they would support you. Nearby, see our pages for Gateshead, North Tyneside, Northumberland, Sunderland and Tyne and Wear."
   ],
   "sources": [
     {
@@ -14,12 +14,24 @@
       "url": "https://new.newcastle.gov.uk/fostering/get-touch"
     },
     {
-      "title": "Children in care sufficiency strategy 2024-2027 (Newcastle City Council)",
+      "title": "Could you foster? (Newcastle City Council)",
+      "url": "https://new.newcastle.gov.uk/fostering"
+    },
+    {
+      "title": "Children in Care Sufficiency Statement 2024-2027 (Newcastle City Council)",
       "url": "https://www.newcastle.gov.uk/sites/default/files/Services/Care%20and%20Support/Sufficiency%20strategy%202023%20-%202027.pdf"
     },
     {
-      "title": "Inspection of Newcastle local authority children's services, 29 November to 10 December 2021 (Ofsted)",
-      "url": "https://files.ofsted.gov.uk/v1/file/50176758"
+      "title": "The fostering process (Newcastle City Council)",
+      "url": "https://new.newcastle.gov.uk/fostering/about-fostering/fostering-process"
+    },
+    {
+      "title": "Benefits of fostering for Newcastle (Newcastle City Council)",
+      "url": "https://new.newcastle.gov.uk/fostering/benefits-fostering-newcastle"
+    },
+    {
+      "title": "Newcastle's fostering team launch innovative programme to support carers (Newcastle City Council, 8 March 2023)",
+      "url": "https://www.newcastle.gov.uk/citylife-news/community/newcastles-fostering-team-launch-innovative-programme-support-carers"
     },
     {
       "title": "Fees and allowances (Newcastle City Council)",
@@ -28,14 +40,6 @@
     {
       "title": "Newcastle foster carer allowance (Fostering Today)",
       "url": "https://fosteringtoday.com/fostering-allowance/newcastle/"
-    },
-    {
-      "title": "Change a Future foster carer (Newcastle City Council)",
-      "url": "https://newcastle.gov.uk/services/jobs-and-careers/change-future-foster-carer"
-    },
-    {
-      "title": "Benefits of fostering for Newcastle (Newcastle City Council)",
-      "url": "https://new.newcastle.gov.uk/fostering/benefits-fostering-newcastle"
     },
     {
       "title": "Fostering Today: fostering agencies in Gateshead",
