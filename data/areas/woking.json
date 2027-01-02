@@ -1,53 +1,23 @@
 {
   "slug": "woking",
-  "updatedOn": "2026-12-16",
+  "updatedOn": "2027-01-02",
   "paragraphs": [
-    "Fostering in Woking is about to change hands. Surrey County Council runs the service until 31 March 2027. On 1 April 2027 a new West Surrey Council takes over, covering Woking, Guildford, Waverley, Runnymede, Spelthorne and Surrey Heath, and fostering is among the services it will deliver. If you apply to the council now, ask who your social worker will be after that date and whether anything about your assessment or pay will alter. The independent agencies shown above are separate organisations and approve their own carers.",
-    "The council does come to the town. In November and December 2026 it scheduled afternoon drop-ins at Victoria Gate on Chobham Road, one about supported lodgings and one about short breaks. Its events page also lists online question sessions with carers, and a drop-in at St George's Church in Ashtead on Thursday 7 January, 11am to noon. Check that page before you travel, as dates can change.",
-    "Those two kinds of care suit people who cannot be at home all day, because the council says you can do either while working full-time. Supported lodgings means giving a room and some guidance to a care-experienced young person aged 16 to 21 as they learn to live independently. With a school-aged child you can work if friends or family cover the gaps, but caring for a child under school age, or a parent and baby, needs one adult at home full-time.",
-    "For any kind of fostering with Surrey you need to be over 21 and have a spare room, although a baby can share your bedroom until about 36 months. Tenants need a stable tenancy and the landlord's approval. You do not have to drive. Nobody in the home can smoke or vape if you want to foster a child under five. The council puts the whole process at around five to six months, including a Skills to Foster course and eight to ten home visits.",
-    "We could not find a current, dated pay scale for Surrey. The national minimum for the South East is £195 a week for a child under three, rising to £298 at 16 to 17, until 5 April 2027; ask the council and the agencies what they pay above it. For services further out, see the Surrey, Hampshire and Berkshire pages."
+    "Fostering for Woking families is run by Surrey County Council until 31 March 2027. From 1 April 2027 a new West Surrey Council takes on its services for the area it covers: Woking, Guildford, Runnymede, Spelthorne, Surrey Heath and Waverley. Its list of services includes those for children, young people and families, including safeguarding, though fostering is not named on its own. If you enquire with the council this winter, ask who will support you after that date. The independent agencies shown above are separate organisations and are not part of the change.",
+    "Surrey says most carers start at level 2, with pre-approval training. Its allowances page shows a weekly child allowance of £203.78 for a child aged 0 to 4, rising to £357.99 at 14 to 17, and a level 2 skills fee of £106.02 on top. The page states no year, so our Surrey pay page does not yet give these as a current scale. The national minimum for the South East is £195 to £298 a week until 5 April 2027, then £201 to £307.",
+    "Support listed by the council includes a supervising social worker, more than 200 training courses, a buddy who already fosters, support groups (including one for carers' own children in the school holidays), counselling, a 24-hour line, Mockingbird and free membership of The Fostering Network and the National Association of Therapeutic Parents.",
+    "Surrey's recent figures give a sense of scale. It says it supported 578 children in 2025, and in the 18 months before January 2026 it welcomed 56 general foster carers, 59 kinship carers and two supported lodgings carers. Its County of Care scheme, which asks local businesses and charities to back foster families, says the county needs more than 1,000 fostering households.",
+    "The council's events page lists no Woking dates after December 2026, so check it for new ones. For other services nearby, see our Surrey, Hampshire and Berkshire pages."
   ],
   "sources": [
-    {
-      "title": "Who does what: local government reorganisation (Surrey LGR hub)",
-      "url": "https://www.surreylgrhub.gov.uk/lgr-process/who-does-what"
-    },
-    {
-      "title": "Local government reorganisation: frequently asked questions (Surrey LGR hub)",
-      "url": "https://www.surreylgrhub.gov.uk/frequently-asked-questions"
-    },
-    {
-      "title": "New West Surrey Council (Surrey Heath Borough Council)",
-      "url": "https://www.surreyheath.gov.uk/publications/your-council-tax-explained/new-west-surrey-council"
-    },
-    {
-      "title": "Fostering events (Surrey County Council)",
-      "url": "https://www.surreycc.gov.uk/children/social-care/fostering/contact/events"
-    },
-    {
-      "title": "Who can foster (Surrey County Council)",
-      "url": "https://www.surreycc.gov.uk/children/social-care/fostering/how/who"
-    },
-    {
-      "title": "Supported lodgings (Surrey County Council)",
-      "url": "https://www.surreycc.gov.uk/children/social-care/fostering/types/supported-lodgings"
-    },
-    {
-      "title": "The process to become a foster carer (Surrey County Council)",
-      "url": "https://surreycc.gov.uk/children/social-care/fostering/about/how-to-become-a-foster-carer"
-    },
-    {
-      "title": "Help with the cost of fostering (GOV.UK)",
-      "url": "https://www.gov.uk/support-for-foster-carers/help-with-the-cost-of-fostering"
-    },
-    {
-      "title": "Surrey foster carer allowances (Fostering Today)",
-      "url": "https://fosteringtoday.com/fostering-allowance/surrey/"
-    },
-    {
-      "title": "Fostering agencies in Surrey (Fostering Today)",
-      "url": "https://fosteringtoday.com/fostering-agencies/surrey/"
-    }
+    { "title": "Future Surrey: who does what", "url": "https://www.surreylgrhub.gov.uk/lgr-process/who-does-what" },
+    { "title": "Future Surrey: West Surrey Council", "url": "https://www.surreylgrhub.gov.uk/west-surrey-council" },
+    { "title": "Surrey County Council: fostering allowances", "url": "https://www.surreycc.gov.uk/children/social-care/fostering/why/allowances" },
+    { "title": "Surrey County Council: support for foster carers", "url": "https://www.surreycc.gov.uk/children/social-care/fostering/why/support" },
+    { "title": "Surrey County Council: winter ball and foster carer recognition awards (28 January 2026)", "url": "https://news.surreycc.gov.uk/2026/01/28/surrey-county-council-celebrates-foster-carers-at-its-winter-ball-and-inaugural-foster-carer-recognition-awards" },
+    { "title": "Surrey County Council: County of Care community partnerships", "url": "https://www.surreycc.gov.uk/children/social-care/fostering/types/helping-hands/community-partnerships" },
+    { "title": "Surrey County Council: fostering events", "url": "https://www.surreycc.gov.uk/children/social-care/fostering/contact/events" },
+    { "title": "GOV.UK: help with the cost of fostering", "url": "https://www.gov.uk/support-for-foster-carers/help-with-the-cost-of-fostering" },
+    { "title": "Fostering Today: Surrey foster carer pay", "url": "https://fosteringtoday.com/fostering-allowance/surrey/" },
+    { "title": "Fostering Today: fostering agencies in Surrey", "url": "https://fosteringtoday.com/fostering-agencies/surrey/" }
   ]
 }
